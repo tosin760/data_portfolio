@@ -1,0 +1,413 @@
+customer_id,Full Name,Segment,City,Join Date,DOB,income_band,home_currency,KYC Status,Email,Phone
+C0264,Sani Ibe,SME,Lagos,18/06/2022,11-17-1975,medium,USD,Verified,sani.ibe264@example.com,?
+C0098,Zainab Salami,Retail,lagos ,01/04/2025,12-15-1961,Low,NGN,Verified,zainab.salami98@example.com,08083353800
+C0350,Aisha Lawal,Retail,FCT Abuja,2024-08-22,25/02/1972,low,NGN,Verified,aisha.lawal350@example.com,?
+C0052,  Funke Afolabi ,Premium,Port Harcourt,2023-08-05,04 Jun 1965,medium,NGN,Verified,funke.afolabi52@example.com,08058140861
+C0314,"Ogunleye, Tunde",Retail ,lagos ,02-13-2026,17/03/1969,Medium,NGN,rejected,tunde.ogunleye314@example.com,+234 804 593 2411
+C0283,YUSUF IBE,Retail,KANO,12/07/2018,07 May 1965,Medium,USD,Rejected,yusuf.ibe283@example.con,08074818660
+C0374,Tolu Danjuma,Retail,lagos ,02 Jan 2021,13/05/1963,<500k,ngn,Verifed,tolu.danjuma374@example.com,NA
+C0132,Bola Ibe,Student,Kano,2024-07-16,2005-07-21,L,USD,VERIFIED,bola.ibe132@example.com,0801193
+C0379,Adaeze Adeyemi,SME,Port Harcourt,2021-08-10,13/03/1970,Medium,NGN,Verified,adaeze.adeyemi379@example.com,08050194980
+c0080,zainab balogun,Stud,Abuja FCT,18 Feb 2025,10-20-2005,null,ngn,Verified,zainab.balogun80@example.com,08038327121
+ C0285,TUNDE NWOSU,Stud,Abuja,06-03-2024,11-21-2006,MED,NGN,Verified,tunde.nwosu285@example.com,0802-682-7519
+C0237,  Aisha Danjuma ,STUDENT,KANO,02-27-2022,07-07-2004,Low,NGN,VERIFIED,aisha.danjuma237@example.com,(+234)8061791986
+C0147,Hauwa Salami,Premium ,null,04 Feb 2021,04-01-1981,Medium,NGN,Verified,hauwa.salami147@example.com,+234 805 099 0310
+C0122,kemi nwosu,Premium ,Abuja FCT,05-26-2019,19/11/1963,medium,NGN,Rejected,kemi.nwosu122@example.com,
+C0340,Emeka Eze,Stud,Port-Harcourt,01-08-2026,03-28-2006,Low,USD,Verified,emeka.eze340@example.com,0807-672-2867
+C0399,ifeoma afolabi,Premium ,Abuja,2024-08-20,1988-07-14,HIGH,ngn,Pending,ifeoma.afolabi399@example.com,08091973467
+ C0095,tunde nwosu,Retail,lagos ,11/11/2020,09/07/1967,Medium,NGN,Verified,tunde.nwosu95@example.com,0809-467-5808
+C0100,Tolu Adeyemi,Retail ,Lagos,12-12-2022,10 Apr 1990,Low,NGN,Verified,tolu.adeyemi100@example.com,(+234)8032090777
+C0085,  Funke Nnamdi ,SME,Kano,04-04-2023,1975-07-08,high,NGN,PENDING,funke.nnamdi85@example.com,(+234)8081177170
+C0246,Bola Danjuma,RETAIL,Abuja,2025-04-06,06-23-1975,L,NGN,VERIFIED,bola.danjuma246example.com,(+234)8067567222
+C0209,Zainab Balogun,retail,Lagos,19/01/2026,28/08/1987,LOW,USD,verified,zainab.balogun209@example.com,null
+C0094,adaeze nwosu,Retail,Port-Harcourt,31 Aug 2022,25 Dec 1977,<500k,USD,Verified,adaeze.nwosu94@example.com,08045256077
+C0048,Sani Okonkwo,Retail,Abuja,05-11-2022,18/06/1968,Low,NGN,Verified,sani.okonkwo48@example.com,08091329384
+C0210,Ibrahim Lawal,RETAIL,Port Harcourt,04-02-2018,1961-04-27,MED,NGN,Verified,ibrahim.lawal210@example.con,08027148943
+C0372,Amara Bello,SME,Abuja,2018-07-18,10/04/1962,Medium,GBP,Verified,amara.bello372@example.com,+234 804 213 6228
+C0249,Ngozi Ogunleye,student,FCT Abuja,06-18-2023,2004-11-03,Low,NGN,Verified,ngozi.ogunleye249@example.con,0801-564-7075
+C0199,Chidi Okonkwo,Student,Lagos,2025-11-09,24 Aug 2002,NA,NGN,VERIFIED,CHIDI.OKONKWO199@EXAMPLE.COM,-
+c0325,Emeka Salami,Retail,Abuja,05-18-2021,06 Mar 1967,Low,EUR,Verified,emeka.salami325@example.com,08026205836
+c0241,Femi Salami,SME,kano,05/09/2018,20/09/1992,>2M,NGN,Verified,femi.salami241@example.com,08061310134
+C0129,Musa Danjuma,STUDENT,Lagos State,03/05/2026,03-01-2007,Low,USD,Verified,musa.danjuma129@example.com,08079418716
+C0015,Tolu Lawal,Student,Lagos,01-24-2025,07 Dec 1999,low,NGN,Verified,tolu.lawal15@example.com,(+234)8026216039
+C0026,Ngozi Nwosu,Ret,ABUJA,01-23-2019,12 Jan 1998,Low,NGN ,Pending,ngozi.nwosu26example.com,08022498300
+C0079,"Abubakar, Amara",Premium,Abuja,01-04-2024,01-16-1999,High,NGN ,VERIFIED,amara.abubakar79@example.com,0805-874-6691
+C0152,Tunde Okonkwo,Premium,Abuja,27/09/2025,1979-03-29,High,NGN,Verified,tunde.okonkwo152@example.com,0805-873-1652
+C0195,Hauwa Bello,Student,Lagos,10-08-2022,2005-09-28,Mid,NGN,Failed KYC,-,None
+C0154,Dayo Danjuma,Student,lagos ,25 Aug 2024,19 Aug 2000,low,NGN,Pending,DAYO.DANJUMA154@EXAMPLE.COM,None
+C0103,  Yusuf Balogun ,Retail,Abuja FCT,2018-01-07,13 Jul 1996,H,NGN,Verified,yusuf.balogun103@example.com,08076842956
+C0243,Funke Eze,STUDENT,Kano,2024-10-21,01-04-2002,low,NGN,verified,funke.eze243@example.com,0805458
+C0061,Tunde Lawal,SME,Abuja,2021-10-19,11 Jul 1960,Medium,USD,Verified,tunde.lawal61@example.com,None
+C0181,Tolu Lawal,Retail,Port-Harcourt,2025-05-23,08 Jul 1998,>2M,NGN,Verified,tolu.lawal181example.com,+234 801 199 0933
+C0204,Emeka Okafor,student,null,09-18-2024,03-18-2004,Low,ngn,Verified,emeka.okafor204@example.com,08090570186
+C0025,femi adeyemi,Retail ,Lagos State,08-30-2022,1972-11-26,Low,NGN,Verified,femi.adeyemi25@example.com,08074700029
+C0183,DAYO LAWAL,Retail,Lagos,04-14-2018,03-06-1995,medium,usd,VERIFIED,dayo.lawal183@example.com,08058965598
+C-0338,SEGUN OGUNLEYE,Retail,None,10-05-2021,06 May 1970,LOW,ngn,Failed KYC,segun.ogunleye338@example.com,+234 802 957 9020
+C0172,Amara Danjuma,retail,Lagos,2018-12-21,14 Apr 1999,Low,USD,Verified,amara.danjuma172@example.com,08057174432
+C0219,Kemi Adeyemi,Student,Port Harcourt,2026-04-21,2005-12-14,LOW,NGN,Verified,kemi.adeyemi219@example.com,08017519380
+C0258,NGOZI NWOSU,STUDENT,KANO,09-08-2022,2002-05-13,Low,NGN,Pending,ngozi.nwosu258@example.com,0802-250-6714
+C0252,Musa Adeyemi,Premium,null,27/04/2022,1986-02-15,HIGH,EUR,Verified,musa.adeyemi252@example.com,08038698908
+C0042,Funke Nnamdi,Student,Kano,08/01/2024,10 Aug 2001,<500k,NGN,Verified,funke.nnamdi42@example.com,(+234)8036974998
+C0188,Ibrahim Adeyemi,RETAIL,LAGOS,2018-06-21,21 Nov 1960,None,NGN,Rejected,ibrahim.adeyemi188@example.com,0806-430-4013
+C-0206,  Dayo Salami ,RETAIL,Kano,20/09/2022,1977-06-13,Low,Naira,Verified,dayo.salami206@example.com,08055503697
+C0388,Bola Nwosu,sme,Abuja,03-07-2023,06-04-1983,Mid,ngn,Verified,bola.nwosu388@example.com,0803-236-2719
+C0397,Emeka Nwosu,Retail,Port Harcourt,2024-06-22,1965-07-18,High,NGN,Verified,emeka.nwosu397@example.con,+234 807 709 6708
+C0175,NGOZI NWOSU,premium,Lagos State,10-04-2018,12-15-1992,HIGH,US Dollar,Rejected,ngozi.nwosu175@example.com,+234 802 730 1329
+C0070,Emeka Salami,Stud,kano,02-24-2024,2006-01-26,Low,NGN,VERIFIED,emeka.salami70@example.com,(+234)8038835830
+C0011,Tolu Danjuma,Retail,Lagos,05-09-2025,1999-07-26,Medium,NGN,VERIFIED,tolu.danjuma11@example.com,
+C0272,IFEOMA OGUNLEYE,Student,Lagos,2026-02-27,2001-03-04,Low,NGN ,Verified,ifeoma.ogunleye272@example.com,+234 803 558 5412
+C0119,funke balogun,Student,Lagos State,2024-02-05,1999-05-08,High,NGN,verified,funke.balogun119@example.com,(+234)8025693263
+C0019,Chioma Okafor,Ret,Lagos,03-11-2019,1977-06-19,Medium,ngn,VERIFIED,chioma.okafor19@example.com,08096741219
+C0091,ZAINAB NWOSU,retail,Abuja,11 Dec 2023,24 Sep 1960,None,NGN,Verified,zainab.nwosu91@example.com,08014569019
+C0353,Kemi Bello,PREMIUM,Lagos,08-31-2020,1972-11-19,high,USD,Verified,kemi.bello353@example.com,08030189991
+C0040,  Obinna Nnamdi ,Premium ,Lagos,06-05-2018,1989-03-02,medium,NGN,VERIFIED,obinna.nnamdi40@example.com,0809-496-0701
+C0127,Tolu Nnamdi,Premium,Abuja,31 Jul 2021,24 Feb 1979,High,NGN,Verified,tolu.nnamdi127@example.com,08041398430
+C0090,  Zainab Nwosu ,Retail,FCT Abuja,09-12-2022,1961-11-07,medium,USD,Verified,zainab.nwosu90@example.com,0806-885-7550
+c0116,OBINNA EZE,STUDENT,KANO,2025-09-23,21 Nov 2005,medium,NGN,Verified,obinna.eze116@example.com,0805-707-3289
+C0232,Musa Bello,Ret,Lagos,17 Feb 2018,14/12/1974,H,USD,VERIFIED,musa.bello232@example.com,08077303377
+C0017,Segun Danjuma,Student,Kano,04/10/2022,2005-02-13,low,NGN,pending,?,0809-028-0510
+C0259,Chidi Abubakar,Retail,Port Harcourt,19/02/2019,08-04-1988,Medium,GBP,Verified,chidi.abubakar259@example.com,(+234)8054820406
+C0253,Bola Lawal,Student,,14 Sep 2024,2002-02-23,Low,Naira,Verified,bola.lawal253@example.com,08046900700
+C0261,Ifeoma Bello,STUDENT,Lagos,02-18-2022,01-30-2007,<500k,eur,Verified,ifeoma.bello261@example.com,08063075844
+C0375,Tunde Danjuma,Retail,Lagos,2024-05-20,20/03/1961,Low,usd,Verified,tunde.danjuma375@example.com,08026402696
+C0056,"Nnamdi, Aisha",PREMIUM,lagos,2019-04-28,1974-05-10,H,NGN,Verified,aisha.nnamdi56@example.com,08045382871
+C0115,amara nwosu,SME,PH,04-20-2024,1973-05-13,HIGH,Naira,PENDING,amara.nwosu115@example.con,0809-448-1670
+C0112,FUNKE BELLO,Retail,Lagos,30/04/2020,08-26-1987,High,NGN,Rejected,funke.bello112example.com,08082239202
+C0160,"Ogunleye, Tolu",Retail,ABUJA,07-12-2020,1973-11-06,MED,NGN,Verified,tolu.ogunleye160@example.com,+234 807 102 4246
+310,Ifeoma Ogunleye,Small Business,Lagos State,16 Feb 2019,15/09/1993,High,GBP,pending,ifeoma.ogunleye310@example.com,08020413721
+C0165,  Fatima Bello ,STUDENT,PH,02/06/2022,02-28-2005,MED,EUR,VERIFIED,fatima.bello165@example.com,(+234)8063370777
+C0093,Kemi Lawal,premium,Abuja,2019-05-16,30 Mar 1985,medium,EUR,Verified,kemi.lawal93@example.com,0802-019-7968
+C0077,Ifeoma Abubakar,retail,Lagos,28/07/2024,1997-11-07,Medium,Naira,Verified,IFEOMA.ABUBAKAR77@EXAMPLE.COM,0804-452-4517
+C0137,Chioma Ibe,Student,lagos,17 May 2022,03-05-2000,Medium,NGN,Verified,chioma.ibe137@example.com,08062096035
+C0123,Chioma Okafor,Stud,Kano,2024-05-17,20 Jun 2000,LOW,NGN ,Pending,chioma.okafor123@example.com,?
+C0287,Chidi Danjuma,retail,Lagos,19 Feb 2019,10-09-1974,MED,NGN ,Verified,chidi.danjuma287@example.com,+234 803 518 4613
+C0235,"Ibe, Amara",RETAIL,Lagos State,01-21-2022,11/01/1961,-,NGN,Verified,amara.ibe235@example.com,0803-116-0691
+C0003,Dayo Eze,Retail,PH,09-07-2025,2030-05-12,L,NGN,Verified,dayo.eze3@example.com,08043757517
+C0116,Obinna Eze,STUDENT,KANO,2025-09-23,21 Nov 2005,medium,NGN,Verified,obinna.eze116@example.com,0805-707-3289
+C0322,dayo salami,Premium,Lagos,24/11/2025,04/03/1977,high,NGN,Verified,dayo.salami322@example.com,08033227510
+C0227,  Kemi Abubakar ,Retail,lagos,12-24-2021,22/11/1981,Medium,NGN,Verified,kemi.abubakar227@example.com,08092980295
+C0223,AISHA ABUBAKAR,Retail,Port-Harcourt,21/02/2023,1988-04-28,Mid,NGN,Pending,aisha.abubakar223@example.com,08025467899
+C0384,Chioma Okonkwo,Premium,PH,20/03/2024,1971-08-16,High,NGN,Rejected,None,08079555171
+C0030,Aisha Ibe,Small Business,Lagos State,07/09/2023,24/01/1974,high,NGN,Pending,aisha.ibe30@example.com,08049062210
+C0229,  Obinna Ibe ,Student,KANO,31 Jan 2025,11 Mar 2006,Medium,USD,Verified,obinna.ibe229@example.com,+234 801 793 3098
+C0226,Bola Abubakar,Stud,Lagos,03-24-2025,10/12/2006,Medium,NGN,Pending,-,08048347255
+C0364,Femi Ibe,Ret,lagos,06-04-2025,02-14-1963,High,NGN,Verified,femi.ibe364@example.com,(+234)8011519735
+C0266,ibrahim nwosu,Retail,Lagos State,01-02-2020,06-28-1991,MED,NGN,Verified,ibrahim.nwosu266@example.com,(+234)8080006106
+C0136,Obinna Okonkwo,Student,Abuja,08/06/2025,01-06-2005,Low,NGN,VERIFIED,obinna.okonkwo136@example.com,08048800602
+C0113,Obinna Bello,Small Business,Lagos,09-20-2020,1900-01-01,Low,gbp,verified,obinna.bello113@example.com,08093375073
+C0068,CHIDI DANJUMA,SME,Port Harcourt,21/12/2023,05-09-1994,High,NGN,Rejected,chidi.danjuma68@example.com,+234 807 840 1935
+C0224,Kemi Ogunleye,Retail ,Kano,09-02-2020,14 Nov 1962,Low,NGN,Verified,kemi.ogunleye224@example.com,08013906032
+C0348,tolu okafor,Retail,Abuja,08-26-2025,1962-01-23,Low,USD,Verifed,tolu.okafor348@example.com,(+234)8083776752
+C0164,Musa Salami,Ret,Port Harcourt,03-06-2021,08-20-1967,Low,NGN ,Verifed,MUSA.SALAMI164@EXAMPLE.COM,08074567639
+C0354,"Adeyemi, Femi",Retail,Kano,05-15-2025,09 Feb 1992,Low,USD,Verified,femi.adeyemi354@example.com,+234 801 703 7067
+C0050,IFEOMA OKONKWO,Retail,Lagos,27 Jun 2025,30 Jul 1999,,NGN,Verified,ifeoma.okonkwo50@example.com,+234 806 027 2241
+C0020,Chidi Danjuma,SME,LAGOS,04/09/2021,17/08/1990,medium,ngn,Verified,chidi.danjuma20@example.com,08026290387
+C0231,"Eze, Obinna",Premium,Port Harcourt,29 Jan 2019,24 Sep 1978,High,NGN,Verifed,obinna.eze231@example.com,(+234)8048726196
+C0033,  Amara Okonkwo ,Retail,Lagos State,30 Aug 2024,02/10/1980,High,NGN,pending,amara.okonkwo33@example.com,(+234)8060217143
+C0135,Chioma Nwosu,Student,Port Harcourt,2023-03-24,1999-08-25,LOW,ngn,Pending,chioma.nwosu135@example.com,+234 805 927 4068
+C0177,Zainab Nnamdi,Student,Kano,24/09/2025,2003-07-08,Low,GBP,Verified,zainab.nnamdi177@example.com,
+C0032,Lola Danjuma,Ret,Abuja,05 Dec 2021,16 Feb 1974,MED,EUR,verified,lola.danjuma32@example.com,(+234)8097874641
+C0089,segun eze,Stud,Kano,09-21-2023,12/04/2004,<500k,USD,Verified,SEGUN.EZE89@EXAMPLE.COM,08072903586
+C0295,Femi Nwosu,STUDENT,Lagos,06-25-2024,2005-09-11,Low,GBP,Verified,femi.nwosu295@example.com,0809-811-8533
+C0161,Chioma Okonkwo,Ret,Kano,03/04/2021,02-18-1991,L,USD,Verified,chioma.okonkwo161@example.com,(+234)8072328931
+C0267,  Ifeoma Eze ,Student,LAGOS,02 Nov 2022,27/06/2003,low,USD,Y,ifeoma.eze267@example.com,0801-447-2323
+C0066,Zainab Adeyemi,Retail,Kano,05-31-2018,13/11/1988,L,$,Verifed,zainab.adeyemi66@example.com,08059148845
+C0330,emeka lawal,Student,KANO,14/01/2023,2006-08-09,L,NGN,VERIFIED,emeka.lawal330@example.com,
+C0105,Dayo Ibe,Retail,LAGOS,2025-07-29,1985-11-06,Low,NGN,Verified,dayo.ibe105@example.com,08081303284
+C0269,Femi Eze,Retail,Abuja,05 Jun 2019,29/05/1966,?,GBP,VERIFIED,femi.eze269@example.com,0805-422-0787
+c0326,funke nnamdi,Retail,None,02/03/2019,18/08/1960,Low,NGN ,Verified,funke.nnamdi326@example.com,0805-460-9963
+C0059,NGOZI OGUNLEYE,Student,Kano,24 Jan 2025,2004-10-17,Low,Naira,Verified,ngozi.ogunleye59@example.com,None
+C0148,  Ngozi Bello ,retail,Kano,02 Jan 2026,20 Aug 1964,LOW,GBP,Verified,ngozi.bello148@example.com,08065616660
+C0184,Dayo Afolabi,Retail,kano,04/11/2023,05-17-1986,Medium,ngn,Verified,dayo.afolabi184@example.com,N/A
+C0336,Fatima Okafor,Retail ,Abuja,05-12-2022,02-24-1974,Low,USD,Verified,fatima.okafor336@example.com,+234 809 619 2200
+C0197,Ibrahim Adeyemi,retail,PH,01-27-2026,12/11/1965,High,USD,PENDING,ibrahim.adeyemi197@example.com,+234 808 007 9168
+C0351,Sani Balogun,Retail,Lagos,18/01/2021,1991-06-10,<500k,NGN,Rejected,sani.balogun351@example.com,
+C0106,Emeka Nwosu,RETAIL,KANO,20/02/2023,18/06/1986,Medium,NGN ,Verified,emeka.nwosu106@example.com,+234 803 135 9146
+C0382,Bola Danjuma,Retail,Lagos,2025-09-15,05-08-1997,High,NGN,Verified,bola.danjuma382@example.com,(+234)8081579071
+C0005,Musa Bello,Retail,Abuja,11-23-2025,02-19-1992,N/A,USD,verified,musa.bello5@example.con,0805-950-5484
+C0009,ZAINAB ABUBAKAR,Retail,KANO,15/02/2023,31 Mar 1990,High,NGN,VERIFIED,zainab.abubakar9@example.com,08083233523
+C0053,Zainab Lawal,Retail,Abuja,26/12/2018,1996-04-06,low,NGN,Verified,zainab.lawal53@example.com,08098866676
+C0109,Femi Lawal,Stud,abuja,02-28-2024,01-26-2002,Low,NGN,Verifed,femi.lawal109@example.com,08049916108
+C0057,EMEKA BELLO,Premium,Lagos,18/04/2024,1994-08-25,Medium,EUR,Verifed,emeka.bello57@example.com,08071480303
+C0301,Kemi Adeyemi,Retail,KANO,2018-03-01,09-06-1966,low,NGN,verified,kemi.adeyemi301@example.com,N/A
+C0341,Emeka Lawal,STUDENT,Lagos State,2022-09-30,16/05/2004,LOW,NGN,Verified,emeka.lawal341@example.com,0802-766-1984
+C0046,Hauwa Okonkwo,Retail,Lagos,17/10/2023,06-04-1996,LOW,NGN,Verified,hauwa.okonkwo46@example.con,08078284809
+C-0104,"Ibe, Dayo",Small Business,Lagos,12-07-2018,23/04/1993,Low,GBP,Verified,?,08043861735
+C0153,LOLA BALOGUN,Student,Abuja,2024-04-04,09/01/2005,low,NGN,verified,lola.balogun153@example.com,08012790719
+C0075,  Tolu Danjuma ,Small Business,port harcourt,23 Aug 2022,10-05-1988,High,Naira,Verified,tolu.danjuma75@example.com,08013893609
+131,tolu danjuma,Student,lagos,2025-08-17,2003-10-04,LOW,NGN,Rejected,tolu.danjuma131@example.com,+234 802 429 4785
+C0373,ifeoma afolabi,Ret,-,08-29-2019,05 Jul 1977,Low,NGN,Verifed,ifeoma.afolabi373@example.com,0807814
+ C0227,KEMI ABUBAKAR,Retail,lagos,12-24-2021,22/11/1981,Medium,NGN,Verified,kemi.abubakar227@example.com,08092980295
+C0240,Musa Okonkwo,Retail,Kano,12 Jan 2021,13 Jun 1968,>2M,ngn,Rejected,musa.okonkwo240@example.com,+234 805 848 2694
+C0073,DAYO IBE,premium,Kano,06-22-2019,1995-10-07,None,USD,Pending,dayo.ibe73@example.com,08099475391
+c0130,Tolu Ibe,Retail ,Lagos,01-08-2018,19/11/1968,Low,NGN,Verified,tolu.ibe130@example.com,+234 805 271 1459
+C0222,Musa Ogunleye,RETAIL,Kano,14 May 2018,22/02/1997,H,NGN,verified,musa.ogunleye222example.com,+234 809 508 5570
+C0307,Fatima Adeyemi,Student,Kano,2023-10-23,00/00/0000,High,NGN,Pending,fatima.adeyemi307@example.com,+234 805 598 0742
+C0162,Sani Eze,Student,Port Harcourt,12/11/2024,2003-11-03,Low,USD,verified,sani.eze162@example.com,null
+C0394,Ifeoma Ibe,student,Lagos,10/06/2025,10-28-2004,Low,EUR,Verified,ifeoma.ibe394@example.con,08095827433
+C0006,Emeka Ogunleye,Retail,lagos ,04 Aug 2023,11-25-1998,Medium,NGN,Pending,emeka.ogunleye6@example.com,08090552815
+C0299,Lola Afolabi,SME ,Abuja,02/01/2023,11/02/1965,Medium,Naira,Verifed,lola.afolabi299@example.com,(+234)8083588126
+C0346,Musa Ibe,student,Port Harcourt,2025-12-07,17/06/2004,LOW,NGN,verified,musa.ibe346example.com,+234 802 328 7551
+C0118,SEGUN NWOSU,Retail,Kano,2018-04-30,18 Oct 1964,Low,US Dollar,Verified,segun.nwosu118@example.com,08092916187
+C0072,Funke Ibe,Sme,KANO,19 Apr 2025,1977-08-01,High,NGN,verified,funke.ibe72@example.com,08035374331
+C0083,KEMI DANJUMA,Ret,LAGOS,2021-01-23,13 Sep 1997,High,NGN,Verifed,kemi.danjuma83@example.com,0802-442-3415
+C0390,SANI BALOGUN,Retail,Kano,28 Sep 2023,06-08-1978,>2M,NGN ,Verified,sani.balogun390@example.com,08034368559
+C0268,ADAEZE LAWAL,Retail ,,2020-12-31,16/05/1969,high,NGN,verified,adaeze.lawal268@example.con,+234 808 948 6631
+C0037,Fatima Eze,PREMIUM,Kano,2022-10-06,07 Dec 1985,High,NGN ,Verified,fatima.eze37@example.com,-
+C0277,Aisha Eze,Retail,Abuja,2021-01-26,1996-10-17,Low,NGN ,REJECTED,aisha.eze277@example.com,08049571252
+C0385,TUNDE DANJUMA,Retail,Abuja,04-19-2018,1970-03-20,LOW,USD,Verified,tunde.danjuma385@example.com,0809-383-3602
+C0049,IBRAHIM ABUBAKAR,Stud,lagos ,10/05/2026,10 Jan 2005,Low,USD,Verifed,ibrahim.abubakar49@example.com,08034108605
+C0169,Femi Abubakar,Ret,lagos,2023-08-25,06-01-1981,Medium,NGN,Pending,FEMI.ABUBAKAR169@EXAMPLE.COM,-
+C0041,"Okafor, Zainab",SME,Lagos,15 Jan 2025,11-22-1970,>2M,US Dollar,Pending,zainab.okafor41example.com,08078265854
+C0171,Chidi Okafor,Retail,Abuja,2018-07-23,10/02/1998,medium,GBP,pending,CHIDI.OKAFOR171@EXAMPLE.COM,08010462465
+C0126,Segun Eze,Retail,Port-Harcourt,2019-02-24,03/03/1991,High,NGN,Verified,segun.eze126@example.con,+234 802 017 4959
+C0096,Ifeoma Danjuma,Premium ,Kano,26 May 2018,12-15-1975,H,NGN,Verified,ifeoma.danjuma96@example.com,08079187742
+c0233,LOLA ADEYEMI,retail,lagos,27/11/2022,09 Aug 1993,Medium,$,Y,lola.adeyemi233@example.com,08034328805
+C0200,Tolu Lawal,retail,Kano,28/11/2025,1967-01-10,HIGH,NGN,PENDING,tolu.lawal200@example.com,08094297440
+C0029,Amara Adeyemi,Premium,Port Harcourt,16 Dec 2020,28/04/1964,MED,NGN,Verified,amara.adeyemi29@example.com,None
+306,Dayo Nnamdi,Retail,Abuja,2020-12-15,09-13-1985,low,NGN,Verified,dayo.nnamdi306@example.com,08098711864
+C0328,  Lola Balogun ,Student,Lagos,02/09/2025,02-22-2000,Low,eur,Verified,lola.balogun328@example.com,08065124061
+C0008,Ifeoma Ibe,Ret,lagos,09/07/2025,07 Aug 1964,Mid,USD,VERIFIED,ifeoma.ibe8@example.com,0802-911-4289
+C0313,Tunde Abubakar,Retail,Lagos,2024-02-01,13/09/1963,None,USD,Verified,tunde.abubakar313@example.com,08077742761
+C0212,yusuf abubakar,Retail,kano,29 Jul 2018,1991-06-27,HIGH,NGN,Verified,yusuf.abubakar212@example.com,+234 803 057 1340
+c0174,BOLA LAWAL,SME ,Kano,03-25-2018,28/10/1998,Medium,NGN,VERIFIED,bola.lawal174@example.com,+234 803 325 7065
+C0196,Ngozi Afolabi,Retail,Abuja,30 Jun 2019,23 May 1996,Mid,USD,Verified,ngozi.afolabi196@example.com,08095438666
+C0345,AISHA IBE,retail,LAGOS,25 May 2020,1967-11-28,Medium,EUR,Y,aisha.ibe345@example.com,08060956554
+C0062,Aisha Ibe,student,Lagos,07-25-2024,10-10-2004,Low,$,Verifed,aisha.ibe62@example.com,08020601584
+C0078,Dayo Ogunleye,Retail,Abuja,01-04-2019,19/12/1978,low,USD,Verified,dayo.ogunleye78@example.com,08032906819
+C0176,Emeka Adeyemi,SME,LAGOS,15 Feb 2022,1985-01-12,high,NGN,Verifed,emeka.adeyemi176@example.com,(+234)8089776115
+C0282,  Tunde Ibe ,retail,ABUJA,01-05-2023,05-03-1981,LOW,NGN,Verified,tunde.ibe282@example.com,
+C0381,AMARA AFOLABI,RETAIL,Lagos,06-10-2018,1972-02-21,medium,NGN,Verified,amara.afolabi381@example.com,08089863648
+C0038,DAYO ABUBAKAR,Retail ,Lagos State,2024-02-02,1961-04-10,High,Naira,Verified,dayo.abubakar38@example.com,(+234)8084477168
+C0167,Fatima Okafor,Student,Kano,05/10/2023,00/00/0000,<500k,NGN,VERIFIED,fatima.okafor167@example.com,08016892986
+C0173,  Femi Okafor ,Premium ,kano,2019-07-21,1900-01-01,High,ngn,Verified,NA,08022558464
+C0298,Tolu Ogunleye,student,NA,16 Aug 2024,03-31-2002,Medium,NGN,Verified,tolu.ogunleye298@example.com,+234 802 827 3739
+C0358,Bola Lawal,Stud,port harcourt,30/09/2022,27 Jul 2004,medium,NGN,Y,bola.lawal358@example.com,(+234)8062452546
+C0150,Ngozi Okafor,Retail,Lagos State,04 May 2018,19/02/1974,500k-2M,NGN,verified,ngozi.okafor150@example.com,08052734192
+C0275,Ifeoma Adeyemi,RETAIL,lagos ,2024-04-02,18/04/1996,,NGN,Verified,ifeoma.adeyemi275@example.com,NA
+C0395,FATIMA ABUBAKAR,Retail,LAGOS,2022-05-07,11/11/1971,Medium,NGN,Verified,fatima.abubakar395example.com,08059170823
+C0318,Ibrahim Okonkwo,Student,Lagos,2022-11-27,05 Dec 1999,low,eur,Verified,ibrahim.okonkwo318@example.com,0806-090-1527
+C0292,FEMI NWOSU,Student,Lagos State,21 Feb 2026,11/12/1999,Low,USD,Verifed,femi.nwosu292@example.com,+234 807 442 2393
+C0242,  Yusuf Ogunleye ,retail,Abuja,02-18-2021,1991-04-12,Low,EUR,Pending,yusuf.ogunleye242@example.com,+234 803 288 8322
+C0284,Segun Danjuma,Ret,Lagos State,01-30-2023,1982-12-07,Medium,NGN,Verified,segun.danjuma284@example.com,+234 808 795 9852
+C0377,Yusuf Okafor,Retail,Port Harcourt,06-30-2025,10-30-1983,Medium,NGN ,rejected,yusuf.okafor377@example.com,0802060
+C0251,Obinna Lawal,Retail,Abuja,07 Jul 2023,1980-12-11,L,Naira,Verified,obinna.lawal251@example.con,+234 805 053 7092
+C0362,Sani Adeyemi,Retail ,Port-Harcourt,29/05/2026,01/04/1990,500k-2M,USD,PENDING,NA,08054656145
+C0139,Aisha Okonkwo,Sme,lagos,2021-06-30,16/09/1966,High,ngn,Verified,aisha.okonkwo139@example.com,0808-196-4767
+C0012,AMARA AFOLABI,Retail,PH,2023-07-30,1996-03-29,,NGN,Verified,amara.afolabi12@example.com,08014512393
+C0327,Tolu Nnamdi,Small Business,Port-Harcourt,17 Jun 2022,06-15-1965,High,NGN,Y,tolu.nnamdi327@example.com,08036000374
+ C0291,Adaeze Danjuma,RETAIL,Lagos State,27 Aug 2023,03/08/1981,Medium,NGN,Verified,adaeze.danjuma291@example.com,(+234)8048568733
+C0356,segun okonkwo,Retail,Kano,2018-08-12,12-29-1969,500k-2M,USD,Verifed,N/A,+234 808 708 2547
+C0114,Yusuf Okonkwo,Ret,kano,05-28-2019,12-15-1979,Medium,NGN,Verified,YUSUF.OKONKWO114@EXAMPLE.COM,08017942225
+C0142,Ngozi Danjuma,RETAIL,Port Harcourt,08/05/2018,1964-08-15,Mid,NGN,Verified,ngozi.danjuma142@example.com,+234 805 823 9104
+C0069,Chioma Afolabi,Premium,Abuja FCT,2022-01-14,02-16-1968,High,NGN,Verified,chioma.afolabi69@example.com,0803-340-0541
+C0376,Chidi Balogun,STUDENT,Abuja,04 Mar 2025,05 Jan 2001,LOW,NGN,Verified,CHIDI.BALOGUN376@EXAMPLE.COM,0801-166-0365
+C0082,  Hauwa Salami ,Stud,KANO,01-25-2025,08-16-2000,Medium,NGN,Verified,HAUWA.SALAMI82@EXAMPLE.COM,+234 804 606 8525
+C0189,Segun Adeyemi,sme,Lagos,04-18-2020,1971-09-02,medium,gbp,Pending,segun.adeyemi189@example.com,0806307
+C0133,Kemi Ogunleye,Retail,Lagos,20 May 2023,06-13-1960,Medium,NGN,Verified,kemi.ogunleye133@example.com,0809-095-8771
+C0256,"Balogun, Zainab",sme,lagos ,04 Mar 2024,21 Nov 1981,medium,eur,VERIFIED,zainab.balogun256@example.com,+234 807 008 5500
+C0378,Segun Balogun,retail,Lagos,2023-09-19,28 Jul 1994,Medium,USD,verified,segun.balogun378@example.com,0804-717-5609
+C0022,Ibrahim Okafor,SME,Lagos State,03-11-2020,12/01/1989,High,NGN,verified,ibrahim.okafor22example.com,0801-646-7611
+C0117,KEMI NNAMDI,Retail,Lagos,06/05/2022,1987-12-09,H,NGN,Verified,kemi.nnamdi117@example.com,0804-274-9614
+ C0156,"Ogunleye, Ibrahim",retail,Lagos,29 Apr 2023,10-01-1975,high,EUR,VERIFIED,ibrahim.ogunleye156@example.com,08096255253
+C0065,DAYO EZE,PREMIUM,Abuja,04-13-2023,1989-07-05,High,NGN ,verified,dayo.eze65@example.com,+234 805 265 6849
+C0370,"Lawal, Bola",Retail,Lagos,2024-08-22,08 Mar 1992,Low,NGN,pending,bola.lawal370@example.com,08071214383
+C0391,SEGUN LAWAL,Student,Lagos,08-10-2024,12/01/2002,LOW,USD,Verified,segun.lawal391@example.com,+234 808 947 6253
+C0302,Kemi Balogun,Retail,Lagos State,2021-07-10,31/08/1969,Medium,GBP,VERIFIED,kemi.balogun302@example.com,08016230344
+C0218,Sani Salami,Retail,Port-Harcourt,05-04-2024,01/04/1972,Medium,NGN,Verified,SANI.SALAMI218@EXAMPLE.COM,?
+C0182,Hauwa Adeyemi,student,Kano,28 Sep 2023,2000-09-24,Low,USD,Verified,hauwa.adeyemi182@example.com,0804-947-1331
+C0159,Bola Afolabi,retail,Port Harcourt,04-21-2026,04-08-1998,Low,USD,Verified,bola.afolabi159@example.com,0803611
+C0371,Segun Ogunleye,SME,Lagos State,06-18-2021,27/03/1985,High,NGN ,verified,segun.ogunleye371@example.con,08064315640
+C0230,Segun Danjuma,Premium,Lagos,05-09-2021,10/01/1968,HIGH,NGN,Verified,segun.danjuma230@example.com,+234 803 892 3132
+C0349,  Fatima Ibe ,Stud,Lagos,03-25-2023,12/09/2002,Medium,NGN,Failed KYC,fatima.ibe349@example.com,08070024531
+C0239,AISHA OKAFOR,Retail,LAGOS,21/04/2025,19/03/1989,HIGH,USD,Verified,aisha.okafor239@example.com,N/A
+C0202,Adaeze Bello,Premium,Lagos,20 Jan 2022,11/04/1975,High,NGN,Pending,adaeze.bello202@example.com,?
+C0285,Tunde Nwosu,Stud,Abuja,06-03-2024,11-21-2006,MED,NGN,Verified,tunde.nwosu285@example.com,0802-682-7519
+C0331,Aisha Okonkwo,Retail,Lagos,20 Oct 2025,23 Jun 1999,Low,NGN,Verified,aisha.okonkwo331@example.com,?
+C0125,Ibrahim Okafor,retail,Abuja,23/03/2019,1975-09-14,High,NGN,Y,IBRAHIM.OKAFOR125@EXAMPLE.COM,08090867200
+C0155,ngozi bello,Student,None,04-07-2023,28/03/2006,>2M,NGN,Rejected,ngozi.bello155@example.com,08071761686
+C0228,musa nnamdi,Retail,LAGOS,12-09-2021,15 Jan 1973,Medium,Naira,Verified,musa.nnamdi228@example.com,(+234)8094235602
+C0393,Fatima Danjuma,SME,kano,12-07-2018,1986-03-22,Mid,NGN ,VERIFIED,fatima.danjuma393@example.com,08045047090
+C0018,musa bello,Retail ,lagos ,07-09-2019,21/02/1995,MED,ngn,Y,musa.bello18@example.com,08062399581
+C-0220,ngozi danjuma,Retail,Lagos,2024-05-19,06-21-1982,LOW,NGN,VERIFIED,ngozi.danjuma220@example.com,08064250519
+C0201,Aisha Nnamdi,Ret,Port Harcourt,07-01-2022,10-09-1961,High,Naira,VERIFIED,aisha.nnamdi201@example.com,08072683841
+C0248,Chioma Ogunleye,Retail,Abuja,10-20-2021,06/06/1968,>2M,NGN,Verified,chioma.ogunleye248@example.com,08045074590
+C0047,Sani Ibe,retail,Lagos,25/06/2021,1961-11-12,Medium,NGN,verified,sani.ibe47@example.com,(+234)8035471405
+C0296,Dayo Danjuma,STUDENT,Abuja FCT,2024-02-13,28 Aug 2005,L,NGN ,Verified,dayo.danjuma296@example.com,08019450998
+C0245,Musa Ibe,Student,Lagos,13 Nov 2024,04/11/2001,Low,NGN,Verified,musa.ibe245@example.com,None
+C0315,"Ogunleye, Lola",RETAIL,KANO,25 Aug 2020,14 Apr 1982,L,NGN,Verified,lola.ogunleye315@example.com,08081612717
+C0179,Ngozi Bello,retail,Kano,10 Jul 2024,21 Oct 1980,500k-2M,USD,Verified,ngozi.bello179@example.com,+234 802 222 7455
+C0207,FUNKE OKAFOR,premium,Lagos,24/02/2026,19/07/1973,High,NGN,Verified,funke.okafor207@example.com,0808-032-9766
+C0233,Lola Adeyemi,retail,lagos,27/11/2022,09 Aug 1993,Medium,$,Y,lola.adeyemi233@example.com,08034328805
+C0234,Amara Abubakar,Retail ,Port Harcourt,04 Nov 2023,1996-01-21,LOW,NGN,Verified,amara.abubakar234@example.com,0801-388-8078
+C0357,  Fatima Nwosu ,Premium,Lagos,29 Jun 2021,24 Sep 1984,High,NGN,VERIFIED,fatima.nwosu357@example.com,0806-695-8462
+C0369 ,Amara Okonkwo,Retail,Lagos,10 May 2022,24 Jun 1964,Medium,USD,Verified,amara.okonkwo369@example.com,0805-446-1620
+C0398,Aisha Nnamdi,Sme,ABUJA,12-28-2021,26/09/1981,High,US Dollar,Verified,aisha.nnamdi398@example.com,0802393
+C0168,Tolu Adeyemi,Prem,Lagos,25 Mar 2020,26 Sep 1993,HIGH,$,Verified,tolu.adeyemi168@example.com,+234 803 937 3988
+C0324,funke eze,Student,PH,03-31-2025,07-22-2000,low,Naira,Verified,funke.eze324@example.com,08016325197
+C0250,FATIMA IBE,Retail,lagos,2019-12-01,2031-01-01,LOW,Naira,VERIFIED,fatima.ibe250@example.com,08053843949
+C0386,Kemi Bello,Premium,Abuja,30/03/2018,15 Sep 1992,High,NGN,pending,kemi.bello386@example.com,08090688981
+C0110,Ibrahim Balogun,SME,Lagos,2021-07-06,11/09/1996,High,USD,VERIFIED,ibrahim.balogun110@example.com,08014111824
+C0145,Hauwa Danjuma,Retail,Lagos,2020-10-26,17/05/1986,Medium,ngn,Verified,hauwa.danjuma145@example.com,(+234)8035187945
+C0389,YUSUF OKAFOR,student,Lagos,2025-06-28,11/01/2005,Low,NGN,pending,yusuf.okafor389example.com,+234 809 791 0674
+C0081,Ibrahim Balogun,retail,lagos,12-23-2024,1990-11-09,L,USD,Y,ibrahim.balogun81@example.com,+234 809 604 7701
+C0034,Sani Abubakar,Sme,Kano,12-30-2021,02/08/1962,Medium,NGN,Verified,sani.abubakar34@example.com,?
+C0121,EMEKA OKONKWO,Retail,Lagos,13/01/2025,25 Jul 1978,<500k,NGN,PENDING,emeka.okonkwo121@example.com,0803559
+C0214,Tolu Adeyemi,Premium,lagos ,06/12/2022,30/01/1980,medium,NGN,Verified,tolu.adeyemi214@example.com,-
+C0071,Ngozi Lawal,Retail,ABUJA,2019-06-03,01-16-1983,High,USD,Verified,ngozi.lawal71@example.com,+234 807 557 6576
+C0163,Bola Lawal,retail,Port-Harcourt,06-15-2019,01 Feb 1971,Medium,NGN,pending,bola.lawal163@example.com,0805-262-5260
+C0238,CHIOMA AFOLABI,Student,Abuja,30 Aug 2025,05-11-2005,Low,NGN,Verified,chioma.afolabi238@example.com,0804-645-9668
+C0054,"Ogunleye, Zainab",Retail ,Abuja FCT,02-12-2026,22/06/1989,Low,NGN,VERIFIED,zainab.ogunleye54@example.com,08036371862
+C0303,Chioma Abubakar,Retail ,PH,08-03-2022,13 Nov 1996,Low,NGN ,VERIFIED,chioma.abubakar303@example.com,0805-524-6432
+C0270,DAYO EZE,Student,Port Harcourt,05/07/2023,2002-06-16,LOW,NGN,Verified,dayo.eze270@example.com,
+C0055,Musa Ogunleye,Retail,port harcourt,05/12/2021,18/05/1978,LOW,NGN,Verified,MUSA.OGUNLEYE55@EXAMPLE.COM,(+234)8069280182
+C0316,  Kemi Nnamdi ,student,kano,2025-11-12,31 Dec 2001,500k-2M,NGN,PENDING,kemi.nnamdi316@example.com,08037046566
+C0158,Funke Abubakar,Ret,Lagos,31 May 2020,09/04/1987,Medium,NGN,Verified,funke.abubakar158@example.com,+234 807 572 5729
+C0063,Segun Danjuma,RETAIL,Port Harcourt,01/10/2019,1974-10-20,Low,EUR,verified,segun.danjuma63example.com,08032921388
+C0211,amara ibe,RETAIL,Abuja,2025-01-18,01-13-1996,Low,GBP,Verified,AMARA.IBE211@EXAMPLE.COM,08092914505
+C0392,segun bello,Ret,Kano,12-07-2024,06-18-1982,Medium,NGN ,Verified,segun.bello392@example.com,08092787246
+C0247,Sani Salami,RETAIL,Kano,12-08-2023,07-25-1968,Medium,NGN ,VERIFIED,sani.salami247@example.com,08095947166
+C0215,FEMI OKONKWO,student,Lagos,2023-08-17,11/05/2002,<500k,EUR,Verified,femi.okonkwo215@example.com,08098275029
+C0099,Kemi Nwosu,Premium ,Abuja,07/08/2018,1984-04-18,High,ngn,Verified,kemi.nwosu99@example.com,08072280141
+C0007,OBINNA AFOLABI,Retail,Abuja,2024-04-29,1900-01-01,Medium,$,Verified,OBINNA.AFOLABI7@EXAMPLE.COM,08087244482
+C0074,Funke Abubakar,RETAIL,lagos ,25 Jul 2019,01 Jan 1972,MED,USD,VERIFIED,null,08071376986
+C0174,bola lawal,SME ,Kano,03-25-2018,28/10/1998,Medium,NGN,VERIFIED,bola.lawal174@example.com,+234 803 325 7065
+C0262,ibrahim ogunleye,Retail,KANO,02/01/2026,05-24-1977,High,NGN,Rejected,ibrahim.ogunleye262@example.com,08093769122
+C0274,  Hauwa Afolabi ,Retail,Lagos,2025-08-27,01-30-1996,Low,usd,Verified,hauwa.afolabi274example.com,0809878
+C0002,Lola Ibe,Premium ,Kano,2023-07-04,09-08-1993,High,USD,VERIFIED,lola.ibe2@example.com,08010340220
+C0260,Yusuf Ogunleye,Retail,Port Harcourt,2021-08-29,01-29-1984,Low,NGN,Verified,yusuf.ogunleye260@example.com,08097304266
+C0021,Ngozi Ogunleye,Retail,Abuja,18 Aug 2024,1983-04-23,Medium,NGN ,Verified,ngozi.ogunleye21@example.com,+234 807 158 1409
+C0342,LOLA OKAFOR,Retail,FCT Abuja,28/04/2024,06/03/1999,L,Naira,Verified,lola.okafor342@example.com,08028995682
+C0323,FUNKE NWOSU,RETAIL,kano,09-07-2023,10-06-1993,Medium,US Dollar,Verified,funke.nwosu323example.com,0807-374-8251
+C0368,Bola Nnamdi,Stud,lagos ,02-01-2025,17 Aug 2005,<500k,USD,VERIFIED,bola.nnamdi368@example.com,0806-604-7266
+C0335,  Kemi Okonkwo ,Ret,Port Harcourt,16 Nov 2023,10 Jan 1961,High,NGN,pending,kemi.okonkwo335@example.com,08055401602
+C0366,  Ifeoma Nnamdi ,Ret,LAGOS,26 Oct 2025,03/01/1996,Medium,GBP,Verified,ifeoma.nnamdi366@example.com,(+234)8092492621
+C0276,Obinna Okafor,Retail,Lagos State,2020-02-27,11 Mar 1961,500k-2M,USD,Verified,obinna.okafor276@example.com,08082177265
+C0205,Segun Danjuma,RETAIL,Lagos,07-03-2018,14/05/1999,<500k,NGN,Y,-,+234 805 206 0866
+C0305,  Femi Lawal ,Ret,,16/04/2019,07/09/1989,500k-2M,ngn,Verified,femi.lawal305@example.com,0807066
+C0035,lola ogunleye,Retail,Port Harcourt,17/05/2019,1973-04-27,Low,USD,Verifed,lola.ogunleye35@example.com,+234 801 272 0605
+C0187,Musa Ogunleye,Retail,Lagos,27/01/2019,16/11/1990,medium,ngn,Verified,musa.ogunleye187@example.com,08033468329
+C0027,  Adaeze Eze ,premium,LAGOS,08/07/2025,1968-03-08,>2M,USD,Verified,adaeze.eze27example.com,+234 805 720 4606
+C0344,Tolu Eze,SME,Lagos State,11 Nov 2023,01-01-1979,high,NGN,Verified,tolu.eze344@example.com,+234 806 289 0417
+C0321,IFEOMA ADEYEMI,Retail,Lagos,2022-10-09,1975-12-11,Low,Euro,Y,ifeoma.adeyemi321@example.con,N/A
+C0290,Dayo Abubakar,RETAIL,Lagos,2021-06-26,03/05/1960,High,NGN,VERIFIED,dayo.abubakar290@example.com,0805-159-2447
+C0016,FATIMA OKAFOR,SME,Kano,15 Feb 2025,01-10-1976,Medium,NGN,Verified,fatima.okafor16@example.com,+234 808 825 7718
+C0087,ADAEZE ADEYEMI,Premium,abuja,2023-05-15,04-04-1984,High,Naira,VERIFIED,adaeze.adeyemi87@example.con,0802-802-8205
+C0067,Chidi Nwosu,Small Business,Lagos,2026-03-18,09/12/1977,Mid,NGN,pending,chidi.nwosu67@example.com,(+234)8065144515
+C0134,LOLA EZE,SME,Abuja,2018-08-12,18/03/1965,Medium,Naira,Verified,lola.eze134@example.com,+234 806 153 0435
+C0293,KEMI EZE,SME,kano,07 Sep 2025,02-17-1967,High,GBP,verified,kemi.eze293@example.com,08067579725
+C-0207,FUNKE OKAFOR,premium,Lagos,24/02/2026,19/07/1973,High,NGN,Verified,funke.okafor207@example.com,0808-032-9766
+C0010,IFEOMA DANJUMA,Retail ,Kano,03/04/2025,07 Jul 1982,MED,ngn,Verified,None,08063948553
+C0151,Sani Ibe,Ret,FCT Abuja,01/10/2021,01/04/1984,L,NGN,Verified,sani.ibe151@example.com,08058036869
+C0101,Ibrahim Danjuma,RETAIL,lagos ,03-31-2025,1989-05-28,L,NGN,Verifed,ibrahim.danjuma101example.com,08056215249
+C0092,LOLA OGUNLEYE,SME,null,07-09-2021,12-28-1971,?,US Dollar,Verified,lola.ogunleye92@example.com,08087892505
+C0361,Tolu Balogun,Retail,Kano,20/11/2019,1971-07-22,Medium,USD,Verified,tolu.balogun361@example.com,08045968213
+C0297,Adaeze Ibe,retail,Port Harcourt,21 Jul 2025,07-06-1972,Medium,NGN,Verified,adaeze.ibe297@example.con,08038304191
+C0225,Bola Nnamdi,Stud,kano,27/05/2022,2005-10-30,L,NGN,Verified,bola.nnamdi225@example.com,08093425386
+C0352,Adaeze Afolabi,Ret,Lagos,20/03/2024,1989-01-23,Medium,NGN,Verified,adaeze.afolabi352@example.com,(+234)8067880286
+C0244,  Lola Ibe ,Retail,Lagos State,05 Jan 2025,23/11/1980,500k-2M,NGN,Y,lola.ibe244@example.com,08069592198
+C0208,Ibrahim Okafor,Prem,Kano,2019-12-02,1996-02-25,>2M,NGN,Pending,ibrahim.okafor208@example.con,08081502578
+C0355,YUSUF NNAMDI,Ret,Kano,26 Jul 2022,08-30-1980,LOW,$,Verified,yusuf.nnamdi355@example.com,08055308495
+C0203,Segun Nwosu,Retail ,LAGOS,21/12/2020,03-21-1991,LOW,Naira,Pending,segun.nwosu203@example.com,08072493011
+C-0270,DAYO EZE,Student,Port Harcourt,05/07/2023,2002-06-16,LOW,NGN,Verified,dayo.eze270@example.com,
+C0140,  Zainab Danjuma ,Ret,Lagos,09/06/2024,04/07/1978,Medium,NGN,Verified,zainab.danjuma140@example.com,08029720572
+C0360,  Chioma Nwosu ,Stud,Port Harcourt,26/02/2024,14 Aug 2006,Low,NGN,verified,chioma.nwosu360@example.com,0808-205-0361
+C0329,IFEOMA EZE,SME,Abuja FCT,2018-05-24,1964-10-17,High,NGN,Verifed,ifeoma.eze329@example.com,08071882077
+C0064,Fatima Balogun,Retail,Lagos,09 Aug 2024,30 Jan 1985,None,NGN,Verified,fatima.balogun64@example.com,+234 806 630 9126
+C0186,hauwa danjuma,Retail ,Lagos,07/03/2026,23 Sep 1968,Mid,USD,PENDING,hauwa.danjuma186@example.com,None
+C0024,FUNKE OGUNLEYE,Retail ,Port Harcourt,22/01/2021,30 Jan 1979,HIGH,NGN,VERIFIED,funke.ogunleye24@example.com,(+234)8061430266
+C0149,Tunde Salami,Retail,Lagos State,15 Nov 2025,16 May 1997,L,EUR,Verified,tunde.salami149@example.com,N/A
+C0217,Ibrahim Salami,Retail,Abuja FCT,03 Sep 2022,23 Jun 1986,Low,NGN,Verified,ibrahim.salami217example.com,08022032725
+C0102,Segun Nnamdi,SME,Kano,10-18-2023,10/12/1994,NA,Naira,Verified,segun.nnamdi102@example.com,08029996329
+C0191,Lola Danjuma,Student,Port-Harcourt,01-24-2026,2007-01-18,null,EUR,Verified,lola.danjuma191@example.com,(+234)8096527602
+C0146,Tolu Bello,Student,Abuja,2025-05-04,07-08-2000,Low,GBP,Verified,tolu.bello146@example.com,08081718749
+C0120,Amara Nwosu,Ret,Abuja,2025-01-09,01 Jun 1964,Low,NGN,Verified,amara.nwosu120@example.com,+234 801 046 1607
+C-0225,BOLA NNAMDI,Stud,kano,27/05/2022,2005-10-30,L,NGN,Verified,bola.nnamdi225@example.com,08093425386
+C0143,Aisha Afolabi,retail,KANO,07 Jul 2025,1964-02-28,Low,NGN,Verified,aisha.afolabi143@example.com,0805-565-8540
+C0111,Ifeoma Okonkwo,Stud,Lagos,06 Apr 2024,09/07/2001,Low,Euro,Verified,None,0802-362-3996
+C0004,Hauwa Balogun,Stud,lagos,03-08-2026,04/10/2004,Low,NGN ,Verifed,hauwa.balogun4@example.com,+234 802 203 4628
+c0206,DAYO SALAMI,RETAIL,Kano,20/09/2022,1977-06-13,Low,Naira,Verified,dayo.salami206@example.com,08055503697
+C0332,segun abubakar,Ret,Lagos,07 Dec 2024,01-10-1984,?,USD,verified,segun.abubakar332@example.com,08050516711
+C0383,Lola Bello,Prem,KANO,2023-08-21,08 Nov 1976,Medium,NGN ,Y,LOLA.BELLO383@EXAMPLE.COM,08063670970
+C0039,Zainab Ogunleye,RETAIL,Lagos,2021-02-07,10 Apr 1984,LOW,NGN,Verified,zainab.ogunleye39@example.com,(+234)8052244317
+C0387,Ifeoma Ogunleye,Student,Kano,09-20-2023,07-21-2006,Low,EUR,Verified,ifeoma.ogunleye387@example.com,08056357056
+C0339,Funke Nnamdi,SME,Lagos,2019-01-28,17/11/1960,MED,NGN,Verified,funke.nnamdi339@example.com,+234 804 027 1156
+C0088,"Balogun, Sani",Retail,Lagos,2018-03-16,26/01/1962,Medium,USD,VERIFIED,sani.balogun88@example.com,(+234)8079902347
+C0060,Fatima Eze,Retail ,Lagos,2025-11-14,04-24-1971,Mid,ngn,Verified,fatima.eze60@example.com,+234 809 210 2572
+C0257,  Lola Ogunleye ,Student,PH,03-23-2022,05-29-2005,L,NGN,Verifed,lola.ogunleye257@example.com,0807-978-3137
+C0108,Hauwa Okafor,Retail,abuja,04-11-2022,1988-06-01,500k-2M,GBP,Verified,hauwa.okafor108@example.com,+234 802 630 5740
+C0031,"Okafor, Adaeze",Retail,lagos ,18/11/2020,1978-08-05,Low,NGN,Y,adaeze.okafor31@example.com,+234 801 308 4015
+C0044,amara lawal,Student,Kano,07/12/2024,11-16-2006,Low,USD,Verified,AMARA.LAWAL44@EXAMPLE.COM,+234 803 316 2324
+C0278,TUNDE BELLO,Ret,Abuja,2020-04-22,10 May 1965,Medium,NGN,Verified,tunde.bello278@example.com,0802-376-1126
+C0028,Funke Lawal,Premium,Abuja,01-11-2026,31/07/1972,H,ngn,Verifed,FUNKE.LAWAL28@EXAMPLE.COM,(+234)8038780985
+C0193,"Bello, Bola",student,Port Harcourt,2022-02-02,03-07-2000,Low,EUR,Verified,bola.bello193@example.com,+234 806 193 0323
+C0023,  Hauwa Afolabi ,Sme,Lagos,03-25-2018,1965-10-16,500k-2M,US Dollar,Pending,hauwa.afolabi23@example.com,0807-937-0789
+C0338,Segun Ogunleye,Retail,None,10-05-2021,06 May 1970,LOW,ngn,Failed KYC,segun.ogunleye338@example.com,+234 802 957 9020
+C0400,Adaeze Salami,Retail,Port-Harcourt,15/04/2018,1972-10-11,low,USD,Verified,adaeze.salami400@example.con,(+234)8018832345
+C0279,Emeka Eze,Retail,Lagos,11-20-2019,1975-01-20,Low,Naira,verified,emeka.eze279@example.com,0802-017-2897
+C0045,Adaeze Afolabi,Retail,Port Harcourt,18/04/2026,08 Jul 1964,<500k,ngn,Verified,adaeze.afolabi45@example.com,08088166830
+C0124,Emeka Okafor,Retail,FCT Abuja,10/12/2021,07-07-1993,Medium,NGN,Verified,emeka.okafor124@example.com,(+234)8067465280
+C0013,Obinna Bello,Retail,Kano,24/09/2025,02-21-1992,medium,NGN,Rejected,obinna.bello13@example.com,08034568398
+C0051,Emeka Eze,Retail,Abuja,2020-10-13,03/09/1965,MED,NGN,VERIFIED,emeka.eze51@example.com,+234 801 981 5488
+C0280,Fatima Ogunleye,Premium,Abuja FCT,09 Jan 2022,25/08/1989,Mid,ngn,VERIFIED,fatima.ogunleye280@example.con,08085442780
+C-0380,ADAEZE EZE,retail,PH,21 Jun 2026,08-22-1972,Low,NGN,Verified,adaeze.eze380@example.com,+234 805 507 5963
+C0367,"Bello, Bola",PREMIUM,Kano,05-25-2024,19 Feb 1977,High,NGN,Verified,bola.bello367@example.com,08066269426
+C0001,SEGUN SALAMI,Ret,ABUJA,02-25-2019,08-29-1999,MED,NGN,Verified,segun.salami1@example.com,None
+C0380,ADAEZE EZE,retail,PH,21 Jun 2026,08-22-1972,Low,NGN,Verified,adaeze.eze380@example.com,+234 805 507 5963
+C0333,Musa Okafor,Student,Lagos,19 Jul 2025,2000-02-23,Low,NGN,Y,musa.okafor333@example.com,?
+C0308,musa danjuma,Premium,kano,2018-12-12,1999-09-13,High,USD,Verifed,musa.danjuma308@example.com,None
+C0036,tolu balogun,Retail,Abuja,2019-04-07,1967-04-10,low,USD,Verified,tolu.balogun36@example.com,08026868746
+C0097,hauwa danjuma,Retail,Kano,02-18-2020,03-05-1989,Low,USD,Verified,hauwa.danjuma97example.com,08022225844
+C0300,Kemi Okafor,Stud,Lagos,05-24-2025,2002-11-16,Low,$,Y,kemi.okafor300@example.com,08090195848
+C0180,  Ibrahim Ogunleye ,Retail,null,08-22-2025,06/09/1991,LOW,USD,Verified,ibrahim.ogunleye180@example.con,08064586993
+C0221,Sani Bello,Retail ,FCT Abuja,09 Dec 2025,01 Mar 1979,low,USD,Verified,sani.bello221@example.com,+234 801 949 1935
+C0157,Chidi Ogunleye,Retail ,Abuja FCT,03/06/2026,29 Apr 1979,Medium,NGN,verified,chidi.ogunleye157@example.con,08084651741
+C0084,  Musa Okafor ,Prem,kano,10-28-2024,24/05/1988,High,NGN,Y,musa.okafor84@example.com,08099928734
+C0304,Emeka Ogunleye,Student,abuja,20 Nov 2025,2005-08-17,low,ngn,Verified,emeka.ogunleye304@example.com,0809864
+C0076,Amara Adeyemi,Retail,kano,18 Aug 2025,1993-07-07,high,Naira,Verified,null,?
+C0320,Sani Lawal,Retail,None,2023-07-14,1990-02-27,Low,USD,Verified,sani.lawal320@example.com,0804373
+C0288,Dayo Ogunleye,Retail,Lagos,08-12-2020,07 Dec 1978,Medium,NGN,Verified,DAYO.OGUNLEYE288@EXAMPLE.COM,0803538
+C0254,"Danjuma, Obinna",Student,Lagos,2024-10-18,02-13-2006,Low,NGN,verified,obinna.danjuma254@example.con,08064302782
+C0141,  Aisha Abubakar ,Retail,Port Harcourt,27/10/2022,1968-08-06,Medium,USD,Verified,aisha.abubakar141@example.com,08093406225
+C0086,  Obinna Salami ,STUDENT,Lagos,2022-03-27,15/10/1999,?,NGN,Verified,obinna.salami86@example.com,08024602518
+C0286,Tunde Adeyemi,Retail,Port-Harcourt,11-18-2025,1976-12-28,Mid,Naira,Verified,TUNDE.ADEYEMI286@EXAMPLE.COM,(+234)8083557403
+C0166,"Okafor, Ifeoma",Ret,Lagos,21/06/2026,21/01/1985,Medium,NGN,Verified,ifeoma.okafor166@example.com,+234 801 006 0519
+C0128,Tolu Bello,Premium ,,2018-05-20,01 Dec 1984,High,NGN,VERIFIED,tolu.bello128@example.com,(+234)8048941552
+C0271,Sani Ibe,Student,PH,24/07/2025,18 Feb 2001,Medium,NGN,Pending,sani.ibe271@example.com,(+234)8090082930
+C0359,Ifeoma Okafor,sme,Port-Harcourt,31 Aug 2022,11-24-1998,High,NGN,Verified,ifeoma.okafor359@example.com,08031367525
+C0263,Tunde Adeyemi,Retail,NA,2026-05-17,1987-06-17,MED,USD,Y,tunde.adeyemi263@example.com,?
+C0363,Ifeoma Adeyemi,Premium,Abuja,12-04-2024,17 Oct 1968,Medium,NGN,VERIFIED,ifeoma.adeyemi363@example.com,(+234)8060626792
+C0365,Amara Adeyemi,RETAIL,Kano,02/08/2019,2031-01-01,Low,gbp,Verified,amara.adeyemi365@example.com,08045255914
+C0289,Emeka Nnamdi,Student,Lagos,18/02/2025,13 Jan 2000,Low,NGN,Verified,emeka.nnamdi289@example.com,+234 804 153 6285
+C0138,Chidi Ogunleye,Retail,Kano,26 Jun 2026,23 Jul 1994,H,$,Verified,chidi.ogunleye138@example.com,(+234)8084725156
+C0396,bola salami,Retail ,Lagos,09 Nov 2024,12/01/1991,null,NGN,Verified,bola.salami396@example.com,0804067
+C0294,Tunde Okafor,retail,PH,2022-08-29,04/07/1997,high,NGN,Y,tunde.okafor294@example.com,08028721006
+C0213,Amara Salami,Retail,Lagos,2022-12-04,02/04/1972,Medium,NGN,Y,amara.salami213@example.com,08046426355
+C0281,Lola Ibe,SME,abuja,23 Nov 2021,03-13-1984,High,ngn,VERIFIED,lola.ibe281@example.com,08079700067
+C0014,Kemi Balogun,Stud,FCT Abuja,30 Jun 2023,08-03-2004,Low,ngn,Verified,kemi.balogun14example.com,08065205206
+124,EMEKA OKAFOR,Retail,FCT Abuja,10/12/2021,07-07-1993,Medium,NGN,Verified,emeka.okafor124@example.com,(+234)8067465280
+C0107,Tolu Afolabi,Retail ,Port-Harcourt,05/06/2019,1960-03-06,low,NGN,Pending,tolu.afolabi107@example.com,08064722138
+C0343,ADAEZE OKAFOR,Retail,lagos,2020-03-13,1985-10-10,NA,NGN,Verified,adaeze.okafor343@example.com,None
+C0043,chidi nwosu,Ret,FCT Abuja,07-21-2025,16 Jan 1986,<500k,usd,Verified,chidi.nwosu43@example.com,08065101507
+C0255,Femi Nwosu,Student,Port-Harcourt,04/06/2022,10 Jun 2002,Low,NGN,Verified,NA,+234 802 223 8510
+C0058,  Emeka Okonkwo ,RETAIL,ABUJA,05/08/2022,02-09-1975,Mid,NGN,Pending,emeka.okonkwo58@example.com,08076395419
+C0194,adaeze adeyemi,retail,Abuja,26 Dec 2019,09-26-1975,Low,ngn,Verified,?,0803125
+C0144,Segun Danjuma,Retail,Abuja,27 Oct 2018,1990-12-09,Medium,USD,Verified,segun.danjuma144@example.com,08028479467
+C0319,Musa Okonkwo,RETAIL,Lagos,28/08/2021,01-14-1975,Mid,NGN,VERIFIED,musa.okonkwo319@example.com,0804-141-5592
+C0185,Segun Abubakar,Retail ,kano,08/03/2019,1970-06-19,500k-2M,NGN,Pending,segun.abubakar185@example.com,0805-602-5859
+C0170,"Nwosu, Yusuf",STUDENT,Lagos,04/08/2022,06-05-2002,Low,NGN ,Verified,yusuf.nwosu170@example.com,08020762256
+C0265,hauwa okafor,Retail,Port Harcourt,07-28-2018,10-16-1960,MED,NGN,Verifed,hauwa.okafor265@example.com,0805-189-2147
+C0312,zainab nnamdi,Retail,Lagos,2025-11-13,27/05/1987,None,Naira,Pending,zainab.nnamdi312@example.com,+234 807 091 2793
+C0337,Lola Danjuma,retail,lagos,06-28-2021,18/06/1961,Medium,GBP,verified,lola.danjuma337@example.com,-
+C0273,AMARA AFOLABI,Retail,Lagos,01 Feb 2022,03 Jun 1966,Low,NGN,Verified,amara.afolabi273example.com,08076313899
+C0347,Tunde Danjuma,Ret,Lagos,03-31-2019,06-07-1992,null,USD,Verified,tunde.danjuma347@example.com,08027219234
+C0236,Dayo Nwosu,RETAIL,abuja,04-02-2025,10-09-1973,,NGN,Verified,dayo.nwosu236@example.com,08072576202
+C0334,tunde nnamdi,Retail ,Lagos State,2025-05-08,19 Sep 1965,<500k,US Dollar,Verified,TUNDE.NNAMDI334@EXAMPLE.COM,0801-412-7592
+C0192,chioma ogunleye,SME,Kano,24 Jan 2025,1976-05-31,500k-2M,NGN ,Verified,chioma.ogunleye192@example.com,+234 805 927 9643
+C0311,Ibrahim Bello,Retail,Lagos,08-24-2021,07-28-1996,MED,NGN,Verified,ibrahim.bello311@example.com,08070434422
+C0178,  Bola Balogun ,Retail,Abuja,2020-07-30,04/08/1996,Medium,EUR,Verified,BOLA.BALOGUN178@EXAMPLE.COM,08065687521
+C0216,Musa Okafor,Retail ,lagos ,12-19-2023,1986-07-16,MED,NGN ,Verified,musa.okafor216@example.com,+234 803 905 2337
+C0198,zainab ogunleye,SME,Lagos,2023-12-21,1980-10-24,Low,USD,Verified,zainab.ogunleye198example.com,08011601630
+C0309,Chioma Ogunleye,Retail,Abuja,2019-10-02,1995-08-17,High,USD,Verified,chioma.ogunleye309@example.com,+234 803 582 3462
+C0190,Emeka Okafor,Student,Lagos,09 Mar 2026,2003-01-22,null,NGN,Verified,emeka.okafor190example.com,0801-708-6964
+C0317,Lola Bello,Retail,NA,12/12/2020,1994-12-09,high,NGN,Verified,lola.bello317@example.com,08035349138
