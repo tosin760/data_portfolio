@@ -49,33 +49,55 @@ The project contains four datasets, each representing a different area of retail
 
 ### A. Customers Dataset
 
-The customer dataset contains 412 customer records and 11 columns.
+The original customer dataset contained 412 records and 11 columns. After duplicate removal and cleaning, the final dataset contains 407 unique customer records.
 
 It provides information about customer profiles, demographics and segmentation.
 
 | Column | Description |
 |---|---|
 | customer_id | Unique customer identifier |
-| Full Name | Customer's full name |
-| Segment | Customer segment |
-| City | Customer location |
-| Join Date | Date the customer joined the bank |
-| DOB | Customer date of birth |
+| full_name | Customer's full name |
+| segment | Customer segment |
+| city | Customer location |
+| join_date | Date the customer joined the bank |
+| dob | Customer date of birth |
 | income_band | Customer income category |
 | home_currency | Customer's home currency |
-| KYC Status | Customer verification status |
-| Email | Customer email address |
-| Phone | Customer phone number |
+| kyc_status | Customer verification status |
+| email | Customer email address |
+| phone | Customer phone number |
 
-**Planned analysis:**
-- Customer distribution by segment and location.
-- Customer age and income-band analysis.
-- Customer tenure analysis.
-- Customer activity by segment.
-- Customer transaction value and frequency.
-- Customer behaviour in relation to loan applications and loans.
+**Cleaning activities completed:**
+- Standardised column names and text values.
+- Removed five duplicate customer records.
+- Standardised customer segments, cities, income bands, currencies and KYC statuses.
+- Cleaned and validated email addresses and phone numbers.
+- Standardised mixed date formats.
+- Investigated suspicious dates, including future dates and placeholder dates.
+- Created additional analytical features: age, tenure in years and tenure groups.
+- Validated missing values, data types and customer ID uniqueness.
 
-**Current status:** Initial inspection completed; data cleaning and duplicate customer ID investigation are in progress.
+**Selected results:**
+
+| Metric | Result |
+|---|---:|
+| Original records | 412 |
+| Duplicate records removed | 5 |
+| Final records | 407 |
+| Average customer age | 41.12 years |
+| Average customer tenure | 4.17 years |
+| Retail customers | 228 |
+| Student customers | 90 |
+| Premium customers | 45 |
+| SME customers | 44 |
+
+**Data quality considerations:**
+
+Some missing values were retained because reliable replacement values were unavailable. These include city, date of birth, income band, email and phone.
+
+The income-band standardisation involved mapping inconsistent labels into low, medium and high categories. These mappings are working assumptions and should be interpreted in light of the available dataset documentation.
+
+**Current status:** Data cleaning and initial validation completed. Customer-level analysis will follow during data integration.
 
 ### B. Transactions Dataset
 
@@ -101,7 +123,18 @@ It provides information about banking activities, including transaction type, am
 | load_date | Warehouse record load date |
 | notes | Additional transaction information |
 
-**Analysis completed so far:**
+**Cleaning activities completed:**
+- Identified and investigated duplicate transaction IDs.
+- Used the documented warehouse load date to retain the latest version of repeated transaction records.
+- Standardised transaction types.
+- Standardised currency codes.
+- Cleaned financial and numerical fields.
+- Converted transaction amounts using exchange rates supplied in the dataset documentation.
+- Created transaction direction classifications.
+- Investigated mixed timestamp formats, missing timestamps and future-dated records.
+- Created validated timestamps and additional date/time features.
+
+**Initial analysis completed:**
 - Transaction activity over time.
 - Transaction performance by banking channel.
 - Mobile transaction performance by transaction type.
@@ -109,11 +142,21 @@ It provides information about banking activities, including transaction type, am
 - Branch transaction performance.
 - Transaction failures by branch and transaction type.
 
+**Selected findings:**
+- November recorded the highest transaction volume, with 461 transactions.
+- February recorded the lowest transaction volume, with 382 transactions.
+- Mobile banking had the highest channel failure rate at 8.40%.
+- Branch transactions recorded the highest channel success rate at 95.90%.
+- Mobile transfers had the highest failure rate among mobile transaction types at 12.24%.
+- Lagos Island recorded the highest branch failure rate at 5.54%.
+
+**Data quality considerations:** February and July recorded unusually high aggregate transaction values and require further investigation before financial conclusions are drawn. Historical and future-dated records were also identified and flagged rather than silently discarded.
+
 **Current status:** Initial data cleaning and exploratory analysis completed. Further customer-level analysis and data integration are planned.
 
 ### C. Applications Dataset
 
-The applications dataset contains 263 records and 7 columns.
+The original Applications dataset contained 263 records and 7 columns. After identifying and removing three duplicate application records, the final cleaned dataset contains 260 unique applications.
 
 It captures customer loan applications and the decisions made on those applications.
 
@@ -121,29 +164,61 @@ It captures customer loan applications and the decisions made on those applicati
 |---|---|
 | application_id | Unique application identifier |
 | customer_id | Customer identifier |
-| Application Date | Date the loan application was submitted |
-| Product | Loan product requested |
-| Requested Amount | Amount requested by the applicant |
-| Decision | Application decision |
-| Decision Date | Date the application decision was made |
+| application_date | Date the loan application was submitted |
+| product | Loan product requested |
+| requested_amount | Original requested amount |
+| decision | Application decision |
+| decision_date | Date the application decision was made |
 
-**Initial data-quality observations:**
-- Inconsistent application decision labels, such as `Approved`, `APPROVED`, `approved` and `Accepted`.
-- Variations in product naming and capitalization.
-- Multiple date formats in Application Date and Decision Date.
-- Requested Amount contains currency symbols, commas and numeric values.
-- Customer IDs contain inconsistent capitalization.
+Additional analytical and validation columns were created during cleaning, including original date values, date ambiguity flags, missing-date flags, decision chronology flags, requested currency and numeric requested amount.
 
-**Planned analysis:**
-- Loan application volume over time.
-- Application distribution by loan product.
-- Approval, rejection and decline rates.
-- Requested loan amounts by product.
-- Application decision turnaround time.
-- Application outcomes by customer segment and income band.
-- Customer application history.
+**Cleaning activities completed:**
 
-**Current status:** Initial inspection completed; cleaning and standardisation pending.
+- Standardised column names and text values.
+- Removed three duplicate application records.
+- Normalised application IDs and customer IDs.
+- Removed inconsistent hyphens from customer IDs.
+- Standardised product categories.
+- Consolidated decision labels into approved, declined and pending.
+- Parsed unambiguous application and decision dates.
+- Preserved ambiguous date values rather than making unsupported assumptions.
+- Extracted currency symbols from requested amounts.
+- Converted requested amounts into numeric values.
+- Validated missing values, duplicate IDs and numeric amounts.
+
+**Application decision distribution:**
+
+| Decision | Applications | Percentage |
+|---|---:|---:|
+| Approved | 178 | 68.46% |
+| Declined | 80 | 30.77% |
+| Pending | 2 | 0.77% |
+| **Total** | **260** | **100%** |
+
+**Product distribution:**
+
+| Product | Applications |
+|---|---:|
+| Personal | 75 |
+| Business | 62 |
+| Auto | 48 |
+| Education | 42 |
+| Mortgage | 33 |
+
+**Data quality considerations:**
+
+- 48 application dates contained ambiguous numeric formats and were left unparsed.
+- 56 decision dates contained ambiguous numeric formats and were left unparsed.
+- Two decision dates were missing or represented by placeholders.
+- One application had a decision date earlier than its application date and was flagged for review.
+- 188 requested amounts did not contain currency symbols. Their currencies remain classified as unknown.
+- The original date and amount values were retained for traceability.
+
+Decision standardisation treated `accepted` as approved, and `rejected` and `denied` as declined.
+
+All 260 requested amounts were successfully converted to numeric values. No missing, zero or negative numeric amounts were identified.
+
+**Current status:** Data cleaning and initial validation completed. Application and loan relationship analysis is planned.
 
 ### D. Loans Dataset
 
@@ -257,20 +332,108 @@ Created NGN-normalised and signed transaction amount fields.
 - Validated date ranges and currency mappings.
 - Prepared the cleaned dataset for exploratory analysis.
 
-### Customers, Applications and Loans — Cleaning Pending
+### Customers Dataset — Cleaning Completed
 
-The remaining datasets will undergo similar cleaning procedures, adapted to their specific data types and business rules.
+The customer dataset was cleaned and validated through the following steps:
+
+**1. Duplicate identification**
+- Identified five duplicate customer IDs.
+- Investigated duplicate records.
+- Removed duplicate records.
+- Confirmed 407 unique customer IDs remained.
+
+**2. Column and text standardisation**
+- Converted column names to snake_case.
+- Standardised whitespace and text casing.
+- Standardised customer segments, cities, income bands, currencies and KYC statuses.
+
+**3. Missing values and contact information**
+- Replaced placeholder values with missing values where appropriate.
+- Corrected identifiable email formatting issues.
+- Validated email syntax.
+- Standardised phone number formatting and validated Nigerian phone number patterns.
+- Retained missing contact details where no reliable replacement was available.
+
+**4. Date cleaning and feature engineering**
+- Standardised mixed date formats using a documented parsing approach.
+- Investigated future dates and placeholder dates in the date of birth field.
+- Created customer age using a fixed reference date of 9 December 2026.
+- Calculated customer tenure in years.
+- Created tenure groups.
+
+**5. Data validation**
+- Checked missing values and data types.
+- Validated age ranges.
+- Confirmed customer ID uniqueness.
+- Reviewed final dataset dimensions.
+
+The final cleaned dataset contains 407 records and 14 columns.
+
+### Applications Dataset — Cleaning Completed
+
+The Applications dataset was cleaned and validated through the following steps:
+
+**1. Duplicate identification**
+- Identified three duplicate application records.
+- Removed duplicate records.
+- Confirmed 260 unique application IDs remained.
+
+**2. Column and text standardisation**
+- Converted column names to snake_case.
+- Standardised application IDs and customer IDs.
+- Removed inconsistent hyphens from customer IDs.
+- Standardised product categories.
+
+**3. Application decision standardisation**
+
+Consolidated inconsistent decision labels into:
+
+- Approved
+- Declined
+- Pending
+
+The standardisation treated `accepted` as approved and `rejected` and `denied` as declined.
+
+**4. Date cleaning**
+- Investigated mixed date formats.
+- Parsed ISO dates and unambiguous numeric and month-name dates.
+- Left ambiguous numeric dates unparsed rather than guessing their formats.
+- Preserved original date values.
+- Created flags for ambiguous dates, missing dates and decision dates preceding application dates.
+- Identified one application with a decision date earlier than its application date.
+
+**5. Requested amount cleaning**
+- Extracted NGN, USD, GBP and EUR currency symbols.
+- Removed currency symbols and thousands separators from numeric values.
+- Converted all 260 requested amounts to numeric values.
+- Classified amounts without currency symbols as `unknown`.
+- Preserved the original requested amount column.
+
+**6. Data validation**
+- Confirmed no duplicate application IDs.
+- Checked missing values and data types.
+- Confirmed all requested amounts converted successfully.
+- Checked for zero and negative requested amounts.
+- Reviewed decision and product distributions.
+
+The final cleaned dataset contains 260 records and 16 columns.
+
+**Important limitation:** The currencies of 188 requested amounts could not be established from the available records. These amounts should not be treated as NGN or combined with other currencies without further evidence.
+
+### Loans Dataset — Cleaning Pending
+
+The Loans dataset will undergo similar cleaning procedures, adapted to its specific data types and business rules.
 
 Planned activities include:
 
-- Standardising column names.
+- Standardising loan IDs and customer IDs.
 - Investigating duplicate identifiers.
-- Handling missing values.
-- Standardising categorical fields.
-- Parsing date columns.
-- Cleaning numerical and financial fields.
-- Validating identifiers and relationships across datasets.
-- Creating clean analytical versions while preserving original data.
+- Cleaning loan types and statuses.
+- Investigating principal and outstanding balance formats.
+- Standardising interest rate and loan term representations.
+- Cleaning disbursement dates.
+- Validating loan records against approved applications.
+- Preserving original values where interpretation is uncertain.
 
 ---
 
@@ -389,19 +552,23 @@ The expected relationships between the datasets are:
 The intended relationship structure is:
 
 ```text
-                 CUSTOMERS
+                  CUSTOMERS
                      |
-          customer_id relationships
-             /       |       \
-            /        |        \
-    TRANSACTIONS APPLICATIONS  LOANS
+           customer_id relationships
+              /       |       \
+             /        |        \
+     TRANSACTIONS APPLICATIONS  LOANS
                        |
-                 application_id
+                  application_id
                        |
                       LOANS
 ```
 
 These relationships will be validated during data integration. Duplicate identifiers, unmatched records and one-to-many relationships will be investigated before merging.
+
+**Important business rules from the dataset documentation:**
+- The application record is the source of truth for the customer associated with a loan.
+- A loan should only exist for an approved application.
 
 ### Planned business questions
 
@@ -467,9 +634,10 @@ Further recommendations will be developed after customer, application and loan a
 - String and categorical standardisation
 - Date and time manipulation
 - Financial data cleaning
-- Currency conversion
+- Currency conversion and currency identification
 - Data validation
 - Exploratory Data Analysis
+- Feature engineering
 - DataFrame merging and integration
 - GroupBy and aggregation
 - KPI calculation
@@ -483,8 +651,6 @@ Further recommendations will be developed after customer, application and loan a
 
 Each dataset has its own folder, Jupyter Notebook and data folder.
 
-The intended structure is:
-
 ```text
 Pandas Project/
 │
@@ -493,31 +659,25 @@ Pandas Project/
 ├── Applications/
 │   ├── Applications.ipynb
 │   └── data/
-│       └── applications_messy.csv
 │
 ├── Customers/
 │   ├── Customers.ipynb
 │   └── data/
-│       └── customers_messy.csv
 │
 ├── Loans/
 │   ├── Loans.ipynb
 │   └── data/
-│       └── loans_messy.csv
 │
 └── Transactions/
     ├── Transactions.ipynb
     └── data/
-            └──raw/
-               └── transactions_messy.csv
-            └──clean/
-                └──transaction_analysis.csv
-                └── transactions_clean.csv
+        ├── raw/
+        └── clean/
 ```
 
-Cleaned datasets and visualisations can be added as the project develops.
+The exact filenames and data subfolder contents will reflect the files maintained in the repository.
 
-**Note:** The filenames shown above are illustrative. The actual filenames will reflect the files in the repository.
+Cleaned datasets and visualisations can be added as the project develops.
 
 ---
 
@@ -559,9 +719,9 @@ Open the relevant dataset folder and run its notebook.
 |---|---|---|
 | 1 | Transaction data cleaning | Completed |
 | 2 | Transaction exploratory analysis | Initial analysis completed |
-| 3 | Customer data inspection and cleaning | In progress |
-| 4 | Applications data cleaning | Pending |
-| 5 | Loans data cleaning | Pending |
+| 3 | Customer data cleaning and validation | Completed |
+| 4 | Applications data cleaning and validation | Completed |
+| 5 | Loans data cleaning and validation | Pending |
 | 6 | Dataset integration and validation | Pending |
 | 7 | Customer and lending analytics | Pending |
 | 8 | Consolidated visualisations and reporting | Pending |
@@ -572,9 +732,11 @@ Open the relevant dataset folder and run its notebook.
 
 This project demonstrates how multiple raw banking datasets can be transformed into structured analytical resources for business decision-making.
 
-The initial transaction analysis has revealed differences in transaction reliability across banking channels, transaction types and branches.
+The transaction analysis has revealed differences in transaction reliability across banking channels, transaction types and branches.
 
-The next stages will expand the analysis by integrating customer profiles, loan applications and loan records. This will provide a more comprehensive view of customer behaviour, lending activities and banking operations.
+The customer and application datasets have also undergone cleaning and validation, with important data-quality limitations documented rather than hidden or resolved through unsupported assumptions.
+
+The next stages will focus on cleaning the Loans dataset and integrating customer profiles, transactions, applications and loan records. This will provide a more comprehensive view of customer behaviour, lending activities and banking operations.
 
 The repository documents the complete process, including data-cleaning decisions, analytical methods, findings and lessons learned.
 
