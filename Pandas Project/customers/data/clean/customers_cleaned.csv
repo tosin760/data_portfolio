@@ -1,0 +1,408 @@
+customer_id,full_name,segment,city,join_date,dob,income_band,home_currency,kyc_status,email,phone,age,tenure_years,tenure_group
+C0264,Sani Ibe,sme,Lagos,2022-06-18,1975-11-17,medium,USD,verified,sani.ibe264@example.com,,51.0,4.48,3–5 years
+C0098,Zainab Salami,retail,Lagos,2025-04-01,1961-12-15,low,NGN,verified,zainab.salami98@example.com,+2348083353800,64.0,1.69,1–3 years
+C0350,Aisha Lawal,retail,Abuja,2024-08-22,1972-02-25,low,NGN,verified,aisha.lawal350@example.com,,54.0,2.3,1–3 years
+C0052,Funke Afolabi,premium,Port Harcourt,2023-08-05,1965-06-04,medium,NGN,verified,funke.afolabi52@example.com,+2348058140861,61.0,3.35,3–5 years
+C0314,"Ogunleye, Tunde",retail,Lagos,2026-02-13,1969-03-17,medium,NGN,rejected,tunde.ogunleye314@example.com,+2348045932411,57.0,0.82,Less than 1 year
+C0283,Yusuf Ibe,retail,Kano,2018-07-12,1965-05-07,medium,USD,rejected,yusuf.ibe283@example.con,+2348074818660,61.0,8.41,5+ years
+C0374,Tolu Danjuma,retail,Lagos,2021-01-02,1963-05-13,low,NGN,verified,tolu.danjuma374@example.com,,63.0,5.93,5+ years
+C0132,Bola Ibe,student,Kano,2024-07-16,2005-07-21,low,USD,verified,bola.ibe132@example.com,,21.0,2.4,1–3 years
+C0379,Adaeze Adeyemi,sme,Port Harcourt,2021-08-10,1970-03-13,medium,NGN,verified,adaeze.adeyemi379@example.com,+2348050194980,56.0,5.33,5+ years
+C0080,Zainab Balogun,student,Abuja,2025-02-18,2005-10-20,,NGN,verified,zainab.balogun80@example.com,+2348038327121,21.0,1.8,1–3 years
+C0285,Tunde Nwosu,student,Abuja,2024-03-06,2006-11-21,medium,NGN,verified,tunde.nwosu285@example.com,+2348026827519,20.0,2.76,1–3 years
+C0237,Aisha Danjuma,student,Kano,2022-02-27,2004-07-07,low,NGN,verified,aisha.danjuma237@example.com,+2348061791986,22.0,4.78,3–5 years
+C0147,Hauwa Salami,premium,,2021-02-04,1981-01-04,medium,NGN,verified,hauwa.salami147@example.com,+2348050990310,45.0,5.84,5+ years
+C0122,Kemi Nwosu,premium,Abuja,2019-05-26,1963-11-19,medium,NGN,rejected,kemi.nwosu122@example.com,,63.0,7.54,5+ years
+C0340,Emeka Eze,student,Port Harcourt,2026-08-01,2006-03-28,low,USD,verified,emeka.eze340@example.com,+2348076722867,20.0,0.36,Less than 1 year
+C0399,Ifeoma Afolabi,premium,Abuja,2024-08-20,1988-07-14,high,NGN,pending,ifeoma.afolabi399@example.com,+2348091973467,38.0,2.3,1–3 years
+C0095,Tunde Nwosu,retail,Lagos,2020-11-11,1967-07-09,medium,NGN,verified,tunde.nwosu95@example.com,+2348094675808,59.0,6.08,5+ years
+C0100,Tolu Adeyemi,retail,Lagos,2022-12-12,1990-04-10,low,NGN,verified,tolu.adeyemi100@example.com,+2348032090777,36.0,3.99,3–5 years
+C0085,Funke Nnamdi,sme,Kano,2023-04-04,1975-07-08,high,NGN,pending,funke.nnamdi85@example.com,+2348081177170,51.0,3.68,3–5 years
+C0246,Bola Danjuma,retail,Abuja,2025-04-06,1975-06-23,low,NGN,verified,bola.danjuma246@example.com,+2348067567222,51.0,1.68,1–3 years
+C0209,Zainab Balogun,retail,Lagos,2026-01-19,1987-08-28,low,USD,verified,zainab.balogun209@example.com,,39.0,0.89,Less than 1 year
+C0094,Adaeze Nwosu,retail,Port Harcourt,2022-08-31,1977-12-25,low,USD,verified,adaeze.nwosu94@example.com,+2348045256077,48.0,4.27,3–5 years
+C0048,Sani Okonkwo,retail,Abuja,2022-11-05,1968-06-18,low,NGN,verified,sani.okonkwo48@example.com,+2348091329384,58.0,4.09,3–5 years
+C0210,Ibrahim Lawal,retail,Port Harcourt,2018-02-04,1961-04-27,medium,NGN,verified,ibrahim.lawal210@example.con,+2348027148943,65.0,8.84,5+ years
+C0372,Amara Bello,sme,Abuja,2018-07-18,1962-04-10,medium,GBP,verified,amara.bello372@example.com,+2348042136228,64.0,8.39,5+ years
+C0249,Ngozi Ogunleye,student,Abuja,2023-06-18,2004-11-03,low,NGN,verified,ngozi.ogunleye249@example.con,+2348015647075,22.0,3.48,3–5 years
+C0199,Chidi Okonkwo,student,Lagos,2025-11-09,2002-08-24,,NGN,verified,chidi.okonkwo199@example.com,,24.0,1.08,1–3 years
+C0325,Emeka Salami,retail,Abuja,2021-05-18,1967-03-06,low,EUR,verified,emeka.salami325@example.com,+2348026205836,59.0,5.56,5+ years
+C0241,Femi Salami,sme,Kano,2018-09-05,1992-09-20,high,NGN,verified,femi.salami241@example.com,+2348061310134,34.0,8.26,5+ years
+C0129,Musa Danjuma,student,Lagos,2026-05-03,2007-01-03,low,USD,verified,musa.danjuma129@example.com,+2348079418716,19.0,0.6,Less than 1 year
+C0015,Tolu Lawal,student,Lagos,2025-01-24,1999-12-07,low,NGN,verified,tolu.lawal15@example.com,+2348026216039,27.0,1.87,1–3 years
+C0026,Ngozi Nwosu,retail,Abuja,2019-01-23,1998-01-12,low,NGN,pending,ngozi.nwosu26@example.com,+2348022498300,28.0,7.88,5+ years
+C0079,"Abubakar, Amara",premium,Abuja,2024-04-01,1999-01-16,high,NGN,verified,amara.abubakar79@example.com,+2348058746691,27.0,2.69,1–3 years
+C0152,Tunde Okonkwo,premium,Abuja,2025-09-27,1979-03-29,high,NGN,verified,tunde.okonkwo152@example.com,+2348058731652,47.0,1.2,1–3 years
+C0195,Hauwa Bello,student,Lagos,2022-08-10,2005-09-28,medium,NGN,failed_kyc,,,21.0,4.33,3–5 years
+C0154,Dayo Danjuma,student,Lagos,2024-08-25,2000-08-19,low,NGN,pending,dayo.danjuma154@example.com,,26.0,2.29,1–3 years
+C0103,Yusuf Balogun,retail,Abuja,2018-01-07,1996-07-13,high,NGN,verified,yusuf.balogun103@example.com,+2348076842956,30.0,8.92,5+ years
+C0243,Funke Eze,student,Kano,2024-10-21,2002-04-01,low,NGN,verified,funke.eze243@example.com,,24.0,2.13,1–3 years
+C0061,Tunde Lawal,sme,Abuja,2021-10-19,1960-07-11,medium,USD,verified,tunde.lawal61@example.com,,66.0,5.14,5+ years
+C0181,Tolu Lawal,retail,Port Harcourt,2025-05-23,1998-07-08,high,NGN,verified,tolu.lawal181@example.com,+2348011990933,28.0,1.55,1–3 years
+C0204,Emeka Okafor,student,,2024-09-18,2004-03-18,low,NGN,verified,emeka.okafor204@example.com,+2348090570186,22.0,2.22,1–3 years
+C0025,Femi Adeyemi,retail,Lagos,2022-08-30,1972-11-26,low,NGN,verified,femi.adeyemi25@example.com,+2348074700029,54.0,4.28,3–5 years
+C0183,Dayo Lawal,retail,Lagos,2018-04-14,1995-06-03,medium,USD,verified,dayo.lawal183@example.com,+2348058965598,31.0,8.65,5+ years
+C-0338,Segun Ogunleye,retail,,2021-05-10,1970-05-06,low,NGN,failed_kyc,segun.ogunleye338@example.com,+2348029579020,56.0,5.58,5+ years
+C0172,Amara Danjuma,retail,Lagos,2018-12-21,1999-04-14,low,USD,verified,amara.danjuma172@example.com,+2348057174432,27.0,7.97,5+ years
+C0219,Kemi Adeyemi,student,Port Harcourt,2026-04-21,2005-12-14,low,NGN,verified,kemi.adeyemi219@example.com,+2348017519380,20.0,0.64,Less than 1 year
+C0258,Ngozi Nwosu,student,Kano,2022-08-09,2002-05-13,low,NGN,pending,ngozi.nwosu258@example.com,+2348022506714,24.0,4.33,3–5 years
+C0252,Musa Adeyemi,premium,,2022-04-27,1986-02-15,high,EUR,verified,musa.adeyemi252@example.com,+2348038698908,40.0,4.62,3–5 years
+C0042,Funke Nnamdi,student,Kano,2024-01-08,2001-08-10,low,NGN,verified,funke.nnamdi42@example.com,+2348036974998,25.0,2.92,1–3 years
+C0188,Ibrahim Adeyemi,retail,Lagos,2018-06-21,1960-11-21,,NGN,rejected,ibrahim.adeyemi188@example.com,+2348064304013,66.0,8.47,5+ years
+C-0206,Dayo Salami,retail,Kano,2022-09-20,1977-06-13,low,NGN,verified,dayo.salami206@example.com,+2348055503697,49.0,4.22,3–5 years
+C0388,Bola Nwosu,sme,Abuja,2023-07-03,1983-04-06,medium,NGN,verified,bola.nwosu388@example.com,+2348032362719,43.0,3.44,3–5 years
+C0397,Emeka Nwosu,retail,Port Harcourt,2024-06-22,1965-07-18,high,NGN,verified,emeka.nwosu397@example.con,+2348077096708,61.0,2.46,1–3 years
+C0175,Ngozi Nwosu,premium,Lagos,2018-04-10,1992-12-15,high,USD,rejected,ngozi.nwosu175@example.com,+2348027301329,33.0,8.67,5+ years
+C0070,Emeka Salami,student,Kano,2024-02-24,2006-01-26,low,NGN,verified,emeka.salami70@example.com,+2348038835830,20.0,2.79,1–3 years
+C0011,Tolu Danjuma,retail,Lagos,2025-09-05,1999-07-26,medium,NGN,verified,tolu.danjuma11@example.com,,27.0,1.26,1–3 years
+C0272,Ifeoma Ogunleye,student,Lagos,2026-02-27,2001-03-04,low,NGN,verified,ifeoma.ogunleye272@example.com,+2348035585412,25.0,0.78,Less than 1 year
+C0119,Funke Balogun,student,Lagos,2024-02-05,1999-05-08,high,NGN,verified,funke.balogun119@example.com,+2348025693263,27.0,2.84,1–3 years
+C0019,Chioma Okafor,retail,Lagos,2019-11-03,1977-06-19,medium,NGN,verified,chioma.okafor19@example.com,+2348096741219,49.0,7.1,5+ years
+C0091,Zainab Nwosu,retail,Abuja,2023-12-11,1960-09-24,,NGN,verified,zainab.nwosu91@example.com,+2348014569019,66.0,3.0,1–3 years
+C0353,Kemi Bello,premium,Lagos,2020-08-31,1972-11-19,high,USD,verified,kemi.bello353@example.com,+2348030189991,54.0,6.27,5+ years
+C0040,Obinna Nnamdi,premium,Lagos,2018-05-06,1989-03-02,medium,NGN,verified,obinna.nnamdi40@example.com,+2348094960701,37.0,8.59,5+ years
+C0127,Tolu Nnamdi,premium,Abuja,2021-07-31,1979-02-24,high,NGN,verified,tolu.nnamdi127@example.com,+2348041398430,47.0,5.36,5+ years
+C0090,Zainab Nwosu,retail,Abuja,2022-12-09,1961-11-07,medium,USD,verified,zainab.nwosu90@example.com,+2348068857550,65.0,4.0,3–5 years
+C0116,Obinna Eze,student,Kano,2025-09-23,2005-11-21,medium,NGN,verified,obinna.eze116@example.com,+2348057073289,21.0,1.21,1–3 years
+C0232,Musa Bello,retail,Lagos,2018-02-17,1974-12-14,high,USD,verified,musa.bello232@example.com,+2348077303377,51.0,8.81,5+ years
+C0017,Segun Danjuma,student,Kano,2022-10-04,2005-02-13,low,NGN,pending,,+2348090280510,21.0,4.18,3–5 years
+C0259,Chidi Abubakar,retail,Port Harcourt,2019-02-19,1988-04-08,medium,GBP,verified,chidi.abubakar259@example.com,+2348054820406,38.0,7.8,5+ years
+C0253,Bola Lawal,student,,2024-09-14,2002-02-23,low,NGN,verified,bola.lawal253@example.com,+2348046900700,24.0,2.23,1–3 years
+C0261,Ifeoma Bello,student,Lagos,2022-02-18,2007-01-30,low,EUR,verified,ifeoma.bello261@example.com,+2348063075844,19.0,4.8,3–5 years
+C0375,Tunde Danjuma,retail,Lagos,2024-05-20,1961-03-20,low,USD,verified,tunde.danjuma375@example.com,+2348026402696,65.0,2.55,1–3 years
+C0056,"Nnamdi, Aisha",premium,Lagos,2019-04-28,1974-05-10,high,NGN,verified,aisha.nnamdi56@example.com,+2348045382871,52.0,7.62,5+ years
+C0115,Amara Nwosu,sme,Port Harcourt,2024-04-20,1973-05-13,high,NGN,pending,amara.nwosu115@example.con,+2348094481670,53.0,2.64,1–3 years
+C0112,Funke Bello,retail,Lagos,2020-04-30,1987-08-26,high,NGN,rejected,funke.bello112@example.com,+2348082239202,39.0,6.61,5+ years
+C0160,"Ogunleye, Tolu",retail,Abuja,2020-12-07,1973-11-06,medium,NGN,verified,tolu.ogunleye160@example.com,+2348071024246,53.0,6.0,5+ years
+310,Ifeoma Ogunleye,sme,Lagos,2019-02-16,1993-09-15,high,GBP,pending,ifeoma.ogunleye310@example.com,+2348020413721,33.0,7.81,5+ years
+C0165,Fatima Bello,student,Port Harcourt,2022-06-02,2005-02-28,medium,EUR,verified,fatima.bello165@example.com,+2348063370777,21.0,4.52,3–5 years
+C0093,Kemi Lawal,premium,Abuja,2019-05-16,1985-03-30,medium,EUR,verified,kemi.lawal93@example.com,+2348020197968,41.0,7.57,5+ years
+C0077,Ifeoma Abubakar,retail,Lagos,2024-07-28,1997-11-07,medium,NGN,verified,ifeoma.abubakar77@example.com,+2348044524517,29.0,2.37,1–3 years
+C0137,Chioma Ibe,student,Lagos,2022-05-17,2000-05-03,medium,NGN,verified,chioma.ibe137@example.com,+2348062096035,26.0,4.56,3–5 years
+C0123,Chioma Okafor,student,Kano,2024-05-17,2000-06-20,low,NGN,pending,chioma.okafor123@example.com,,26.0,2.56,1–3 years
+C0287,Chidi Danjuma,retail,Lagos,2019-02-19,1974-09-10,medium,NGN,verified,chidi.danjuma287@example.com,+2348035184613,52.0,7.8,5+ years
+C0235,"Ibe, Amara",retail,Lagos,2022-01-21,1961-01-11,,NGN,verified,amara.ibe235@example.com,+2348031160691,65.0,4.88,3–5 years
+C0003,Dayo Eze,retail,Port Harcourt,2025-07-09,,low,NGN,verified,dayo.eze3@example.com,+2348043757517,,1.42,1–3 years
+C0322,Dayo Salami,premium,Lagos,2025-11-24,1977-03-04,high,NGN,verified,dayo.salami322@example.com,+2348033227510,49.0,1.04,1–3 years
+C0227,Kemi Abubakar,retail,Lagos,2021-12-24,1981-11-22,medium,NGN,verified,kemi.abubakar227@example.com,+2348092980295,45.0,4.96,3–5 years
+C0223,Aisha Abubakar,retail,Port Harcourt,2023-02-21,1988-04-28,medium,NGN,pending,aisha.abubakar223@example.com,+2348025467899,38.0,3.8,3–5 years
+C0384,Chioma Okonkwo,premium,Port Harcourt,2024-03-20,1971-08-16,high,NGN,rejected,,+2348079555171,55.0,2.72,1–3 years
+C0030,Aisha Ibe,sme,Lagos,2023-09-07,1974-01-24,high,NGN,pending,aisha.ibe30@example.com,+2348049062210,52.0,3.26,3–5 years
+C0229,Obinna Ibe,student,Kano,2025-01-31,2006-03-11,medium,USD,verified,obinna.ibe229@example.com,+2348017933098,20.0,1.85,1–3 years
+C0226,Bola Abubakar,student,Lagos,2025-03-24,2006-12-10,medium,NGN,pending,,+2348048347255,19.0,1.71,1–3 years
+C0364,Femi Ibe,retail,Lagos,2025-04-06,1963-02-14,high,NGN,verified,femi.ibe364@example.com,+2348011519735,63.0,1.68,1–3 years
+C0266,Ibrahim Nwosu,retail,Lagos,2020-02-01,1991-06-28,medium,NGN,verified,ibrahim.nwosu266@example.com,+2348080006106,35.0,6.85,5+ years
+C0136,Obinna Okonkwo,student,Abuja,2025-06-08,2005-06-01,low,NGN,verified,obinna.okonkwo136@example.com,+2348048800602,21.0,1.5,1–3 years
+C0113,Obinna Bello,sme,Lagos,2020-09-20,,low,GBP,verified,obinna.bello113@example.com,+2348093375073,,6.22,5+ years
+C0068,Chidi Danjuma,sme,Port Harcourt,2023-12-21,1994-09-05,high,NGN,rejected,chidi.danjuma68@example.com,+2348078401935,32.0,2.97,1–3 years
+C0224,Kemi Ogunleye,retail,Kano,2020-02-09,1962-11-14,low,NGN,verified,kemi.ogunleye224@example.com,+2348013906032,64.0,6.83,5+ years
+C0348,Tolu Okafor,retail,Abuja,2025-08-26,1962-01-23,low,USD,verified,tolu.okafor348@example.com,+2348083776752,64.0,1.29,1–3 years
+C0164,Musa Salami,retail,Port Harcourt,2021-06-03,1967-08-20,low,NGN,verified,musa.salami164@example.com,+2348074567639,59.0,5.52,5+ years
+C0354,"Adeyemi, Femi",retail,Kano,2025-05-15,1992-02-09,low,USD,verified,femi.adeyemi354@example.com,+2348017037067,34.0,1.57,1–3 years
+C0050,Ifeoma Okonkwo,retail,Lagos,2025-06-27,1999-07-30,,NGN,verified,ifeoma.okonkwo50@example.com,+2348060272241,27.0,1.45,1–3 years
+C0020,Chidi Danjuma,sme,Lagos,2021-09-04,1990-08-17,medium,NGN,verified,chidi.danjuma20@example.com,+2348026290387,36.0,5.26,5+ years
+C0231,"Eze, Obinna",premium,Port Harcourt,2019-01-29,1978-09-24,high,NGN,verified,obinna.eze231@example.com,+2348048726196,48.0,7.86,5+ years
+C0033,Amara Okonkwo,retail,Lagos,2024-08-30,1980-10-02,high,NGN,pending,amara.okonkwo33@example.com,+2348060217143,46.0,2.28,1–3 years
+C0135,Chioma Nwosu,student,Port Harcourt,2023-03-24,1999-08-25,low,NGN,pending,chioma.nwosu135@example.com,+2348059274068,27.0,3.71,3–5 years
+C0177,Zainab Nnamdi,student,Kano,2025-09-24,2003-07-08,low,GBP,verified,zainab.nnamdi177@example.com,,23.0,1.21,1–3 years
+C0032,Lola Danjuma,retail,Abuja,2021-12-05,1974-02-16,medium,EUR,verified,lola.danjuma32@example.com,+2348097874641,52.0,5.01,5+ years
+C0089,Segun Eze,student,Kano,2023-09-21,2004-04-12,low,USD,verified,segun.eze89@example.com,+2348072903586,22.0,3.22,3–5 years
+C0295,Femi Nwosu,student,Lagos,2024-06-25,2005-09-11,low,GBP,verified,femi.nwosu295@example.com,+2348098118533,21.0,2.46,1–3 years
+C0161,Chioma Okonkwo,retail,Kano,2021-04-03,1991-02-18,low,USD,verified,chioma.okonkwo161@example.com,+2348072328931,35.0,5.68,5+ years
+C0267,Ifeoma Eze,student,Lagos,2022-11-02,2003-06-27,low,USD,verified,ifeoma.eze267@example.com,+2348014472323,23.0,4.1,3–5 years
+C0066,Zainab Adeyemi,retail,Kano,2018-05-31,1988-11-13,low,USD,verified,zainab.adeyemi66@example.com,+2348059148845,38.0,8.53,5+ years
+C0330,Emeka Lawal,student,Kano,2023-01-14,2006-08-09,low,NGN,verified,emeka.lawal330@example.com,,20.0,3.9,3–5 years
+C0105,Dayo Ibe,retail,Lagos,2025-07-29,1985-11-06,low,NGN,verified,dayo.ibe105@example.com,+2348081303284,41.0,1.36,1–3 years
+C0269,Femi Eze,retail,Abuja,2019-06-05,1966-05-29,,GBP,verified,femi.eze269@example.com,+2348054220787,60.0,7.51,5+ years
+C0326,Funke Nnamdi,retail,,2019-03-02,1960-08-18,low,NGN,verified,funke.nnamdi326@example.com,+2348054609963,66.0,7.77,5+ years
+C0059,Ngozi Ogunleye,student,Kano,2025-01-24,2004-10-17,low,NGN,verified,ngozi.ogunleye59@example.com,,22.0,1.87,1–3 years
+C0148,Ngozi Bello,retail,Kano,2026-01-02,1964-08-20,low,GBP,verified,ngozi.bello148@example.com,+2348065616660,62.0,0.93,Less than 1 year
+C0184,Dayo Afolabi,retail,Kano,2023-11-04,1986-05-17,medium,NGN,verified,dayo.afolabi184@example.com,,40.0,3.1,3–5 years
+C0336,Fatima Okafor,retail,Abuja,2022-12-05,1974-02-24,low,USD,verified,fatima.okafor336@example.com,+2348096192200,52.0,4.01,3–5 years
+C0197,Ibrahim Adeyemi,retail,Port Harcourt,2026-01-27,1965-11-12,high,USD,pending,ibrahim.adeyemi197@example.com,+2348080079168,61.0,0.87,Less than 1 year
+C0351,Sani Balogun,retail,Lagos,2021-01-18,1991-06-10,low,NGN,rejected,sani.balogun351@example.com,,35.0,5.89,5+ years
+C0106,Emeka Nwosu,retail,Kano,2023-02-20,1986-06-18,medium,NGN,verified,emeka.nwosu106@example.com,+2348031359146,40.0,3.8,3–5 years
+C0382,Bola Danjuma,retail,Lagos,2025-09-15,1997-08-05,high,NGN,verified,bola.danjuma382@example.com,+2348081579071,29.0,1.23,1–3 years
+C0005,Musa Bello,retail,Abuja,2025-11-23,1992-02-19,,USD,verified,musa.bello5@example.con,+2348059505484,34.0,1.04,1–3 years
+C0009,Zainab Abubakar,retail,Kano,2023-02-15,1990-03-31,high,NGN,verified,zainab.abubakar9@example.com,+2348083233523,36.0,3.81,3–5 years
+C0053,Zainab Lawal,retail,Abuja,2018-12-26,1996-04-06,low,NGN,verified,zainab.lawal53@example.com,+2348098866676,30.0,7.95,5+ years
+C0109,Femi Lawal,student,Abuja,2024-02-28,2002-01-26,low,NGN,verified,femi.lawal109@example.com,+2348049916108,24.0,2.78,1–3 years
+C0057,Emeka Bello,premium,Lagos,2024-04-18,1994-08-25,medium,EUR,verified,emeka.bello57@example.com,+2348071480303,32.0,2.64,1–3 years
+C0301,Kemi Adeyemi,retail,Kano,2018-03-01,1966-06-09,low,NGN,verified,kemi.adeyemi301@example.com,,60.0,8.77,5+ years
+C0341,Emeka Lawal,student,Lagos,2022-09-30,2004-05-16,low,NGN,verified,emeka.lawal341@example.com,+2348027661984,22.0,4.19,3–5 years
+C0046,Hauwa Okonkwo,retail,Lagos,2023-10-17,1996-04-06,low,NGN,verified,hauwa.okonkwo46@example.con,+2348078284809,30.0,3.15,3–5 years
+C-0104,"Ibe, Dayo",sme,Lagos,2018-07-12,1993-04-23,low,GBP,verified,,+2348043861735,33.0,8.41,5+ years
+C0153,Lola Balogun,student,Abuja,2024-04-04,2005-01-09,low,NGN,verified,lola.balogun153@example.com,+2348012790719,21.0,2.68,1–3 years
+C0075,Tolu Danjuma,sme,Port Harcourt,2022-08-23,1988-05-10,high,NGN,verified,tolu.danjuma75@example.com,+2348013893609,38.0,4.3,3–5 years
+131,Tolu Danjuma,student,Lagos,2025-08-17,2003-10-04,low,NGN,rejected,tolu.danjuma131@example.com,+2348024294785,23.0,1.31,1–3 years
+C0373,Ifeoma Afolabi,retail,,2019-08-29,1977-07-05,low,NGN,verified,ifeoma.afolabi373@example.com,,49.0,7.28,5+ years
+C0240,Musa Okonkwo,retail,Kano,2021-01-12,1968-06-13,high,NGN,rejected,musa.okonkwo240@example.com,+2348058482694,58.0,5.91,5+ years
+C0073,Dayo Ibe,premium,Kano,2019-06-22,1995-10-07,,USD,pending,dayo.ibe73@example.com,+2348099475391,31.0,7.47,5+ years
+C0130,Tolu Ibe,retail,Lagos,2018-08-01,1968-11-19,low,NGN,verified,tolu.ibe130@example.com,+2348052711459,58.0,8.36,5+ years
+C0222,Musa Ogunleye,retail,Kano,2018-05-14,1997-02-22,high,NGN,verified,musa.ogunleye222@example.com,+2348095085570,29.0,8.57,5+ years
+C0307,Fatima Adeyemi,student,Kano,2023-10-23,,high,NGN,pending,fatima.adeyemi307@example.com,+2348055980742,,3.13,3–5 years
+C0162,Sani Eze,student,Port Harcourt,2024-11-12,2003-11-03,low,USD,verified,sani.eze162@example.com,,23.0,2.07,1–3 years
+C0394,Ifeoma Ibe,student,Lagos,2025-06-10,2004-10-28,low,EUR,verified,ifeoma.ibe394@example.con,+2348095827433,22.0,1.5,1–3 years
+C0006,Emeka Ogunleye,retail,Lagos,2023-08-04,1998-11-25,medium,NGN,pending,emeka.ogunleye6@example.com,+2348090552815,28.0,3.35,3–5 years
+C0299,Lola Afolabi,sme,Abuja,2023-01-02,1965-02-11,medium,NGN,verified,lola.afolabi299@example.com,+2348083588126,61.0,3.93,3–5 years
+C0346,Musa Ibe,student,Port Harcourt,2025-12-07,2004-06-17,low,NGN,verified,musa.ibe346@example.com,+2348023287551,22.0,1.0,Less than 1 year
+C0118,Segun Nwosu,retail,Kano,2018-04-30,1964-10-18,low,USD,verified,segun.nwosu118@example.com,+2348092916187,62.0,8.61,5+ years
+C0072,Funke Ibe,sme,Kano,2025-04-19,1977-08-01,high,NGN,verified,funke.ibe72@example.com,+2348035374331,49.0,1.64,1–3 years
+C0083,Kemi Danjuma,retail,Lagos,2021-01-23,1997-09-13,high,NGN,verified,kemi.danjuma83@example.com,+2348024423415,29.0,5.88,5+ years
+C0390,Sani Balogun,retail,Kano,2023-09-28,1978-08-06,high,NGN,verified,sani.balogun390@example.com,+2348034368559,48.0,3.2,3–5 years
+C0268,Adaeze Lawal,retail,,2020-12-31,1969-05-16,high,NGN,verified,adaeze.lawal268@example.con,+2348089486631,57.0,5.94,5+ years
+C0037,Fatima Eze,premium,Kano,2022-10-06,1985-12-07,high,NGN,verified,fatima.eze37@example.com,,41.0,4.18,3–5 years
+C0277,Aisha Eze,retail,Abuja,2021-01-26,1996-10-17,low,NGN,rejected,aisha.eze277@example.com,+2348049571252,30.0,5.87,5+ years
+C0385,Tunde Danjuma,retail,Abuja,2018-04-19,1970-03-20,low,USD,verified,tunde.danjuma385@example.com,+2348093833602,56.0,8.64,5+ years
+C0049,Ibrahim Abubakar,student,Lagos,2026-05-10,2005-01-10,low,USD,verified,ibrahim.abubakar49@example.com,+2348034108605,21.0,0.58,Less than 1 year
+C0169,Femi Abubakar,retail,Lagos,2023-08-25,1981-01-06,medium,NGN,pending,femi.abubakar169@example.com,,45.0,3.29,3–5 years
+C0041,"Okafor, Zainab",sme,Lagos,2025-01-15,1970-11-22,high,USD,pending,zainab.okafor41@example.com,+2348078265854,56.0,1.9,1–3 years
+C0171,Chidi Okafor,retail,Abuja,2018-07-23,1998-02-10,medium,GBP,pending,chidi.okafor171@example.com,+2348010462465,28.0,8.38,5+ years
+C0126,Segun Eze,retail,Port Harcourt,2019-02-24,1991-03-03,high,NGN,verified,segun.eze126@example.con,+2348020174959,35.0,7.79,5+ years
+C0096,Ifeoma Danjuma,premium,Kano,2018-05-26,1975-12-15,high,NGN,verified,ifeoma.danjuma96@example.com,+2348079187742,50.0,8.54,5+ years
+C0233,Lola Adeyemi,retail,Lagos,2022-11-27,1993-08-09,medium,USD,verified,lola.adeyemi233@example.com,+2348034328805,33.0,4.03,3–5 years
+C0200,Tolu Lawal,retail,Kano,2025-11-28,1967-01-10,high,NGN,pending,tolu.lawal200@example.com,+2348094297440,59.0,1.03,1–3 years
+C0029,Amara Adeyemi,premium,Port Harcourt,2020-12-16,1964-04-28,medium,NGN,verified,amara.adeyemi29@example.com,,62.0,5.98,5+ years
+306,Dayo Nnamdi,retail,Abuja,2020-12-15,1985-09-13,low,NGN,verified,dayo.nnamdi306@example.com,+2348098711864,41.0,5.98,5+ years
+C0328,Lola Balogun,student,Lagos,2025-09-02,2000-02-22,low,EUR,verified,lola.balogun328@example.com,+2348065124061,26.0,1.27,1–3 years
+C0008,Ifeoma Ibe,retail,Lagos,2025-07-09,1964-08-07,medium,USD,verified,ifeoma.ibe8@example.com,+2348029114289,62.0,1.42,1–3 years
+C0313,Tunde Abubakar,retail,Lagos,2024-02-01,1963-09-13,,USD,verified,tunde.abubakar313@example.com,+2348077742761,63.0,2.85,1–3 years
+C0212,Yusuf Abubakar,retail,Kano,2018-07-29,1991-06-27,high,NGN,verified,yusuf.abubakar212@example.com,+2348030571340,35.0,8.36,5+ years
+C0174,Bola Lawal,sme,Kano,2018-03-25,1998-10-28,medium,NGN,verified,bola.lawal174@example.com,+2348033257065,28.0,8.71,5+ years
+C0196,Ngozi Afolabi,retail,Abuja,2019-06-30,1996-05-23,medium,USD,verified,ngozi.afolabi196@example.com,+2348095438666,30.0,7.44,5+ years
+C0345,Aisha Ibe,retail,Lagos,2020-05-25,1967-11-28,medium,EUR,verified,aisha.ibe345@example.com,+2348060956554,59.0,6.54,5+ years
+C0062,Aisha Ibe,student,Lagos,2024-07-25,2004-10-10,low,USD,verified,aisha.ibe62@example.com,+2348020601584,22.0,2.37,1–3 years
+C0078,Dayo Ogunleye,retail,Abuja,2019-04-01,1978-12-19,low,USD,verified,dayo.ogunleye78@example.com,+2348032906819,47.0,7.69,5+ years
+C0176,Emeka Adeyemi,sme,Lagos,2022-02-15,1985-01-12,high,NGN,verified,emeka.adeyemi176@example.com,+2348089776115,41.0,4.81,3–5 years
+C0282,Tunde Ibe,retail,Abuja,2023-05-01,1981-03-05,low,NGN,verified,tunde.ibe282@example.com,,45.0,3.61,3–5 years
+C0381,Amara Afolabi,retail,Lagos,2018-10-06,1972-02-21,medium,NGN,verified,amara.afolabi381@example.com,+2348089863648,54.0,8.18,5+ years
+C0038,Dayo Abubakar,retail,Lagos,2024-02-02,1961-04-10,high,NGN,verified,dayo.abubakar38@example.com,+2348084477168,65.0,2.85,1–3 years
+C0167,Fatima Okafor,student,Kano,2023-10-05,,low,NGN,verified,fatima.okafor167@example.com,+2348016892986,,3.18,3–5 years
+C0173,Femi Okafor,premium,Kano,2019-07-21,,high,NGN,verified,,+2348022558464,,7.39,5+ years
+C0298,Tolu Ogunleye,student,,2024-08-16,2002-03-31,medium,NGN,verified,tolu.ogunleye298@example.com,+2348028273739,24.0,2.31,1–3 years
+C0358,Bola Lawal,student,Port Harcourt,2022-09-30,2004-07-27,medium,NGN,verified,bola.lawal358@example.com,+2348062452546,22.0,4.19,3–5 years
+C0150,Ngozi Okafor,retail,Lagos,2018-05-04,1974-02-19,medium,NGN,verified,ngozi.okafor150@example.com,+2348052734192,52.0,8.6,5+ years
+C0275,Ifeoma Adeyemi,retail,Lagos,2024-04-02,1996-04-18,,NGN,verified,ifeoma.adeyemi275@example.com,,30.0,2.69,1–3 years
+C0395,Fatima Abubakar,retail,Lagos,2022-05-07,1971-11-11,medium,NGN,verified,fatima.abubakar395@example.com,+2348059170823,55.0,4.59,3–5 years
+C0318,Ibrahim Okonkwo,student,Lagos,2022-11-27,1999-12-05,low,EUR,verified,ibrahim.okonkwo318@example.com,+2348060901527,27.0,4.03,3–5 years
+C0292,Femi Nwosu,student,Lagos,2026-02-21,1999-12-11,low,USD,verified,femi.nwosu292@example.com,+2348074422393,26.0,0.8,Less than 1 year
+C0242,Yusuf Ogunleye,retail,Abuja,2021-02-18,1991-04-12,low,EUR,pending,yusuf.ogunleye242@example.com,+2348032888322,35.0,5.8,5+ years
+C0284,Segun Danjuma,retail,Lagos,2023-01-30,1982-12-07,medium,NGN,verified,segun.danjuma284@example.com,+2348087959852,44.0,3.86,3–5 years
+C0377,Yusuf Okafor,retail,Port Harcourt,2025-06-30,1983-10-30,medium,NGN,rejected,yusuf.okafor377@example.com,,43.0,1.44,1–3 years
+C0251,Obinna Lawal,retail,Abuja,2023-07-07,1980-12-11,low,NGN,verified,obinna.lawal251@example.con,+2348050537092,45.0,3.43,3–5 years
+C0362,Sani Adeyemi,retail,Port Harcourt,2026-05-29,1990-04-01,medium,USD,pending,,+2348054656145,36.0,0.53,Less than 1 year
+C0139,Aisha Okonkwo,sme,Lagos,2021-06-30,1966-09-16,high,NGN,verified,aisha.okonkwo139@example.com,+2348081964767,60.0,5.44,5+ years
+C0012,Amara Afolabi,retail,Port Harcourt,2023-07-30,1996-03-29,,NGN,verified,amara.afolabi12@example.com,+2348014512393,30.0,3.36,3–5 years
+C0327,Tolu Nnamdi,sme,Port Harcourt,2022-06-17,1965-06-15,high,NGN,verified,tolu.nnamdi327@example.com,+2348036000374,61.0,4.48,3–5 years
+C0291,Adaeze Danjuma,retail,Lagos,2023-08-27,1981-08-03,medium,NGN,verified,adaeze.danjuma291@example.com,+2348048568733,45.0,3.29,3–5 years
+C0356,Segun Okonkwo,retail,Kano,2018-08-12,1969-12-29,medium,USD,verified,,+2348087082547,56.0,8.33,5+ years
+C0114,Yusuf Okonkwo,retail,Kano,2019-05-28,1979-12-15,medium,NGN,verified,yusuf.okonkwo114@example.com,+2348017942225,46.0,7.53,5+ years
+C0142,Ngozi Danjuma,retail,Port Harcourt,2018-05-08,1964-08-15,medium,NGN,verified,ngozi.danjuma142@example.com,+2348058239104,62.0,8.59,5+ years
+C0069,Chioma Afolabi,premium,Abuja,2022-01-14,1968-02-16,high,NGN,verified,chioma.afolabi69@example.com,+2348033400541,58.0,4.9,3–5 years
+C0376,Chidi Balogun,student,Abuja,2025-03-04,2001-01-05,low,NGN,verified,chidi.balogun376@example.com,+2348011660365,25.0,1.77,1–3 years
+C0082,Hauwa Salami,student,Kano,2025-01-25,2000-08-16,medium,NGN,verified,hauwa.salami82@example.com,+2348046068525,26.0,1.87,1–3 years
+C0189,Segun Adeyemi,sme,Lagos,2020-04-18,1971-09-02,medium,GBP,pending,segun.adeyemi189@example.com,,55.0,6.64,5+ years
+C0133,Kemi Ogunleye,retail,Lagos,2023-05-20,1960-06-13,medium,NGN,verified,kemi.ogunleye133@example.com,+2348090958771,66.0,3.56,3–5 years
+C0256,"Balogun, Zainab",sme,Lagos,2024-03-04,1981-11-21,medium,EUR,verified,zainab.balogun256@example.com,+2348070085500,45.0,2.77,1–3 years
+C0378,Segun Balogun,retail,Lagos,2023-09-19,1994-07-28,medium,USD,verified,segun.balogun378@example.com,+2348047175609,32.0,3.22,3–5 years
+C0022,Ibrahim Okafor,sme,Lagos,2020-11-03,1989-01-12,high,NGN,verified,ibrahim.okafor22@example.com,+2348016467611,37.0,6.1,5+ years
+C0117,Kemi Nnamdi,retail,Lagos,2022-05-06,1987-12-09,high,NGN,verified,kemi.nnamdi117@example.com,+2348042749614,39.0,4.59,3–5 years
+C0156,"Ogunleye, Ibrahim",retail,Lagos,2023-04-29,1975-01-10,high,EUR,verified,ibrahim.ogunleye156@example.com,+2348096255253,51.0,3.61,3–5 years
+C0065,Dayo Eze,premium,Abuja,2023-04-13,1989-07-05,high,NGN,verified,dayo.eze65@example.com,+2348052656849,37.0,3.66,3–5 years
+C0370,"Lawal, Bola",retail,Lagos,2024-08-22,1992-03-08,low,NGN,pending,bola.lawal370@example.com,+2348071214383,34.0,2.3,1–3 years
+C0391,Segun Lawal,student,Lagos,2024-10-08,2002-01-12,low,USD,verified,segun.lawal391@example.com,+2348089476253,24.0,2.17,1–3 years
+C0302,Kemi Balogun,retail,Lagos,2021-07-10,1969-08-31,medium,GBP,verified,kemi.balogun302@example.com,+2348016230344,57.0,5.42,5+ years
+C0218,Sani Salami,retail,Port Harcourt,2024-04-05,1972-04-01,medium,NGN,verified,sani.salami218@example.com,,54.0,2.68,1–3 years
+C0182,Hauwa Adeyemi,student,Kano,2023-09-28,2000-09-24,low,USD,verified,hauwa.adeyemi182@example.com,+2348049471331,26.0,3.2,3–5 years
+C0159,Bola Afolabi,retail,Port Harcourt,2026-04-21,1998-08-04,low,USD,verified,bola.afolabi159@example.com,,28.0,0.64,Less than 1 year
+C0371,Segun Ogunleye,sme,Lagos,2021-06-18,1985-03-27,high,NGN,verified,segun.ogunleye371@example.con,+2348064315640,41.0,5.48,5+ years
+C0230,Segun Danjuma,premium,Lagos,2021-09-05,1968-01-10,high,NGN,verified,segun.danjuma230@example.com,+2348038923132,58.0,5.26,5+ years
+C0349,Fatima Ibe,student,Lagos,2023-03-25,2002-09-12,medium,NGN,failed_kyc,fatima.ibe349@example.com,+2348070024531,24.0,3.71,3–5 years
+C0239,Aisha Okafor,retail,Lagos,2025-04-21,1989-03-19,high,USD,verified,aisha.okafor239@example.com,,37.0,1.63,1–3 years
+C0202,Adaeze Bello,premium,Lagos,2022-01-20,1975-04-11,high,NGN,pending,adaeze.bello202@example.com,,51.0,4.88,3–5 years
+C0331,Aisha Okonkwo,retail,Lagos,2025-10-20,1999-06-23,low,NGN,verified,aisha.okonkwo331@example.com,,27.0,1.14,1–3 years
+C0125,Ibrahim Okafor,retail,Abuja,2019-03-23,1975-09-14,high,NGN,verified,ibrahim.okafor125@example.com,+2348090867200,51.0,7.72,5+ years
+C0155,Ngozi Bello,student,,2023-07-04,2006-03-28,high,NGN,rejected,ngozi.bello155@example.com,+2348071761686,20.0,3.43,3–5 years
+C0228,Musa Nnamdi,retail,Lagos,2021-09-12,1973-01-15,medium,NGN,verified,musa.nnamdi228@example.com,+2348094235602,53.0,5.24,5+ years
+C0393,Fatima Danjuma,sme,Kano,2018-07-12,1986-03-22,medium,NGN,verified,fatima.danjuma393@example.com,+2348045047090,40.0,8.41,5+ years
+C0018,Musa Bello,retail,Lagos,2019-09-07,1995-02-21,medium,NGN,verified,musa.bello18@example.com,+2348062399581,31.0,7.26,5+ years
+C-0220,Ngozi Danjuma,retail,Lagos,2024-05-19,1982-06-21,low,NGN,verified,ngozi.danjuma220@example.com,+2348064250519,44.0,2.56,1–3 years
+C0201,Aisha Nnamdi,retail,Port Harcourt,2022-01-07,1961-09-10,high,NGN,verified,aisha.nnamdi201@example.com,+2348072683841,65.0,4.92,3–5 years
+C0248,Chioma Ogunleye,retail,Abuja,2021-10-20,1968-06-06,high,NGN,verified,chioma.ogunleye248@example.com,+2348045074590,58.0,5.14,5+ years
+C0047,Sani Ibe,retail,Lagos,2021-06-25,1961-11-12,medium,NGN,verified,sani.ibe47@example.com,+2348035471405,65.0,5.46,5+ years
+C0296,Dayo Danjuma,student,Abuja,2024-02-13,2005-08-28,low,NGN,verified,dayo.danjuma296@example.com,+2348019450998,21.0,2.82,1–3 years
+C0245,Musa Ibe,student,Lagos,2024-11-13,2001-11-04,low,NGN,verified,musa.ibe245@example.com,,25.0,2.07,1–3 years
+C0315,"Ogunleye, Lola",retail,Kano,2020-08-25,1982-04-14,low,NGN,verified,lola.ogunleye315@example.com,+2348081612717,44.0,6.29,5+ years
+C0179,Ngozi Bello,retail,Kano,2024-07-10,1980-10-21,medium,USD,verified,ngozi.bello179@example.com,+2348022227455,46.0,2.41,1–3 years
+C0207,Funke Okafor,premium,Lagos,2026-02-24,1973-07-19,high,NGN,verified,funke.okafor207@example.com,+2348080329766,53.0,0.79,Less than 1 year
+C0234,Amara Abubakar,retail,Port Harcourt,2023-11-04,1996-01-21,low,NGN,verified,amara.abubakar234@example.com,+2348013888078,30.0,3.1,3–5 years
+C0357,Fatima Nwosu,premium,Lagos,2021-06-29,1984-09-24,high,NGN,verified,fatima.nwosu357@example.com,+2348066958462,42.0,5.45,5+ years
+C0369,Amara Okonkwo,retail,Lagos,2022-05-10,1964-06-24,medium,USD,verified,amara.okonkwo369@example.com,+2348054461620,62.0,4.58,3–5 years
+C0398,Aisha Nnamdi,sme,Abuja,2021-12-28,1981-09-26,high,USD,verified,aisha.nnamdi398@example.com,,45.0,4.95,3–5 years
+C0168,Tolu Adeyemi,premium,Lagos,2020-03-25,1993-09-26,high,USD,verified,tolu.adeyemi168@example.com,+2348039373988,33.0,6.71,5+ years
+C0324,Funke Eze,student,Port Harcourt,2025-03-31,2000-07-22,low,NGN,verified,funke.eze324@example.com,+2348016325197,26.0,1.69,1–3 years
+C0250,Fatima Ibe,retail,Lagos,2019-12-01,,low,NGN,verified,fatima.ibe250@example.com,+2348053843949,,7.02,5+ years
+C0386,Kemi Bello,premium,Abuja,2018-03-30,1992-09-15,high,NGN,pending,kemi.bello386@example.com,+2348090688981,34.0,8.7,5+ years
+C0110,Ibrahim Balogun,sme,Lagos,2021-07-06,1996-09-11,high,USD,verified,ibrahim.balogun110@example.com,+2348014111824,30.0,5.43,5+ years
+C0145,Hauwa Danjuma,retail,Lagos,2020-10-26,1986-05-17,medium,NGN,verified,hauwa.danjuma145@example.com,+2348035187945,40.0,6.12,5+ years
+C0389,Yusuf Okafor,student,Lagos,2025-06-28,2005-01-11,low,NGN,pending,yusuf.okafor389@example.com,+2348097910674,21.0,1.45,1–3 years
+C0081,Ibrahim Balogun,retail,Lagos,2024-12-23,1990-11-09,low,USD,verified,ibrahim.balogun81@example.com,+2348096047701,36.0,1.96,1–3 years
+C0034,Sani Abubakar,sme,Kano,2021-12-30,1962-08-02,medium,NGN,verified,sani.abubakar34@example.com,,64.0,4.94,3–5 years
+C0121,Emeka Okonkwo,retail,Lagos,2025-01-13,1978-07-25,low,NGN,pending,emeka.okonkwo121@example.com,,48.0,1.9,1–3 years
+C0214,Tolu Adeyemi,premium,Lagos,2022-12-06,1980-01-30,medium,NGN,verified,tolu.adeyemi214@example.com,,46.0,4.01,3–5 years
+C0071,Ngozi Lawal,retail,Abuja,2019-06-03,1983-01-16,high,USD,verified,ngozi.lawal71@example.com,+2348075576576,43.0,7.52,5+ years
+C0163,Bola Lawal,retail,Port Harcourt,2019-06-15,1971-02-01,medium,NGN,pending,bola.lawal163@example.com,+2348052625260,55.0,7.49,5+ years
+C0238,Chioma Afolabi,student,Abuja,2025-08-30,2005-11-05,low,NGN,verified,chioma.afolabi238@example.com,+2348046459668,21.0,1.28,1–3 years
+C0054,"Ogunleye, Zainab",retail,Abuja,2026-12-02,1989-06-22,low,NGN,verified,zainab.ogunleye54@example.com,+2348036371862,37.0,0.02,Less than 1 year
+C0303,Chioma Abubakar,retail,Port Harcourt,2022-03-08,1996-11-13,low,NGN,verified,chioma.abubakar303@example.com,+2348055246432,30.0,4.76,3–5 years
+C0270,Dayo Eze,student,Port Harcourt,2023-07-05,2002-06-16,low,NGN,verified,dayo.eze270@example.com,,24.0,3.43,3–5 years
+C0055,Musa Ogunleye,retail,Port Harcourt,2021-12-05,1978-05-18,low,NGN,verified,musa.ogunleye55@example.com,+2348069280182,48.0,5.01,5+ years
+C0316,Kemi Nnamdi,student,Kano,2025-11-12,2001-12-31,medium,NGN,pending,kemi.nnamdi316@example.com,+2348037046566,24.0,1.07,1–3 years
+C0158,Funke Abubakar,retail,Lagos,2020-05-31,1987-04-09,medium,NGN,verified,funke.abubakar158@example.com,+2348075725729,39.0,6.52,5+ years
+C0063,Segun Danjuma,retail,Port Harcourt,2019-10-01,1974-10-20,low,EUR,verified,segun.danjuma63@example.com,+2348032921388,52.0,7.19,5+ years
+C0211,Amara Ibe,retail,Abuja,2025-01-18,1996-01-13,low,GBP,verified,amara.ibe211@example.com,+2348092914505,30.0,1.89,1–3 years
+C0392,Segun Bello,retail,Kano,2024-07-12,1982-06-18,medium,NGN,verified,segun.bello392@example.com,+2348092787246,44.0,2.41,1–3 years
+C0247,Sani Salami,retail,Kano,2023-08-12,1968-07-25,medium,NGN,verified,sani.salami247@example.com,+2348095947166,58.0,3.33,3–5 years
+C0215,Femi Okonkwo,student,Lagos,2023-08-17,2002-05-11,low,EUR,verified,femi.okonkwo215@example.com,+2348098275029,24.0,3.31,3–5 years
+C0099,Kemi Nwosu,premium,Abuja,2018-08-07,1984-04-18,high,NGN,verified,kemi.nwosu99@example.com,+2348072280141,42.0,8.34,5+ years
+C0007,Obinna Afolabi,retail,Abuja,2024-04-29,,medium,USD,verified,obinna.afolabi7@example.com,+2348087244482,,2.61,1–3 years
+C0074,Funke Abubakar,retail,Lagos,2019-07-25,1972-01-01,medium,USD,verified,,+2348071376986,54.0,7.38,5+ years
+C0262,Ibrahim Ogunleye,retail,Kano,2026-01-02,1977-05-24,high,NGN,rejected,ibrahim.ogunleye262@example.com,+2348093769122,49.0,0.93,Less than 1 year
+C0274,Hauwa Afolabi,retail,Lagos,2025-08-27,1996-01-30,low,USD,verified,hauwa.afolabi274@example.com,,30.0,1.28,1–3 years
+C0002,Lola Ibe,premium,Kano,2023-07-04,1993-08-09,high,USD,verified,lola.ibe2@example.com,+2348010340220,33.0,3.43,3–5 years
+C0260,Yusuf Ogunleye,retail,Port Harcourt,2021-08-29,1984-01-29,low,NGN,verified,yusuf.ogunleye260@example.com,+2348097304266,42.0,5.28,5+ years
+C0021,Ngozi Ogunleye,retail,Abuja,2024-08-18,1983-04-23,medium,NGN,verified,ngozi.ogunleye21@example.com,+2348071581409,43.0,2.31,1–3 years
+C0342,Lola Okafor,retail,Abuja,2024-04-28,1999-03-06,low,NGN,verified,lola.okafor342@example.com,+2348028995682,27.0,2.61,1–3 years
+C0323,Funke Nwosu,retail,Kano,2023-07-09,1993-06-10,medium,USD,verified,funke.nwosu323@example.com,+2348073748251,33.0,3.42,3–5 years
+C0368,Bola Nnamdi,student,Lagos,2025-01-02,2005-08-17,low,USD,verified,bola.nnamdi368@example.com,+2348066047266,21.0,1.93,1–3 years
+C0335,Kemi Okonkwo,retail,Port Harcourt,2023-11-16,1961-01-10,high,NGN,pending,kemi.okonkwo335@example.com,+2348055401602,65.0,3.06,3–5 years
+C0366,Ifeoma Nnamdi,retail,Lagos,2025-10-26,1996-01-03,medium,GBP,verified,ifeoma.nnamdi366@example.com,+2348092492621,30.0,1.12,1–3 years
+C0276,Obinna Okafor,retail,Lagos,2020-02-27,1961-03-11,medium,USD,verified,obinna.okafor276@example.com,+2348082177265,65.0,6.78,5+ years
+C0205,Segun Danjuma,retail,Lagos,2018-03-07,1999-05-14,low,NGN,verified,,+2348052060866,27.0,8.76,5+ years
+C0305,Femi Lawal,retail,,2019-04-16,1989-09-07,medium,NGN,verified,femi.lawal305@example.com,,37.0,7.65,5+ years
+C0035,Lola Ogunleye,retail,Port Harcourt,2019-05-17,1973-04-27,low,USD,verified,lola.ogunleye35@example.com,+2348012720605,53.0,7.56,5+ years
+C0187,Musa Ogunleye,retail,Lagos,2019-01-27,1990-11-16,medium,NGN,verified,musa.ogunleye187@example.com,+2348033468329,36.0,7.87,5+ years
+C0027,Adaeze Eze,premium,Lagos,2025-07-08,1968-03-08,high,USD,verified,adaeze.eze27@example.com,+2348057204606,58.0,1.42,1–3 years
+C0344,Tolu Eze,sme,Lagos,2023-11-11,1979-01-01,high,NGN,verified,tolu.eze344@example.com,+2348062890417,47.0,3.08,3–5 years
+C0321,Ifeoma Adeyemi,retail,Lagos,2022-10-09,1975-12-11,low,EUR,verified,ifeoma.adeyemi321@example.con,,50.0,4.17,3–5 years
+C0290,Dayo Abubakar,retail,Lagos,2021-06-26,1960-05-03,high,NGN,verified,dayo.abubakar290@example.com,+2348051592447,66.0,5.45,5+ years
+C0016,Fatima Okafor,sme,Kano,2025-02-15,1976-10-01,medium,NGN,verified,fatima.okafor16@example.com,+2348088257718,50.0,1.81,1–3 years
+C0087,Adaeze Adeyemi,premium,Abuja,2023-05-15,1984-04-04,high,NGN,verified,adaeze.adeyemi87@example.con,+2348028028205,42.0,3.57,3–5 years
+C0067,Chidi Nwosu,sme,Lagos,2026-03-18,1977-12-09,medium,NGN,pending,chidi.nwosu67@example.com,+2348065144515,49.0,0.73,Less than 1 year
+C0134,Lola Eze,sme,Abuja,2018-08-12,1965-03-18,medium,NGN,verified,lola.eze134@example.com,+2348061530435,61.0,8.33,5+ years
+C0293,Kemi Eze,sme,Kano,2025-09-07,1967-02-17,high,GBP,verified,kemi.eze293@example.com,+2348067579725,59.0,1.25,1–3 years
+C-0207,Funke Okafor,premium,Lagos,2026-02-24,1973-07-19,high,NGN,verified,funke.okafor207@example.com,+2348080329766,53.0,0.79,Less than 1 year
+C0010,Ifeoma Danjuma,retail,Kano,2025-04-03,1982-07-07,medium,NGN,verified,,+2348063948553,44.0,1.68,1–3 years
+C0151,Sani Ibe,retail,Abuja,2021-10-01,1984-04-01,low,NGN,verified,sani.ibe151@example.com,+2348058036869,42.0,5.19,5+ years
+C0101,Ibrahim Danjuma,retail,Lagos,2025-03-31,1989-05-28,low,NGN,verified,ibrahim.danjuma101@example.com,+2348056215249,37.0,1.69,1–3 years
+C0092,Lola Ogunleye,sme,,2021-09-07,1971-12-28,,USD,verified,lola.ogunleye92@example.com,+2348087892505,54.0,5.25,5+ years
+C0361,Tolu Balogun,retail,Kano,2019-11-20,1971-07-22,medium,USD,verified,tolu.balogun361@example.com,+2348045968213,55.0,7.05,5+ years
+C0297,Adaeze Ibe,retail,Port Harcourt,2025-07-21,1972-06-07,medium,NGN,verified,adaeze.ibe297@example.con,+2348038304191,54.0,1.39,1–3 years
+C0225,Bola Nnamdi,student,Kano,2022-05-27,2005-10-30,low,NGN,verified,bola.nnamdi225@example.com,+2348093425386,21.0,4.54,3–5 years
+C0352,Adaeze Afolabi,retail,Lagos,2024-03-20,1989-01-23,medium,NGN,verified,adaeze.afolabi352@example.com,+2348067880286,37.0,2.72,1–3 years
+C0244,Lola Ibe,retail,Lagos,2025-01-05,1980-11-23,medium,NGN,verified,lola.ibe244@example.com,+2348069592198,46.0,1.92,1–3 years
+C0208,Ibrahim Okafor,premium,Kano,2019-12-02,1996-02-25,high,NGN,pending,ibrahim.okafor208@example.con,+2348081502578,30.0,7.02,5+ years
+C0355,Yusuf Nnamdi,retail,Kano,2022-07-26,1980-08-30,low,USD,verified,yusuf.nnamdi355@example.com,+2348055308495,46.0,4.37,3–5 years
+C0203,Segun Nwosu,retail,Lagos,2020-12-21,1991-03-21,low,NGN,pending,segun.nwosu203@example.com,+2348072493011,35.0,5.97,5+ years
+C-0270,Dayo Eze,student,Port Harcourt,2023-07-05,2002-06-16,low,NGN,verified,dayo.eze270@example.com,,24.0,3.43,3–5 years
+C0140,Zainab Danjuma,retail,Lagos,2024-06-09,1978-07-04,medium,NGN,verified,zainab.danjuma140@example.com,+2348029720572,48.0,2.5,1–3 years
+C0360,Chioma Nwosu,student,Port Harcourt,2024-02-26,2006-08-14,low,NGN,verified,chioma.nwosu360@example.com,+2348082050361,20.0,2.78,1–3 years
+C0329,Ifeoma Eze,sme,Abuja,2018-05-24,1964-10-17,high,NGN,verified,ifeoma.eze329@example.com,+2348071882077,62.0,8.54,5+ years
+C0064,Fatima Balogun,retail,Lagos,2024-08-09,1985-01-30,,NGN,verified,fatima.balogun64@example.com,+2348066309126,41.0,2.33,1–3 years
+C0186,Hauwa Danjuma,retail,Lagos,2026-03-07,1968-09-23,medium,USD,pending,hauwa.danjuma186@example.com,,58.0,0.76,Less than 1 year
+C0024,Funke Ogunleye,retail,Port Harcourt,2021-01-22,1979-01-30,high,NGN,verified,funke.ogunleye24@example.com,+2348061430266,47.0,5.88,5+ years
+C0149,Tunde Salami,retail,Lagos,2025-11-15,1997-05-16,low,EUR,verified,tunde.salami149@example.com,,29.0,1.07,1–3 years
+C0217,Ibrahim Salami,retail,Abuja,2022-09-03,1986-06-23,low,NGN,verified,ibrahim.salami217@example.com,+2348022032725,40.0,4.27,3–5 years
+C0102,Segun Nnamdi,sme,Kano,2023-10-18,1994-12-10,,NGN,verified,segun.nnamdi102@example.com,+2348029996329,31.0,3.14,3–5 years
+C0191,Lola Danjuma,student,Port Harcourt,2026-01-24,2007-01-18,,EUR,verified,lola.danjuma191@example.com,+2348096527602,19.0,0.87,Less than 1 year
+C0146,Tolu Bello,student,Abuja,2025-05-04,2000-08-07,low,GBP,verified,tolu.bello146@example.com,+2348081718749,26.0,1.6,1–3 years
+C0120,Amara Nwosu,retail,Abuja,2025-01-09,1964-06-01,low,NGN,verified,amara.nwosu120@example.com,+2348010461607,62.0,1.91,1–3 years
+C-0225,Bola Nnamdi,student,Kano,2022-05-27,2005-10-30,low,NGN,verified,bola.nnamdi225@example.com,+2348093425386,21.0,4.54,3–5 years
+C0143,Aisha Afolabi,retail,Kano,2025-07-07,1964-02-28,low,NGN,verified,aisha.afolabi143@example.com,+2348055658540,62.0,1.42,1–3 years
+C0111,Ifeoma Okonkwo,student,Lagos,2024-04-06,2001-07-09,low,EUR,verified,,+2348023623996,25.0,2.67,1–3 years
+C0004,Hauwa Balogun,student,Lagos,2026-08-03,2004-10-04,low,NGN,verified,hauwa.balogun4@example.com,+2348022034628,22.0,0.35,Less than 1 year
+C0206,Dayo Salami,retail,Kano,2022-09-20,1977-06-13,low,NGN,verified,dayo.salami206@example.com,+2348055503697,49.0,4.22,3–5 years
+C0332,Segun Abubakar,retail,Lagos,2024-12-07,1984-10-01,,USD,verified,segun.abubakar332@example.com,+2348050516711,42.0,2.0,1–3 years
+C0383,Lola Bello,premium,Kano,2023-08-21,1976-11-08,medium,NGN,verified,lola.bello383@example.com,+2348063670970,50.0,3.3,3–5 years
+C0039,Zainab Ogunleye,retail,Lagos,2021-02-07,1984-04-10,low,NGN,verified,zainab.ogunleye39@example.com,+2348052244317,42.0,5.83,5+ years
+C0387,Ifeoma Ogunleye,student,Kano,2023-09-20,2006-07-21,low,EUR,verified,ifeoma.ogunleye387@example.com,+2348056357056,20.0,3.22,3–5 years
+C0339,Funke Nnamdi,sme,Lagos,2019-01-28,1960-11-17,medium,NGN,verified,funke.nnamdi339@example.com,+2348040271156,66.0,7.86,5+ years
+C0088,"Balogun, Sani",retail,Lagos,2018-03-16,1962-01-26,medium,USD,verified,sani.balogun88@example.com,+2348079902347,64.0,8.73,5+ years
+C0060,Fatima Eze,retail,Lagos,2025-11-14,1971-04-24,medium,NGN,verified,fatima.eze60@example.com,+2348092102572,55.0,1.07,1–3 years
+C0257,Lola Ogunleye,student,Port Harcourt,2022-03-23,2005-05-29,low,NGN,verified,lola.ogunleye257@example.com,+2348079783137,21.0,4.71,3–5 years
+C0108,Hauwa Okafor,retail,Abuja,2022-11-04,1988-06-01,medium,GBP,verified,hauwa.okafor108@example.com,+2348026305740,38.0,4.1,3–5 years
+C0031,"Okafor, Adaeze",retail,Lagos,2020-11-18,1978-08-05,low,NGN,verified,adaeze.okafor31@example.com,+2348013084015,48.0,6.06,5+ years
+C0044,Amara Lawal,student,Kano,2024-12-07,2006-11-16,low,USD,verified,amara.lawal44@example.com,+2348033162324,20.0,2.0,1–3 years
+C0278,Tunde Bello,retail,Abuja,2020-04-22,1965-05-10,medium,NGN,verified,tunde.bello278@example.com,+2348023761126,61.0,6.63,5+ years
+C0028,Funke Lawal,premium,Abuja,2026-11-01,1972-07-31,high,NGN,verified,funke.lawal28@example.com,+2348038780985,54.0,0.1,Less than 1 year
+C0193,"Bello, Bola",student,Port Harcourt,2022-02-02,2000-07-03,low,EUR,verified,bola.bello193@example.com,+2348061930323,26.0,4.85,3–5 years
+C0023,Hauwa Afolabi,sme,Lagos,2018-03-25,1965-10-16,medium,USD,pending,hauwa.afolabi23@example.com,+2348079370789,61.0,8.71,5+ years
+C0338,Segun Ogunleye,retail,,2021-05-10,1970-05-06,low,NGN,failed_kyc,segun.ogunleye338@example.com,+2348029579020,56.0,5.58,5+ years
+C0400,Adaeze Salami,retail,Port Harcourt,2018-04-15,1972-10-11,low,USD,verified,adaeze.salami400@example.con,+2348018832345,54.0,8.65,5+ years
+C0279,Emeka Eze,retail,Lagos,2019-11-20,1975-01-20,low,NGN,verified,emeka.eze279@example.com,+2348020172897,51.0,7.05,5+ years
+C0045,Adaeze Afolabi,retail,Port Harcourt,2026-04-18,1964-07-08,low,NGN,verified,adaeze.afolabi45@example.com,+2348088166830,62.0,0.64,Less than 1 year
+C0124,Emeka Okafor,retail,Abuja,2021-12-10,1993-07-07,medium,NGN,verified,emeka.okafor124@example.com,+2348067465280,33.0,5.0,3–5 years
+C0013,Obinna Bello,retail,Kano,2025-09-24,1992-02-21,medium,NGN,rejected,obinna.bello13@example.com,+2348034568398,34.0,1.21,1–3 years
+C0051,Emeka Eze,retail,Abuja,2020-10-13,1965-09-03,medium,NGN,verified,emeka.eze51@example.com,+2348019815488,61.0,6.15,5+ years
+C0280,Fatima Ogunleye,premium,Abuja,2022-01-09,1989-08-25,medium,NGN,verified,fatima.ogunleye280@example.con,+2348085442780,37.0,4.91,3–5 years
+C-0380,Adaeze Eze,retail,Port Harcourt,2026-06-21,1972-08-22,low,NGN,verified,adaeze.eze380@example.com,+2348055075963,54.0,0.47,Less than 1 year
+C0367,"Bello, Bola",premium,Kano,2024-05-25,1977-02-19,high,NGN,verified,bola.bello367@example.com,+2348066269426,49.0,2.54,1–3 years
+C0001,Segun Salami,retail,Abuja,2019-02-25,1999-08-29,medium,NGN,verified,segun.salami1@example.com,,27.0,7.79,5+ years
+C0380,Adaeze Eze,retail,Port Harcourt,2026-06-21,1972-08-22,low,NGN,verified,adaeze.eze380@example.com,+2348055075963,54.0,0.47,Less than 1 year
+C0333,Musa Okafor,student,Lagos,2025-07-19,2000-02-23,low,NGN,verified,musa.okafor333@example.com,,26.0,1.39,1–3 years
+C0308,Musa Danjuma,premium,Kano,2018-12-12,1999-09-13,high,USD,verified,musa.danjuma308@example.com,,27.0,7.99,5+ years
+C0036,Tolu Balogun,retail,Abuja,2019-04-07,1967-04-10,low,USD,verified,tolu.balogun36@example.com,+2348026868746,59.0,7.67,5+ years
+C0097,Hauwa Danjuma,retail,Kano,2020-02-18,1989-05-03,low,USD,verified,hauwa.danjuma97@example.com,+2348022225844,37.0,6.81,5+ years
+C0300,Kemi Okafor,student,Lagos,2025-05-24,2002-11-16,low,USD,verified,kemi.okafor300@example.com,+2348090195848,24.0,1.54,1–3 years
+C0180,Ibrahim Ogunleye,retail,,2025-08-22,1991-09-06,low,USD,verified,ibrahim.ogunleye180@example.con,+2348064586993,35.0,1.3,1–3 years
+C0221,Sani Bello,retail,Abuja,2025-12-09,1979-03-01,low,USD,verified,sani.bello221@example.com,+2348019491935,47.0,1.0,Less than 1 year
+C0157,Chidi Ogunleye,retail,Abuja,2026-06-03,1979-04-29,medium,NGN,verified,chidi.ogunleye157@example.con,+2348084651741,47.0,0.52,Less than 1 year
+C0084,Musa Okafor,premium,Kano,2024-10-28,1988-05-24,high,NGN,verified,musa.okafor84@example.com,+2348099928734,38.0,2.11,1–3 years
+C0304,Emeka Ogunleye,student,Abuja,2025-11-20,2005-08-17,low,NGN,verified,emeka.ogunleye304@example.com,,21.0,1.05,1–3 years
+C0076,Amara Adeyemi,retail,Kano,2025-08-18,1993-07-07,high,NGN,verified,,,33.0,1.31,1–3 years
+C0320,Sani Lawal,retail,,2023-07-14,1990-02-27,low,USD,verified,sani.lawal320@example.com,,36.0,3.41,3–5 years
+C0288,Dayo Ogunleye,retail,Lagos,2020-12-08,1978-12-07,medium,NGN,verified,dayo.ogunleye288@example.com,,48.0,6.0,5+ years
+C0254,"Danjuma, Obinna",student,Lagos,2024-10-18,2006-02-13,low,NGN,verified,obinna.danjuma254@example.con,+2348064302782,20.0,2.14,1–3 years
+C0141,Aisha Abubakar,retail,Port Harcourt,2022-10-27,1968-08-06,medium,USD,verified,aisha.abubakar141@example.com,+2348093406225,58.0,4.12,3–5 years
+C0086,Obinna Salami,student,Lagos,2022-03-27,1999-10-15,,NGN,verified,obinna.salami86@example.com,+2348024602518,27.0,4.7,3–5 years
+C0286,Tunde Adeyemi,retail,Port Harcourt,2025-11-18,1976-12-28,medium,NGN,verified,tunde.adeyemi286@example.com,+2348083557403,49.0,1.06,1–3 years
+C0166,"Okafor, Ifeoma",retail,Lagos,2026-06-21,1985-01-21,medium,NGN,verified,ifeoma.okafor166@example.com,+2348010060519,41.0,0.47,Less than 1 year
+C0128,Tolu Bello,premium,,2018-05-20,1984-12-01,high,NGN,verified,tolu.bello128@example.com,+2348048941552,42.0,8.56,5+ years
+C0271,Sani Ibe,student,Port Harcourt,2025-07-24,2001-02-18,medium,NGN,pending,sani.ibe271@example.com,+2348090082930,25.0,1.38,1–3 years
+C0359,Ifeoma Okafor,sme,Port Harcourt,2022-08-31,1998-11-24,high,NGN,verified,ifeoma.okafor359@example.com,+2348031367525,28.0,4.27,3–5 years
+C0263,Tunde Adeyemi,retail,,2026-05-17,1987-06-17,medium,USD,verified,tunde.adeyemi263@example.com,,39.0,0.56,Less than 1 year
+C0363,Ifeoma Adeyemi,premium,Abuja,2024-04-12,1968-10-17,medium,NGN,verified,ifeoma.adeyemi363@example.com,+2348060626792,58.0,2.66,1–3 years
+C0365,Amara Adeyemi,retail,Kano,2019-08-02,,low,GBP,verified,amara.adeyemi365@example.com,+2348045255914,,7.35,5+ years
+C0289,Emeka Nnamdi,student,Lagos,2025-02-18,2000-01-13,low,NGN,verified,emeka.nnamdi289@example.com,+2348041536285,26.0,1.8,1–3 years
+C0138,Chidi Ogunleye,retail,Kano,2026-06-26,1994-07-23,high,USD,verified,chidi.ogunleye138@example.com,+2348084725156,32.0,0.45,Less than 1 year
+C0396,Bola Salami,retail,Lagos,2024-11-09,1991-01-12,,NGN,verified,bola.salami396@example.com,,35.0,2.08,1–3 years
+C0294,Tunde Okafor,retail,Port Harcourt,2022-08-29,1997-07-04,high,NGN,verified,tunde.okafor294@example.com,+2348028721006,29.0,4.28,3–5 years
+C0213,Amara Salami,retail,Lagos,2022-12-04,1972-04-02,medium,NGN,verified,amara.salami213@example.com,+2348046426355,54.0,4.01,3–5 years
+C0281,Lola Ibe,sme,Abuja,2021-11-23,1984-03-13,high,NGN,verified,lola.ibe281@example.com,+2348079700067,42.0,5.04,5+ years
+C0014,Kemi Balogun,student,Abuja,2023-06-30,2004-03-08,low,NGN,verified,kemi.balogun14@example.com,+2348065205206,22.0,3.44,3–5 years
+124,Emeka Okafor,retail,Abuja,2021-12-10,1993-07-07,medium,NGN,verified,emeka.okafor124@example.com,+2348067465280,33.0,5.0,3–5 years
+C0107,Tolu Afolabi,retail,Port Harcourt,2019-06-05,1960-03-06,low,NGN,pending,tolu.afolabi107@example.com,+2348064722138,66.0,7.51,5+ years
+C0343,Adaeze Okafor,retail,Lagos,2020-03-13,1985-10-10,,NGN,verified,adaeze.okafor343@example.com,,41.0,6.74,5+ years
+C0043,Chidi Nwosu,retail,Abuja,2025-07-21,1986-01-16,low,USD,verified,chidi.nwosu43@example.com,+2348065101507,40.0,1.39,1–3 years
+C0255,Femi Nwosu,student,Port Harcourt,2022-06-04,2002-06-10,low,NGN,verified,,+2348022238510,24.0,4.51,3–5 years
+C0058,Emeka Okonkwo,retail,Abuja,2022-08-05,1975-09-02,medium,NGN,pending,emeka.okonkwo58@example.com,+2348076395419,51.0,4.34,3–5 years
+C0194,Adaeze Adeyemi,retail,Abuja,2019-12-26,1975-09-26,low,NGN,verified,,,51.0,6.95,5+ years
+C0144,Segun Danjuma,retail,Abuja,2018-10-27,1990-12-09,medium,USD,verified,segun.danjuma144@example.com,+2348028479467,36.0,8.12,5+ years
+C0319,Musa Okonkwo,retail,Lagos,2021-08-28,1975-01-14,medium,NGN,verified,musa.okonkwo319@example.com,+2348041415592,51.0,5.28,5+ years
+C0185,Segun Abubakar,retail,Kano,2019-03-08,1970-06-19,medium,NGN,pending,segun.abubakar185@example.com,+2348056025859,56.0,7.76,5+ years
+C0170,"Nwosu, Yusuf",student,Lagos,2022-08-04,2002-05-06,low,NGN,verified,yusuf.nwosu170@example.com,+2348020762256,24.0,4.35,3–5 years
+C0265,Hauwa Okafor,retail,Port Harcourt,2018-07-28,1960-10-16,medium,NGN,verified,hauwa.okafor265@example.com,+2348051892147,66.0,8.37,5+ years
+C0312,Zainab Nnamdi,retail,Lagos,2025-11-13,1987-05-27,,NGN,pending,zainab.nnamdi312@example.com,+2348070912793,39.0,1.07,1–3 years
+C0337,Lola Danjuma,retail,Lagos,2021-06-28,1961-06-18,medium,GBP,verified,lola.danjuma337@example.com,,65.0,5.45,5+ years
+C0273,Amara Afolabi,retail,Lagos,2022-02-01,1966-06-03,low,NGN,verified,amara.afolabi273@example.com,+2348076313899,60.0,4.85,3–5 years
+C0347,Tunde Danjuma,retail,Lagos,2019-03-31,1992-07-06,,USD,verified,tunde.danjuma347@example.com,+2348027219234,34.0,7.69,5+ years
+C0236,Dayo Nwosu,retail,Abuja,2025-02-04,1973-09-10,,NGN,verified,dayo.nwosu236@example.com,+2348072576202,53.0,1.84,1–3 years
+C0334,Tunde Nnamdi,retail,Lagos,2025-05-08,1965-09-19,low,USD,verified,tunde.nnamdi334@example.com,+2348014127592,61.0,1.59,1–3 years
+C0192,Chioma Ogunleye,sme,Kano,2025-01-24,1976-05-31,medium,NGN,verified,chioma.ogunleye192@example.com,+2348059279643,50.0,1.87,1–3 years
+C0311,Ibrahim Bello,retail,Lagos,2021-08-24,1996-07-28,medium,NGN,verified,ibrahim.bello311@example.com,+2348070434422,30.0,5.29,5+ years
+C0178,Bola Balogun,retail,Abuja,2020-07-30,1996-08-04,medium,EUR,verified,bola.balogun178@example.com,+2348065687521,30.0,6.36,5+ years
+C0216,Musa Okafor,retail,Lagos,2023-12-19,1986-07-16,medium,NGN,verified,musa.okafor216@example.com,+2348039052337,40.0,2.97,1–3 years
+C0198,Zainab Ogunleye,sme,Lagos,2023-12-21,1980-10-24,low,USD,verified,zainab.ogunleye198@example.com,+2348011601630,46.0,2.97,1–3 years
+C0309,Chioma Ogunleye,retail,Abuja,2019-10-02,1995-08-17,high,USD,verified,chioma.ogunleye309@example.com,+2348035823462,31.0,7.19,5+ years
+C0190,Emeka Okafor,student,Lagos,2026-03-09,2003-01-22,,NGN,verified,emeka.okafor190@example.com,+2348017086964,23.0,0.75,Less than 1 year
+C0317,Lola Bello,retail,,2020-12-12,1994-12-09,high,NGN,verified,lola.bello317@example.com,+2348035349138,32.0,5.99,5+ years

@@ -1,0 +1,261 @@
+application_id,customer_id,application_date,product,requested_amount,decision,decision_date,Application Date,Decision Date,application_date_ambiguous,application_date_missing,decision_date_ambiguous,decision_date_missing,decision_before_application,requested_currency,requested_amount_value
+APP00045,C0149,2024-08-26,business,25722,approved,2024-08-28,08-26-2024,08-28-2024,False,False,False,False,False,unknown,25722.0
+APP00122,C0069,2024-05-14,business,41140000,approved,2024-05-22,14 May 2024,05-22-2024,False,False,False,False,False,unknown,41140000.0
+APP00051,C0333,,personal,2426000,approved,2025-11-08,11-06-2025,2025-11-08,True,False,False,False,False,unknown,2426000.0
+APP00187,C0247,2024-07-06,auto,"₦25,957,000.00",approved,2024-07-13,06 Jul 2024,13/07/2024,False,False,False,False,False,NGN,25957000.0
+APP00199,C0061,2025-11-28,business,41954,declined,,2025-11-28,03/12/2025,False,False,True,False,False,unknown,41954.0
+APP00079,C0344,2024-05-26,auto,"8,271,000",approved,2024-05-29,2024-05-26,29/05/2024,False,False,False,False,False,unknown,8271000.0
+APP00167,C0062,,education,"$3,997.00",approved,2026-01-16,01-12-2026,16 Jan 2026,True,False,False,False,False,USD,3997.0
+APP00139,C0327,2026-05-16,business,"₦40,617,000.00",approved,2026-05-20,2026-05-16,2026-05-20,False,False,False,False,False,NGN,40617000.0
+APP00216,C0124,2025-05-29,mortgage,"132,076,000",declined,,29 May 2025,03/06/2025,False,False,True,False,False,unknown,132076000.0
+APP00234,C0395,2025-03-13,auto,"₦21,924,000.00",approved,2025-03-23,13 Mar 2025,23 Mar 2025,False,False,False,False,False,NGN,21924000.0
+APP00188,C0155,2025-10-15,education,"3,929,000",approved,2025-10-19,10-15-2025,2025-10-19,False,False,False,False,False,unknown,3929000.0
+APP00228,C0139,2025-01-27,business,33407000,approved,2025-01-28,01-27-2025,28 Jan 2025,False,False,False,False,False,unknown,33407000.0
+APP00190,C0259,2024-03-06,auto,"£6,626.00",declined,,06 Mar 2024,03-12-2024,False,False,True,False,False,GBP,6626.0
+APP00241,C0106,2024-02-12,personal,"₦4,995,000.00",declined,2024-02-19,12 Feb 2024,02-19-2024,False,False,False,False,False,NGN,4995000.0
+APP00078,C0090,2024-09-10,auto,7562,approved,,10 Sep 2024,09-11-2024,False,False,True,False,False,unknown,7562.0
+APP00114,C0307,2026-08-11,education,7047000,approved,2026-08-17,2026-08-11,17/08/2026,False,False,False,False,False,unknown,7047000.0
+APP00212,C0042,2025-11-26,education,"6,286,000",declined,2025-11-30,2025-11-26,11-30-2025,False,False,False,False,False,unknown,6286000.0
+APP00090,C0112,2025-05-18,education,2571000,approved,2025-05-21,18 May 2025,21 May 2025,False,False,False,False,False,unknown,2571000.0
+APP00058,C0294,2026-06-02,auto,"22,679,000",declined,2026-06-07,02 Jun 2026,2026-06-07,False,False,False,False,False,unknown,22679000.0
+APP00175,C0023,2026-02-25,business,26137,approved,2026-03-02,25 Feb 2026,2026-03-02,False,False,False,False,False,unknown,26137.0
+APP00083,C0299,2025-04-20,business,"₦70,152,000.00",approved,2025-04-21,20/04/2025,21/04/2025,False,False,False,False,False,NGN,70152000.0
+APP00068,C0279,2026-01-07,business,"₦73,348,000.00",approved,2026-01-14,2026-01-07,14 Jan 2026,False,False,False,False,False,NGN,73348000.0
+APP00160,C0060,,education,"₦5,844,000.00",declined,2025-02-16,12/02/2025,16 Feb 2025,True,False,False,False,False,NGN,5844000.0
+APP00055,C0300,2026-02-20,personal,4702,approved,2026-02-26,20/02/2026,26/02/2026,False,False,False,False,False,unknown,4702.0
+APP00240,C0125,2026-02-05,personal,7502000,approved,2026-02-11,2026-02-05,2026-02-11,False,False,False,False,False,unknown,7502000.0
+APP00158,C0174,2024-12-31,business,"₦45,357,000.00",approved,,31 Dec 2024,01-09-2025,False,False,True,False,False,NGN,45357000.0
+APP00172,C0068,2026-01-21,personal,1556000,approved,2026-01-25,01-21-2026,01-25-2026,False,False,False,False,False,unknown,1556000.0
+APP00233,C0234,2025-03-18,personal,8083000,approved,2025-03-20,18 Mar 2025,03-20-2025,False,False,False,False,False,unknown,8083000.0
+APP00200,C0102,2026-08-17,personal,"₦2,335,000.00",approved,2026-08-27,2026-08-17,2026-08-27,False,False,False,False,False,NGN,2335000.0
+APP00043,C0104,2025-11-12,business,8536,approved,2025-11-18,2025-11-12,2025-11-18,False,False,False,False,False,unknown,8536.0
+APP00141,C0006,,auto,"₦17,231,000.00",declined,2026-07-16,07/07/2026,16 Jul 2026,True,False,False,False,False,NGN,17231000.0
+APP00130,C0235,2025-01-19,auto,9501000,approved,2025-01-21,19/01/2025,21/01/2025,False,False,False,False,False,unknown,9501000.0
+APP00220,C0111,2025-08-17,education,1851,approved,2025-08-25,17 Aug 2025,25 Aug 2025,False,False,False,False,False,unknown,1851.0
+APP00125,C0053,2025-06-16,auto,18720000,approved,2025-06-17,16 Jun 2025,06-17-2025,False,False,False,False,False,unknown,18720000.0
+APP00098,C0172,2026-06-20,auto,7683,approved,2026-06-26,2026-06-20,26/06/2026,False,False,False,False,False,unknown,7683.0
+APP00151,C0266,2025-05-18,auto,"₦16,072,000.00",approved,2025-05-26,05-18-2025,26/05/2025,False,False,False,False,False,NGN,16072000.0
+APP00163,C0168,2025-11-25,personal,"$4,470.00",approved,,11-25-2025,12-05-2025,False,False,True,False,False,USD,4470.0
+APP00030,C0021,2026-02-21,personal,8139000,approved,2026-02-25,02-21-2026,2026-02-25,False,False,False,False,False,unknown,8139000.0
+APP00063,C0346,2025-11-25,education,"₦7,092,000.00",approved,,11-25-2025,01/12/2025,False,False,True,False,False,NGN,7092000.0
+APP00096,C0200,2026-04-21,business,50146000,declined,2026-04-30,21 Apr 2026,30 Apr 2026,False,False,False,False,False,unknown,50146000.0
+APP00020,C0231,2026-02-20,mortgage,"81,712,000",approved,,20 Feb 2026,02/03/2026,False,False,True,False,False,unknown,81712000.0
+APP00106,C0268,,auto,13325000,declined,2025-11-15,11-08-2025,2025-11-15,True,False,False,False,False,unknown,13325000.0
+APP00033,C0113,2026-09-24,business,"£23,462.00",approved,2026-10-04,24 Sep 2026,2026-10-04,False,False,False,False,False,GBP,23462.0
+APP00208,C0359,2025-02-05,business,45002000,approved,2025-02-09,2025-02-05,2025-02-09,False,False,False,False,False,unknown,45002000.0
+APP00238,C0033,2026-09-17,auto,20269000,approved,2026-09-26,2026-09-17,26/09/2026,False,False,False,False,False,unknown,20269000.0
+APP00034,C0353,2024-07-27,personal,"2,466",approved,,07-27-2024,01/08/2024,False,False,True,False,False,unknown,2466.0
+APP00109,C0372,,business,"£28,815.00",approved,,07-01-2026,09/07/2026,True,False,True,False,False,GBP,28815.0
+APP00059,C0156,2026-03-20,business,"€6,062.00",approved,2026-03-23,20/03/2026,2026-03-23,False,False,False,False,False,EUR,6062.0
+APP00144,C0019,2024-02-18,auto,20412000,approved,2024-02-25,02-18-2024,25 Feb 2024,False,False,False,False,False,unknown,20412000.0
+APP00081,C0145,2025-12-13,personal,1603000,approved,2025-12-17,13 Dec 2025,12-17-2025,False,False,False,False,False,unknown,1603000.0
+APP00209,C0192,,business,55675000,approved,2024-12-15,12/12/2024,15/12/2024,True,False,False,False,False,unknown,55675000.0
+APP00087,C0184,2024-12-22,personal,6783000,approved,2024-12-29,12-22-2024,2024-12-29,False,False,False,False,False,unknown,6783000.0
+APP00091,C0114,2026-05-17,auto,"₦16,227,000.00",approved,2026-05-18,17 May 2026,2026-05-18,False,False,False,False,False,NGN,16227000.0
+APP00147,C0176,,business,"27,138,000",approved,,05-05-2024,05-12-2024,True,False,True,False,False,unknown,27138000.0
+APP00042,C0063,2025-05-25,business,46258,declined,2025-06-04,05-25-2025,04 Jun 2025,False,False,False,False,False,unknown,46258.0
+APP00050,C0344,,business,63484000,declined,2026-05-12,05-04-2026,2026-05-12,True,False,False,False,False,unknown,63484000.0
+APP00112,C0298,2024-09-24,education,"₦3,503,000.00",approved,2024-10-01,24 Sep 2024,01 Oct 2024,False,False,False,False,False,NGN,3503000.0
+APP00185,C0083,2025-10-24,personal,5613000,approved,2025-10-28,24 Oct 2025,28/10/2025,False,False,False,False,False,unknown,5613000.0
+APP00074,C0352,2026-04-29,personal,"2,992,000",approved,,29 Apr 2026,05-05-2026,False,False,True,False,False,unknown,2992000.0
+APP00239,C0095,,auto,15893000,approved,2024-10-12,10-09-2024,12 Oct 2024,True,False,False,False,False,unknown,15893000.0
+APP00152,C0335,,auto,"₦28,972,000.00",approved,2026-09-09,03/09/2026,2026-09-09,True,False,False,False,False,NGN,28972000.0
+APP00170,C0203,2024-06-05,personal,4025000,approved,2024-06-10,2024-06-05,10 Jun 2024,False,False,False,False,False,unknown,4025000.0
+APP00149,C0172,2024-06-26,personal,"$3,426.00",approved,,26 Jun 2024,07-05-2024,False,False,True,False,False,USD,3426.0
+APP00010,C0121,,personal,3446000,approved,,03-06-2025,03-11-2025,True,False,True,False,False,unknown,3446000.0
+APP00180,C0201,2025-04-22,auto,"₦12,666,000.00",declined,2025-04-23,04-22-2025,04-23-2025,False,False,False,False,False,NGN,12666000.0
+APP00255,C0103,2026-05-24,auto,"20,314,000",declined,,2026-05-24,06-01-2026,False,False,True,False,False,unknown,20314000.0
+APP00257,C0098,2026-07-16,personal,1503000,declined,2026-07-21,07-16-2026,07-21-2026,False,False,False,False,False,unknown,1503000.0
+APP00061,C0387,2025-06-23,education,833,approved,,23/06/2025,02/07/2025,False,False,True,False,False,unknown,833.0
+APP00207,C0117,2025-08-17,personal,3965000,approved,2025-08-26,2025-08-17,2025-08-26,False,False,False,False,False,unknown,3965000.0
+APP00243,C0126,2024-04-30,personal,"₦8,588,000.00",declined,2024-05-06,04-30-2024,2024-05-06,False,False,False,False,False,NGN,8588000.0
+APP00005,C0147,2025-05-16,auto,"₦17,903,000.00",declined,2025-05-23,16 May 2025,2025-05-23,False,False,False,False,False,NGN,17903000.0
+APP00014,C0134,2026-04-30,auto,"₦19,445,000.00",declined,2026-05-03,2026-04-30,2026-05-03,False,False,False,False,False,NGN,19445000.0
+APP00032,C0293,,business,23032,approved,2026-02-16,02-09-2026,2026-02-16,True,False,False,False,False,unknown,23032.0
+APP00140,C0032,2024-03-14,business,7807,approved,2024-03-19,14 Mar 2024,19 Mar 2024,False,False,False,False,False,unknown,7807.0
+APP00191,C0299,2025-06-19,personal,7133000,approved,2025-06-21,19/06/2025,21 Jun 2025,False,False,False,False,False,unknown,7133000.0
+APP00084,C0267,,personal,"$5,438.00",approved,,11-04-2025,09/11/2025,True,False,True,False,False,USD,5438.0
+APP00227,C0252,2025-03-10,auto,"€14,654.00",declined,2025-03-16,10 Mar 2025,16 Mar 2025,False,False,False,False,False,EUR,14654.0
+APP00206,C0016,2026-07-01,business,33455000,declined,2026-07-06,01 Jul 2026,2026-07-06,False,False,False,False,False,unknown,33455000.0
+APP00253,C0343,2024-08-05,auto,19794000,approved,2024-08-11,05 Aug 2024,2024-08-11,False,False,False,False,False,unknown,19794000.0
+APP00085,C0273,2026-04-13,auto,11872000,declined,2026-04-19,04-13-2026,2026-04-19,False,False,False,False,False,unknown,11872000.0
+APP00076,C0203,2024-09-30,personal,8501000,declined,2024-10-09,30 Sep 2024,09 Oct 2024,False,False,False,False,False,unknown,8501000.0
+APP00197,C0040,2025-06-25,auto,15580000,approved,2025-06-28,25/06/2025,28/06/2025,False,False,False,False,False,unknown,15580000.0
+APP00107,C0218,,personal,"₦7,076,000.00",declined,2024-08-12,08/08/2024,12 Aug 2024,True,False,False,False,False,NGN,7076000.0
+APP00254,C0338,2024-03-12,personal,6574000,approved,2024-03-13,2024-03-12,2024-03-13,False,False,False,False,False,unknown,6574000.0
+APP00069,C0088,2025-05-17,personal,3320,declined,2025-05-27,17/05/2025,2025-05-27,False,False,False,False,False,unknown,3320.0
+APP00218,C0353,2024-10-29,auto,12623,approved,,29 Oct 2024,11-05-2024,False,False,True,False,False,unknown,12623.0
+APP00203,C0364,2026-08-28,auto,22675000,approved,,28/08/2026,09-07-2026,False,False,True,False,False,unknown,22675000.0
+APP00132,C0255,2024-08-29,education,"₦1,453,000.00",approved,2024-09-06,29 Aug 2024,06 Sep 2024,False,False,False,False,False,NGN,1453000.0
+APP00235,C0209,2026-02-27,mortgage,96248,declined,2026-03-03,2026-02-27,2026-03-03,False,False,False,False,False,unknown,96248.0
+APP00201,C0139,2024-12-10,business,22039000,approved,2024-12-14,10 Dec 2024,2024-12-14,False,False,False,False,False,unknown,22039000.0
+APP00250,C0154,2024-12-19,education,2100000,approved,2024-12-23,19/12/2024,12-23-2024,False,False,False,False,False,unknown,2100000.0
+APP00195,C0020,,personal,7934000,approved,2025-11-07,11-05-2025,2025-11-07,True,False,False,False,False,unknown,7934000.0
+APP00015,C0081,2026-01-26,auto,"$18,531.00",declined,2026-01-30,26 Jan 2026,30/01/2026,False,False,False,False,False,USD,18531.0
+APP00062,C0053,,personal,"5,787,000",approved,2024-09-12,07/09/2024,2024-09-12,True,False,False,False,False,unknown,5787000.0
+APP00159,C0004,2025-05-29,education,"₦1,815,000.00",approved,2025-06-04,29 May 2025,04 Jun 2025,False,False,False,False,False,NGN,1815000.0
+APP00242,C0311,,personal,5489000,approved,,02/03/2026,06/03/2026,True,False,True,False,False,unknown,5489000.0
+APP00067,C0101,2024-10-13,personal,5391000,approved,2024-10-22,10-13-2024,2024-10-22,False,False,False,False,False,unknown,5391000.0
+APP00057,C0068,2024-04-18,business,27783000,declined,2024-04-26,2024-04-18,2024-04-26,False,False,False,False,False,unknown,27783000.0
+APP00093,C0328,2026-03-25,education,2563,declined,2026-03-31,2026-03-25,31/03/2026,False,False,False,False,False,unknown,2563.0
+APP00082,C0187,2025-05-27,education,2762000,approved,2025-05-30,27/05/2025,05-30-2025,False,False,False,False,False,unknown,2762000.0
+APP00117,C0376,2024-08-17,personal,"₦4,649,000.00",approved,2024-08-23,08-17-2024,23/08/2024,False,False,False,False,False,NGN,4649000.0
+APP00113,C0023,2026-07-31,business,"$43,935.00",declined,2026-08-03,31/07/2026,2026-08-03,False,False,False,False,False,USD,43935.0
+APP00157,C0281,2025-11-07,auto,"₦8,440,000.00",approved,2025-11-08,07 Nov 2025,08 Nov 2025,False,False,False,False,False,NGN,8440000.0
+APP00231,C0066,2024-09-18,business,37875,declined,2024-09-24,09-18-2024,09-24-2024,False,False,False,False,False,unknown,37875.0
+APP00143,C0204,2024-12-24,education,2784000,approved,2025-01-02,24/12/2024,2025-01-02,False,False,False,False,False,unknown,2784000.0
+APP00204,C0178,2025-01-15,auto,7960,approved,2025-01-25,15 Jan 2025,2025-01-25,False,False,False,False,False,unknown,7960.0
+APP00026,C0338,2024-09-27,business,"₦68,026,000.00",approved,,09-27-2024,07/10/2024,False,False,True,False,False,NGN,68026000.0
+APP00070,C0286,2026-04-20,personal,7617000,approved,2026-04-30,04-20-2026,2026-04-30,False,False,False,False,False,unknown,7617000.0
+APP00036,C0061,2026-08-20,business,"$30,449.00",approved,2026-08-22,2026-08-20,2026-08-22,False,False,False,False,False,USD,30449.0
+APP00039,C0367,2025-01-28,mortgage,71111000,declined,2025-02-04,28 Jan 2025,04 Feb 2025,False,False,False,False,False,unknown,71111000.0
+APP00229,C0396,,personal,7501000,declined,2026-04-20,04-11-2026,2026-04-20,True,False,False,False,False,unknown,7501000.0
+APP00115,C0047,2024-03-14,mortgage,138863000,approved,2024-03-22,03-14-2024,22/03/2024,False,False,False,False,False,unknown,138863000.0
+APP00136,C0019,2024-01-28,personal,3985000,declined,2024-02-05,28/01/2024,2024-02-05,False,False,False,False,False,unknown,3985000.0
+APP00177,C0388,2025-08-24,personal,7724000,approved,2025-09-03,2025-08-24,2025-09-03,False,False,False,False,False,unknown,7724000.0
+APP00017,C0068,2025-05-29,business,41616000,approved,,29/05/2025,06-08-2025,False,False,True,False,False,unknown,41616000.0
+APP00194,C0150,2025-01-14,mortgage,135781000,approved,2025-01-20,14 Jan 2025,20 Jan 2025,False,False,False,False,False,unknown,135781000.0
+APP00116,C0398,2025-04-28,business,"$40,970.00",approved,,28/04/2025,08/05/2025,False,False,True,False,False,USD,40970.0
+APP00182,C0267,2025-12-12,personal,"$4,105.00",approved,2025-12-13,12 Dec 2025,2025-12-13,False,False,False,False,False,USD,4105.0
+APP00099,C0113,2025-01-18,business,"£34,095.00",approved,2025-01-23,2025-01-18,2025-01-23,False,False,False,False,False,GBP,34095.0
+APP00004,C0101,,personal,"₦2,880,000.00",approved,2026-03-06,03/03/2026,06 Mar 2026,True,False,False,False,False,NGN,2880000.0
+APP00016,C0193,,education,€933.00,declined,2024-11-05,03/11/2024,2024-11-05,True,False,False,False,False,EUR,933.0
+APP00120,C0339,2026-05-25,personal,3820000,approved,2026-05-27,25 May 2026,05-27-2026,False,False,False,False,False,unknown,3820000.0
+APP00186,C0189,,business,"£12,577.00",pending,,09-08-2026,,True,False,False,True,False,GBP,12577.0
+APP00258,C0284,2026-01-18,mortgage,"₦157,824,000.00",approved,2026-01-19,18 Jan 2026,01-19-2026,False,False,False,False,False,NGN,157824000.0
+APP00065,C0078,2024-09-14,education,1735,declined,2024-09-23,2024-09-14,23 Sep 2024,False,False,False,False,False,unknown,1735.0
+APP00047,262,2025-10-21,mortgage,164689000,approved,2025-10-26,2025-10-21,10-26-2025,False,False,False,False,False,unknown,164689000.0
+APP00110,C0391,,education,"3,028",approved,,10-04-2025,12/10/2025,True,False,True,False,False,unknown,3028.0
+APP00252,C0293,,personal,1783,approved,,07/10/2024,10-10-2024,True,False,True,False,False,unknown,1783.0
+APP00046,C0013,2026-02-03,mortgage,92120000,approved,2026-02-05,03 Feb 2026,2026-02-05,False,False,False,False,False,unknown,92120000.0
+APP00001,C0216,,personal,"₦2,770,000.00",approved,,06/01/2026,09/01/2026,True,False,True,False,False,NGN,2770000.0
+APP00080,C0246,2025-05-08,personal,"3,745,000",approved,2025-05-17,08 May 2025,2025-05-17,False,False,False,False,False,unknown,3745000.0
+APP00103,C0389,2024-11-19,education,5138000,declined,2024-11-24,19/11/2024,2024-11-24,False,False,False,False,False,unknown,5138000.0
+APP00251,C0190,2024-11-01,education,5195000,declined,,01 Nov 2024,06/11/2024,False,False,True,False,False,unknown,5195000.0
+APP00088,C0093,2024-01-09,mortgage,73333,approved,2024-01-15,09 Jan 2024,2024-01-15,False,False,False,False,False,unknown,73333.0
+APP00037,C0119,2024-05-14,education,"3,372,000",declined,2024-05-15,05-14-2024,15/05/2024,False,False,False,False,False,unknown,3372000.0
+APP00150,C0024,2025-05-22,personal,"₦5,835,000.00",approved,,22 May 2025,06-01-2025,False,False,True,False,False,NGN,5835000.0
+APP00123,C0235,2025-01-26,education,3526000,approved,,26/01/2025,02-01-2025,False,False,True,False,False,unknown,3526000.0
+APP00193,C0114,,mortgage,"106,237,000",approved,,03-04-2026,03-12-2026,True,False,True,False,False,unknown,106237000.0
+APP00008,C0013,2026-09-10,mortgage,"₦65,200,000.00",pending,,10 Sep 2026,-,False,False,False,True,False,NGN,65200000.0
+APP00224,C0221,2024-11-24,mortgage,75839,approved,2024-11-30,24 Nov 2024,11-30-2024,False,False,False,False,False,unknown,75839.0
+APP00217,C0159,2026-02-27,mortgage,44345,approved,2026-03-08,27 Feb 2026,2026-03-08,False,False,False,False,False,unknown,44345.0
+APP00073,C0102,2026-04-14,auto,8745000,approved,2026-04-24,04-14-2026,04-24-2026,False,False,False,False,False,unknown,8745000.0
+APP00029,C0303,2026-02-07,personal,2398000,approved,2026-02-13,07 Feb 2026,13/02/2026,False,False,False,False,False,unknown,2398000.0
+APP00071,C0089,,education,4433,declined,2025-01-13,10/01/2025,13/01/2025,True,False,False,False,False,unknown,4433.0
+APP00044,C0395,2025-05-04,mortgage,132230000,approved,,04 May 2025,05-12-2025,False,False,True,False,False,unknown,132230000.0
+APP00166,C0396,2026-03-18,mortgage,"₦65,031,000.00",approved,2026-03-25,18/03/2026,25 Mar 2026,False,False,False,False,False,NGN,65031000.0
+APP00215,C0073,2025-10-22,auto,"$12,154.00",approved,2025-10-27,22 Oct 2025,27/10/2025,False,False,False,False,False,USD,12154.0
+APP00124,C0114,2025-12-19,mortgage,92787000,approved,2025-12-27,19/12/2025,2025-12-27,False,False,False,False,False,unknown,92787000.0
+APP00102,C0034,2025-08-15,business,"29,119,000",approved,,15 Aug 2025,09/08/2025,False,False,True,False,False,unknown,29119000.0
+APP00213,C0275,,auto,27897000,approved,,10-02-2025,07/10/2025,True,False,True,False,False,unknown,27897000.0
+APP00162,C0189,2025-05-24,business,7296,approved,2025-05-31,2025-05-24,31/05/2025,False,False,False,False,False,unknown,7296.0
+APP00086,C0267,,education,2522,approved,2026-06-04,12/06/2026,2026-06-04,True,False,False,False,False,unknown,2522.0
+APP00169,C0359,2025-04-28,personal,"₦8,368,000.00",approved,2025-05-07,28 Apr 2025,2025-05-07,False,False,False,False,False,NGN,8368000.0
+APP00097,C0363,2024-10-29,mortgage,91437000,approved,2024-11-03,10-29-2024,2024-11-03,False,False,False,False,False,unknown,91437000.0
+APP00022,C0243,2026-03-13,personal,2245000,approved,2026-03-20,2026-03-13,03-20-2026,False,False,False,False,False,unknown,2245000.0
+APP00040,C0224,2025-04-09,mortgage,159105000,declined,2025-04-10,09 Apr 2025,2025-04-10,False,False,False,False,False,unknown,159105000.0
+APP00145,C0305,2024-05-13,auto,20933000,declined,2024-05-15,13 May 2024,15 May 2024,False,False,False,False,False,unknown,20933000.0
+APP00211,C0360,2024-04-27,education,"₦6,014,000.00",approved,2024-04-29,2024-04-27,04-29-2024,False,False,False,False,False,NGN,6014000.0
+APP00171,C0133,2024-09-29,mortgage,61585000,approved,,09-29-2024,10-01-2024,False,False,True,False,False,unknown,61585000.0
+APP00244,C0188,2024-06-24,personal,3085000,declined,2024-06-30,06-24-2024,30 Jun 2024,False,False,False,False,False,unknown,3085000.0
+APP00019,C0309,2024-11-27,auto,"$16,342.00",approved,,27 Nov 2024,03/12/2024,False,False,True,False,False,USD,16342.0
+APP00011,C0118,2024-11-27,mortgage,45499,approved,2024-11-29,27/11/2024,29 Nov 2024,False,False,False,False,False,unknown,45499.0
+APP00259,C0189,2025-01-17,business,30912,declined,2025-01-19,2025-01-17,01-19-2025,False,False,False,False,False,unknown,30912.0
+APP00133,C0041,2025-06-30,business,"37,112",approved,,30/06/2025,02/07/2025,False,False,True,False,False,unknown,37112.0
+APP00247,C0378,2025-06-16,auto,15717,approved,2025-06-21,16 Jun 2025,21/06/2025,False,False,False,False,False,unknown,15717.0
+APP00249,C0288,,auto,10395000,declined,2026-02-10,01/02/2026,10 Feb 2026,True,False,False,False,False,unknown,10395000.0
+APP00048,C0169,2024-10-14,personal,8915000,declined,2024-10-24,14 Oct 2024,2024-10-24,False,False,False,False,False,unknown,8915000.0
+APP00094,C0339,2025-07-06,business,17523000,declined,2025-07-12,06 Jul 2025,2025-07-12,False,False,False,False,False,unknown,17523000.0
+APP00192,C0307,2024-09-15,personal,3250000,approved,2024-09-25,09-15-2024,25/09/2024,False,False,False,False,False,unknown,3250000.0
+APP00164,C0016,2024-04-08,business,"57,169,000",approved,,2024-04-08,10/04/2024,False,False,True,False,False,unknown,57169000.0
+APP00230,C0165,2024-05-14,education,2136,declined,2024-05-18,05-14-2024,2024-05-18,False,False,False,False,False,unknown,2136.0
+APP00028,C0198,2025-12-23,business,9805,approved,2025-12-30,23 Dec 2025,30 Dec 2025,False,False,False,False,False,unknown,9805.0
+APP00052,C0264,2024-08-09,auto,12330,approved,2024-08-13,2024-08-09,08-13-2024,False,False,False,False,False,unknown,12330.0
+APP00246,C0012,,personal,6438000,approved,2026-05-14,05-09-2026,05-14-2026,True,False,False,False,False,unknown,6438000.0
+APP00189,C0242,2026-01-29,personal,5206,approved,,29/01/2026,02-03-2026,False,False,True,False,False,unknown,5206.0
+APP00156,C0092,2026-02-14,business,8246,approved,2026-02-16,14/02/2026,2026-02-16,False,False,False,False,False,unknown,8246.0
+APP00256,C0281,2026-09-03,personal,"₦1,707,000.00",approved,,2026-09-03,09-11-2026,False,False,True,False,False,NGN,1707000.0
+APP00100,C0009,,personal,"₦6,007,000.00",approved,,01-04-2024,01-09-2024,True,False,True,False,False,NGN,6007000.0
+APP00260,C0334,2025-10-10,auto,6315,approved,2025-10-18,2025-10-10,18/10/2025,False,False,False,False,False,unknown,6315.0
+APP00066,C0281,2024-11-09,business,33307000,declined,2024-11-18,09 Nov 2024,2024-11-18,False,False,False,False,False,unknown,33307000.0
+APP00054,C0170,2025-09-09,education,"₦6,123,000.00",approved,2025-09-13,2025-09-09,2025-09-13,False,False,False,False,False,NGN,6123000.0
+APP00248,C0135,,education,"2,658,000",approved,2025-05-04,03/05/2025,04 May 2025,True,False,False,False,False,unknown,2658000.0
+APP00072,C0003,2026-02-19,education,"7,485,000",approved,2026-02-27,02-19-2026,2026-02-27,False,False,False,False,False,unknown,7485000.0
+APP00146,C0367,2024-04-07,mortgage,141425000,approved,2024-04-13,2024-04-07,13/04/2024,False,False,False,False,False,unknown,141425000.0
+APP00236,C0216,2025-08-08,personal,2399000,declined,2025-08-13,2025-08-08,2025-08-13,False,False,False,False,False,unknown,2399000.0
+APP00056,C0119,,education,4552000,approved,2024-07-14,07-07-2024,14 Jul 2024,True,False,False,False,False,unknown,4552000.0
+APP00129,C0129,,education,3021,declined,2025-10-16,10-12-2025,10-16-2025,True,False,False,False,False,unknown,3021.0
+APP00219,C0026,2024-02-16,auto,"₦17,437,000.00",declined,2024-02-18,16 Feb 2024,18 Feb 2024,False,False,False,False,False,NGN,17437000.0
+APP00092,C0074,2025-07-27,mortgage,61730,declined,,27/07/2025,08-03-2025,False,False,True,False,False,unknown,61730.0
+APP00075,C0044,2026-05-28,education,"$3,043.00",approved,2026-05-31,28/05/2026,31 May 2026,False,False,False,False,False,USD,3043.0
+APP00196,C0295,,education,"2,268",declined,2026-01-13,01-11-2026,2026-01-13,True,False,False,False,False,unknown,2268.0
+APP00178,267,,education,2000,approved,2024-10-20,10/10/2024,2024-10-20,True,False,False,False,False,unknown,2000.0
+APP00184,C0062,2024-12-03,education,"3,861",declined,2024-12-09,03 Dec 2024,09 Dec 2024,False,False,False,False,False,unknown,3861.0
+APP00155,C0034,2025-11-17,business,"31,423,000",approved,2025-11-26,17 Nov 2025,26/11/2025,False,False,False,False,False,unknown,31423000.0
+APP00003,C0035,2025-05-17,mortgage,117832,approved,2025-05-22,17 May 2025,05-22-2025,False,False,False,False,False,unknown,117832.0
+APP00128,C0176,2025-01-23,business,"54,553,000",approved,2025-01-30,2025-01-23,01-30-2025,False,False,False,False,False,unknown,54553000.0
+APP00021,C0019,,personal,"₦3,101,000.00",approved,2025-07-16,12/07/2025,16/07/2025,True,False,False,False,False,NGN,3101000.0
+APP00205,C0282,2024-04-29,mortgage,"₦65,893,000.00",approved,,04-29-2024,07/05/2024,False,False,True,False,False,NGN,65893000.0
+APP00023,C0120,,personal,3101000,declined,2026-04-13,04-10-2026,2026-04-13,True,False,False,False,False,unknown,3101000.0
+APP00226,C0361,,personal,3484,declined,2024-07-13,08/07/2024,2024-07-13,True,False,False,False,False,unknown,3484.0
+APP00202,C0075,2026-01-11,business,"62,802,000",declined,2026-01-14,11 Jan 2026,01-14-2026,False,False,False,False,False,unknown,62802000.0
+APP00214,C0117,2026-03-29,mortgage,56024000,declined,2026-04-02,2026-03-29,02 Apr 2026,False,False,False,False,False,unknown,56024000.0
+APP00013,C0084,2025-12-05,mortgage,87906000,approved,,05 Dec 2025,12/12/2025,False,False,True,False,False,unknown,87906000.0
+APP00161,C0041,2025-07-20,business,29468,approved,2025-07-21,07-20-2025,07-21-2025,False,False,False,False,False,unknown,29468.0
+APP00127,C0239,2026-04-04,personal,"$5,390.00",declined,2026-04-06,2026-04-04,2026-04-06,False,False,False,False,False,USD,5390.0
+APP00225,C0339,2024-06-14,business,40900000,approved,2024-06-15,2024-06-14,15/06/2024,False,False,False,False,False,unknown,40900000.0
+APP00009,C0068,,business,20754000,declined,2026-09-13,09-08-2026,13 Sep 2026,True,False,False,False,False,unknown,20754000.0
+APP00018,C0222,2025-04-13,personal,"₦3,410,000.00",declined,2025-04-20,2025-04-13,20/04/2025,False,False,False,False,False,NGN,3410000.0
+APP00027,C0398,2025-01-23,business,17494,approved,2025-01-30,2025-01-23,01-30-2025,False,False,False,False,False,unknown,17494.0
+APP00173,C0339,2024-12-23,business,8055000,approved,2024-12-24,2024-12-23,24/12/2024,False,False,False,False,False,unknown,8055000.0
+APP00041,C0188,2025-02-13,mortgage,78334000,declined,2025-02-18,2025-02-13,2025-02-18,False,False,False,False,False,unknown,78334000.0
+APP00049,C0114,2024-08-15,personal,3462000,declined,2024-08-20,15 Aug 2024,2024-08-20,False,False,False,False,False,unknown,3462000.0
+APP00142,C0360,,education,3606000,declined,,10-01-2024,09/10/2024,True,False,True,False,False,unknown,3606000.0
+APP00174,C0285,2025-07-18,personal,"8,713,000",approved,2025-07-22,2025-07-18,07-22-2025,False,False,False,False,False,unknown,8713000.0
+APP00007,C0327,2024-11-26,business,36444000,approved,,26 Nov 2024,05/12/2024,False,False,True,False,False,unknown,36444000.0
+APP00232,C0093,2024-08-19,business,"37,389",approved,2024-08-29,19 Aug 2024,29/08/2024,False,False,False,False,False,unknown,37389.0
+APP00245,C0155,2024-04-07,education,"₦2,146,000.00",declined,2024-04-17,07 Apr 2024,2024-04-17,False,False,False,False,False,NGN,2146000.0
+APP00002,C0179,2026-02-24,personal,1876,approved,2026-02-25,24 Feb 2026,2026-02-25,False,False,False,False,False,unknown,1876.0
+APP00148,C0375,2025-02-15,personal,"3,374",approved,2025-02-24,15 Feb 2025,2025-02-24,False,False,False,False,False,unknown,3374.0
+APP00025,C0114,2025-06-14,auto,"₦25,109,000.00",approved,2025-06-22,2025-06-14,22/06/2025,False,False,False,False,False,NGN,25109000.0
+APP00198,C0140,2025-04-22,personal,7168000,declined,2025-04-23,2025-04-22,23/04/2025,False,False,False,False,False,unknown,7168000.0
+APP00179,C0071,2026-07-24,auto,"$19,908.00",approved,,24 Jul 2026,08-03-2026,False,False,True,False,False,USD,19908.0
+APP00222,C0300,2025-08-20,education,3112,approved,2025-08-21,2025-08-20,21 Aug 2025,False,False,False,False,False,unknown,3112.0
+APP00024,C0006,2025-03-14,personal,3429000,approved,2025-03-09,14/03/2025,2025-03-09,False,False,False,False,True,unknown,3429000.0
+APP00153,C0085,2024-09-22,business,10453000,declined,2024-09-25,22 Sep 2024,25/09/2024,False,False,False,False,False,unknown,10453000.0
+APP00035,C0149,2025-10-08,personal,€976.00,declined,2025-10-15,08 Oct 2025,15 Oct 2025,False,False,False,False,False,EUR,976.0
+APP00137,C0020,2026-05-25,personal,1617000,declined,2026-05-30,2026-05-25,05-30-2026,False,False,False,False,False,unknown,1617000.0
+APP00183,C0139,2024-05-26,business,"₦8,562,000.00",declined,2024-06-01,26/05/2024,2024-06-01,False,False,False,False,False,NGN,8562000.0
+APP00053,C0313,2025-12-18,mortgage,"100,557",declined,2025-12-27,12-18-2025,12-27-2025,False,False,False,False,False,unknown,100557.0
+APP00131,C0228,,auto,"₦20,750,000.00",approved,2025-10-10,08/10/2025,10 Oct 2025,True,False,False,False,False,NGN,20750000.0
+APP00012,C0390,2025-12-20,business,"17,023,000",approved,2025-12-25,20/12/2025,2025-12-25,False,False,False,False,False,unknown,17023000.0
+APP00119,C0188,2026-04-11,personal,4938000,approved,2026-04-15,11 Apr 2026,2026-04-15,False,False,False,False,False,unknown,4938000.0
+APP00121,C0050,2026-04-10,mortgage,129092000,approved,,10 Apr 2026,04-11-2026,False,False,True,False,False,unknown,129092000.0
+APP00095,C0265,,personal,2621000,approved,2024-06-06,01/06/2024,06 Jun 2024,True,False,False,False,False,unknown,2621000.0
+APP00108,C0237,2026-09-16,education,6481000,approved,2026-09-25,16 Sep 2026,25/09/2026,False,False,False,False,False,unknown,6481000.0
+APP00031,C0039,2024-04-20,personal,"₦7,759,000.00",declined,2024-04-26,20 Apr 2024,26/04/2024,False,False,False,False,False,NGN,7759000.0
+APP00138,C0008,2025-07-19,auto,12729,declined,2025-07-28,19 Jul 2025,28/07/2025,False,False,False,False,False,unknown,12729.0
+APP00134,C0020,2026-09-19,business,57023000,approved,2026-09-23,09-19-2026,2026-09-23,False,False,False,False,False,unknown,57023000.0
+APP00237,C0016,2024-04-04,auto,7820000,approved,,04 Apr 2024,05/04/2024,False,False,True,False,False,unknown,7820000.0
+APP00165,C0314,2025-05-01,personal,3218000,approved,,01 May 2025,03/05/2025,False,False,True,False,False,unknown,3218000.0
+APP00176,C0398,2024-09-26,auto,13108,declined,2024-10-05,2024-09-26,05 Oct 2024,False,False,False,False,False,unknown,13108.0
+APP00154,C0054,,personal,"₦1,565,000.00",declined,2025-03-17,11/03/2025,17 Mar 2025,True,False,False,False,False,NGN,1565000.0
+APP00064,C0113,2024-04-27,business,9188,approved,,2024-04-27,05-06-2024,False,False,True,False,False,unknown,9188.0
+APP00181,C0174,2026-09-24,business,"₦44,420,000.00",declined,,09-24-2026,02/10/2026,False,False,True,False,False,NGN,44420000.0
+APP00104,C0039,,business,52683000,approved,,04-10-2025,04-11-2025,True,False,True,False,False,unknown,52683000.0
+APP00105,C0329,2024-09-24,business,30656000,approved,2024-09-27,24 Sep 2024,2024-09-27,False,False,False,False,False,unknown,30656000.0
+APP00118,C0045,2025-12-13,personal,1697000,approved,2025-12-18,2025-12-13,18/12/2025,False,False,False,False,False,unknown,1697000.0
+APP00221,C0262,2025-08-22,education,"₦5,277,000.00",approved,2025-08-25,22 Aug 2025,08-25-2025,False,False,False,False,False,NGN,5277000.0
+APP00060,C0310,,business,37136,approved,2026-03-18,09/03/2026,2026-03-18,True,False,False,False,False,unknown,37136.0
+APP00077,C0229,2024-11-13,personal,3677,approved,2024-11-21,13/11/2024,2024-11-21,False,False,False,False,False,unknown,3677.0
+APP00210,C0344,2025-12-09,business,14839000,approved,,2025-12-09,12-10-2025,False,False,True,False,False,unknown,14839000.0
+APP00038,C0026,,auto,19171000,declined,2026-08-09,06/08/2026,09 Aug 2026,True,False,False,False,False,unknown,19171000.0
+APP00089,C0085,2024-03-27,business,60162000,approved,2024-03-31,03-27-2024,31 Mar 2024,False,False,False,False,False,unknown,60162000.0
+APP00135,C0338,2024-11-17,education,5514000,approved,2024-11-20,11-17-2024,20 Nov 2024,False,False,False,False,False,unknown,5514000.0
+APP00126,C0025,2024-05-12,mortgage,"172,504,000",declined,2024-05-22,12 May 2024,22/05/2024,False,False,False,False,False,unknown,172504000.0
+APP00168,C0217,2025-05-14,personal,"5,793,000",declined,2025-05-15,14/05/2025,15/05/2025,False,False,False,False,False,unknown,5793000.0
+APP00101,C0255,2026-06-29,personal,5228000,approved,2026-07-01,2026-06-29,01 Jul 2026,False,False,False,False,False,unknown,5228000.0
+APP00111,C0275,2026-03-01,mortgage,"₦89,854,000.00",approved,,2026-03-01,03-05-2026,False,False,True,False,False,NGN,89854000.0
+APP00006,C0069,2025-05-27,mortgage,148669000,approved,,27 May 2025,06-02-2025,False,False,True,False,False,unknown,148669000.0
+APP00223,C0287,2024-03-31,auto,29832000,declined,,31/03/2024,04-05-2024,False,False,True,False,False,unknown,29832000.0

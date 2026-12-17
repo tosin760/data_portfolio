@@ -420,22 +420,73 @@ The final cleaned dataset contains 260 records and 16 columns.
 
 **Important limitation:** The currencies of 188 requested amounts could not be established from the available records. These amounts should not be treated as NGN or combined with other currencies without further evidence.
 
-### Loans Dataset — Cleaning Pending
-
-The Loans dataset will undergo similar cleaning procedures, adapted to its specific data types and business rules.
-
-Planned activities include:
-
-- Standardising loan IDs and customer IDs.
-- Investigating duplicate identifiers.
-- Cleaning loan types and statuses.
-- Investigating principal and outstanding balance formats.
-- Standardising interest rate and loan term representations.
-- Cleaning disbursement dates.
-- Validating loan records against approved applications.
-- Preserving original values where interpretation is uncertain.
 
 ---
+
+## 4. Loans Dataset — Data Cleaning and Validation
+
+**Status: Completed**
+
+The Loans dataset initially contained 182 records and 11 columns. Cleaning and validation produced 181 unique loan records.
+
+### Cleaning activities
+
+- Removed one exact duplicate loan record.
+- Standardised column names and loan, application and customer identifiers.
+- Normalised loan types, statuses and currencies.
+- Converted principal and outstanding balances to numeric values.
+- Standardised interest rates, including a documented working assumption that values below 1 represented decimal fractions.
+- Converted loan terms into months.
+- Parsed disbursement dates while preserving ambiguous original date values.
+- Created flags for missing balances, negative balances, ambiguous dates and relationship inconsistencies.
+
+### Final loan portfolio
+
+| Loan Status | Records |
+|---|---:|
+| Active | 142 |
+| Delinquent | 20 |
+| Defaulted | 16 |
+| Closed | 3 |
+| **Total** | **181** |
+
+| Currency | Records |
+|---|---:|
+| NGN | 126 |
+| USD | 37 |
+| EUR | 9 |
+| GBP | 9 |
+| **Total** | **181** |
+
+### Data quality findings
+
+- 8 outstanding balances were missing or represented by placeholders.
+- 4 loans had negative outstanding balances. Original values were retained and flagged.
+- 36 disbursement dates were ambiguous because the source used numeric date formats without an identifiable day/month convention.
+- 5 loans referenced application IDs absent from the Applications dataset.
+- 3 loans were linked to applications marked as declined.
+- 8 genuine customer ID mismatches remained after resolving formatting inconsistencies.
+
+### Cross-dataset validation
+
+The Loans dataset was compared with Applications and Customers.
+
+- 176 of 181 loans matched an application record.
+- All 176 matched loan products to their corresponding application products.
+- 3 matched loans were linked to declined applications, contrary to the documented business rule.
+- All 181 validated analytical customer references existed in the Customers dataset.
+
+The Applications dataset was treated as the source of truth for loan customer ownership. A separate `customer_id_validated` field was created to preserve the original loan customer ID while providing a consistent analytical reference.
+
+### Assumptions and limitations
+
+- Interest rates below 1 were multiplied by 100 based on the observed data distribution. This is a working assumption because the documentation did not explicitly describe mixed rate representations.
+- Ambiguous disbursement dates were not guessed or automatically converted.
+- Negative outstanding balances were retained because their meaning could not be confirmed from the available documentation.
+- Loan amounts were not converted across currencies.
+- Unmatched application references and loans linked to declined applications were retained and flagged for transparency.
+
+The cleaned dataset is ready for exploratory data analysis, with the identified limitations carried forward into subsequent analysis.
 
 ## 5. Exploratory Data Analysis — Transactions
 
